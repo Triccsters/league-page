@@ -190,7 +190,7 @@
       ],
       [
        "@@Colt45Johnson",
-       42,
+       43,
        300.9,
        "$44"
       ],
@@ -441,9 +441,9 @@
       ],
       [
        "@@YoungBuck04",
-       "94.3%",
+       "94.1%",
        "Lock",
-       "+59.9"
+       "+59.7"
       ],
       [
        "@@brettmn13",
@@ -459,33 +459,33 @@
       ],
       [
        "@@Jbird531",
-       "63.0%",
+       "62.9%",
        "Bubble",
-       "+1.0"
+       "+0.9"
       ],
       [
        "@@Colt45Johnson",
-       "60.9%",
+       "59.1%",
        "Bubble",
-       -8.3
+       -10.1
       ],
       [
        "@@RockMNwild",
-       "39.9%",
+       "41.6%",
        "Bubble",
-       "+15.4"
+       "+17.1"
       ],
       [
        "@@Wallner",
-       "4.7%",
+       "5.0%",
        "Long shot",
-       -35.5
+       -35.2
       ],
       [
        "@@triccster",
-       "2.6%",
+       "2.7%",
        "Long shot",
-       -33.5
+       -33.4
       ],
       [
        "@@thecreamer",
@@ -952,13 +952,13 @@
        "@@YoungBuck04",
        "RB",
        "WR, TE",
-       "QB 7 RB 5 WR 10 TE 10"
+       "QB 7 RB 6 WR 10 TE 10"
       ],
       [
        "@@butterygoop",
        "WR",
        "QB",
-       "QB 9 RB 6 WR 2 TE 1"
+       "QB 9 RB 5 WR 2 TE 1"
       ],
       [
        "@@snelson91",
@@ -1140,7 +1140,7 @@
        "@@snelson91",
        "David Montgomery",
        "RB HOU",
-       9.3
+       9.2
       ],
       [
        "@@Colt45Johnson",
@@ -1177,31 +1177,31 @@
       [
        1,
        "@@butterygoop",
-       38.9,
+       38.8,
        "Tyler Shough, J.J. McCarthy, Jalen Coker"
       ],
       [
        2,
        "@@triccster",
-       36.2,
+       36.1,
        "Jared Goff, Jakobi Meyers, Brenton Strange"
       ],
       [
        3,
        "@@snelson91",
-       30.1,
+       29.8,
        "Matthew Stafford, Chris Rodriguez Jr., Dalton Kincaid"
       ],
       [
        4,
        "@@brettmn13",
-       27.2,
+       27.1,
        "Aaron Jones Sr., Parker Washington, Josh Jacobs"
       ],
       [
        5,
        "@@PapaMidnight",
-       24.2,
+       24.1,
        "Jordan Mason, Malik Washington, Keon Coleman"
       ],
       [
@@ -1213,20 +1213,20 @@
       [
        7,
        "@@YoungBuck04",
-       23.1,
+       23.2,
        "Blake Corum, Chimere Dike, Konata Mumpfield"
       ],
       [
        8,
-       "@@Jbird531",
-       22.4,
-       "Geno Smith, Josh Downs, Braelon Allen"
+       "@@RockMNwild",
+       22.3,
+       "Garrett Wilson, Kyle Pitts Sr., Rico Dowdle"
       ],
       [
        9,
-       "@@RockMNwild",
-       22.2,
-       "Garrett Wilson, Kyle Pitts Sr., Rico Dowdle"
+       "@@Jbird531",
+       22.3,
+       "Geno Smith, Josh Downs, Braelon Allen"
       ],
       [
        10,
@@ -1243,8 +1243,8 @@
       [
        12,
        "@@Colt45Johnson",
-       17.6,
-       "Deebo Samuel Sr., Tyler Allgeier, Jordan Addison"
+       16.1,
+       "Deebo Samuel Sr., Jordan Addison, Brian Thomas Jr."
       ]
      ]
     },
@@ -1465,7 +1465,7 @@
        "@@Colt45Johnson",
        2,
        13.5,
-       "Jason Sanders, Derrick Henry"
+       "Derrick Henry, Jason Sanders"
       ],
       [
        13,
@@ -1478,8 +1478,8 @@
        13,
        "@@Jbird531",
        2,
-       12.5,
-       "Breece Hall, Tyler Warren"
+       12.6,
+       "Tyler Warren, Breece Hall"
       ]
      ]
     }
@@ -1546,15 +1546,15 @@
      "rows": [
       [
        "@@thecreamer",
-       "28.6%",
-       "14.9%",
+       "28.3%",
+       "14.8%",
        "0.9%",
        "4-7"
       ],
       [
        "@@PapaMidnight",
-       "19.0%",
-       "71.8%",
+       "18.9%",
+       "71.9%",
        "0.0%",
        "2-9"
       ],
@@ -1562,35 +1562,35 @@
        "@@triccster",
        "15.2%",
        "10.1%",
-       "2.6%",
+       "2.7%",
        "4-7"
       ],
       [
        "@@Wallner",
        "13.8%",
-       "3.2%",
-       "4.7%",
+       "3.1%",
+       "5.0%",
        "4-7"
       ],
       [
        "@@Colt45Johnson",
-       "7.0%",
+       "7.3%",
        "0.0%",
-       "60.9%",
+       "59.1%",
        "6-5"
       ],
       [
        "@@RockMNwild",
-       "5.7%",
+       "5.5%",
        "0.0%",
-       "39.9%",
+       "41.6%",
        "5-6"
       ],
       [
        "@@Jbird531",
        "5.4%",
        "0.0%",
-       "63.0%",
+       "62.9%",
        "6-5"
       ],
       [
@@ -1609,9 +1609,9 @@
       ],
       [
        "@@YoungBuck04",
-       "0.4%",
+       "0.5%",
        "0.0%",
-       "94.3%",
+       "94.1%",
        "7-4"
       ]
      ]

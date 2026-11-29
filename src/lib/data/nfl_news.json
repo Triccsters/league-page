@@ -1,5 +1,5 @@
 {
- "read_at": "2026-11-28T13:20+00:00",
+ "read_at": "2026-11-29T13:20+00:00",
  "days": 7,
  "count": 88,
  "items": [
@@ -104,7 +104,7 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 22.0
+   "score": 20.0
   },
   {
    "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
@@ -225,6 +225,12 @@
      "h": "triccster"
     },
     {
+     "n": "Brian Thomas Jr.",
+     "p": "WR",
+     "t": "JAX",
+     "h": "Colt45Johnson"
+    },
+    {
      "n": "Trevor Lawrence",
      "p": "QB",
      "t": "JAX",
@@ -238,211 +244,18 @@
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "brettmn13",
     "butterygoop",
     "snelson91",
     "triccster"
    ],
-   "score": 18.0
-  },
-  {
-   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 15.5
-  },
-  {
-   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [
-    "Colston Loveland"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 15.0
-  },
-  {
-   "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
-   "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "BUF"
-   ],
-   "named": [
-    {
-     "n": "Josh Allen",
-     "p": "QB",
-     "t": "BUF",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Josh Allen"
-   ],
-   "ripple": [
-    {
-     "n": "James Cook III",
-     "p": "RB",
-     "t": "BUF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keon Coleman",
-     "p": "WR",
-     "t": "BUF",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Dalton Kincaid",
-     "p": "TE",
-     "t": "BUF",
-     "h": "snelson91"
-    },
-    {
-     "n": "Khalil Shakir",
-     "p": "WR",
-     "t": "BUF",
-     "h": "snelson91"
-    },
-    {
-     "n": "DJ Moore",
-     "p": "WR",
-     "t": "BUF",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "TuanonStan",
-    "Wallner",
-    "snelson91",
-    "thecreamer"
-   ],
-   "score": 14.5
+   "score": 18.5
   },
   {
    "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
    "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "kind": "news",
    "teams": [
     "CIN"
@@ -638,77 +451,116 @@
    "score": 14.0
   },
   {
-   "headline": "Rams' Kam Kinchens ejected as hit leaves Packers' Christian Watson concussed",
-   "url": "https://www.espn.com/nfl/story/_/id/50600753/rams-kam-kinchens-ejected-hit-christian-watson",
-   "date": "2026-11-26",
+   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+   "date": "2026-11-27",
    "kind": "news",
    "teams": [
-    "GB",
-    "LAR"
+    "CHI"
    ],
    "named": [
     {
-     "n": "Christian Watson",
-     "p": "WR",
-     "t": "GB",
-     "h": "triccster"
-    }
-   ],
-   "lead": [
-    "Christian Watson"
-   ],
-   "ripple": [
-    {
-     "n": "Jordan Love",
+     "n": "Caleb Williams",
      "p": "QB",
-     "t": "GB",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Jayden Reed",
-     "p": "WR",
-     "t": "GB",
+     "t": "CHI",
      "h": "Jbird531"
     },
     {
-     "n": "MarShawn Lloyd",
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "lead": [
+    "Caleb Williams"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
      "p": "RB",
-     "t": "GB",
-     "h": "PapaMidnight"
+     "t": "CHI",
+     "h": "TuanonStan"
     },
     {
-     "n": "Tucker Kraft",
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
      "p": "TE",
-     "t": "GB",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Josh Jacobs",
-     "p": "RB",
-     "t": "GB",
+     "t": "CHI",
      "h": "brettmn13"
     },
     {
-     "n": "Matthew Golden",
+     "n": "Kalif Raymond",
      "p": "WR",
-     "t": "GB",
-     "h": "snelson91"
+     "t": "CHI",
+     "h": "thecreamer"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
-    "PapaMidnight",
+    "TuanonStan",
     "YoungBuck04",
     "brettmn13",
-    "snelson91",
-    "triccster"
+    "thecreamer"
+   ],
+   "score": 13.5
+  },
+  {
+   "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
+   "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+   "date": "2026-11-29",
+   "kind": "news",
+   "teams": [
+    "NE"
+   ],
+   "named": [
+    {
+     "n": "A.J. Brown",
+     "p": "WR",
+     "t": "NE",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "A.J. Brown"
+   ],
+   "ripple": [
+    {
+     "n": "Rhamondre Stevenson",
+     "p": "RB",
+     "t": "NE",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "DeMario Douglas",
+     "p": "WR",
+     "t": "NE",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "RockMNwild",
+    "YoungBuck04",
+    "thecreamer"
    ],
    "score": 13.0
   },
   {
-   "headline": "Brandon Aiyuk joining Commanders, reunites with college QB Jayden Daniels",
-   "url": "https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders",
-   "date": "2026-11-26",
+   "headline": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
+   "url": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
+   "date": "2026-11-29",
    "kind": "news",
    "teams": [
     "WAS"
@@ -772,70 +624,131 @@
    "score": 13.0
   },
   {
-   "headline": "Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant",
-   "url": "https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant",
-   "date": "2026-11-25",
+   "headline": "Sources: Bears' Colston Loveland awaiting second opinion on knee",
+   "url": "https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir",
+   "date": "2026-11-27",
    "kind": "news",
    "teams": [
-    "WAS"
+    "CHI"
    ],
    "named": [
     {
-     "n": "Stefon Diggs",
-     "p": "WR",
-     "t": "WAS",
-     "h": "triccster"
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
     }
    ],
    "lead": [
-    "Stefon Diggs"
+    "Colston Loveland"
    ],
    "ripple": [
     {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Jacory Croskey-Merritt",
+     "n": "Kyle Monangai",
      "p": "RB",
-     "t": "WAS",
-     "h": "triccster"
+     "t": "CHI",
+     "h": "TuanonStan"
     },
     {
-     "n": "Antonio Williams",
+     "n": "Luther Burden III",
      "p": "WR",
-     "t": "WAS",
+     "t": "CHI",
      "h": "YoungBuck04"
     },
     {
-     "n": "Rachaad White",
-     "p": "RB",
-     "t": "WAS",
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
      "h": "Jbird531"
     },
     {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Chig Okonkwo",
-     "p": "TE",
-     "t": "WAS",
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
      "h": "thecreamer"
     }
    ],
    "managers": [
     "Colt45Johnson",
     "Jbird531",
+    "TuanonStan",
     "YoungBuck04",
-    "thecreamer",
-    "triccster"
+    "brettmn13",
+    "thecreamer"
    ],
    "score": 13.0
+  },
+  {
+   "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
+   "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+   "date": "2026-11-27",
+   "kind": "news",
+   "teams": [
+    "BUF"
+   ],
+   "named": [
+    {
+     "n": "Josh Allen",
+     "p": "QB",
+     "t": "BUF",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Josh Allen"
+   ],
+   "ripple": [
+    {
+     "n": "James Cook III",
+     "p": "RB",
+     "t": "BUF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keon Coleman",
+     "p": "WR",
+     "t": "BUF",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Dalton Kincaid",
+     "p": "TE",
+     "t": "BUF",
+     "h": "snelson91"
+    },
+    {
+     "n": "Khalil Shakir",
+     "p": "WR",
+     "t": "BUF",
+     "h": "snelson91"
+    },
+    {
+     "n": "DJ Moore",
+     "p": "WR",
+     "t": "BUF",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "TuanonStan",
+    "Wallner",
+    "snelson91",
+    "thecreamer"
+   ],
+   "score": 12.5
   },
   {
    "headline": "Rashee Rice, Chiefs believe he caught pivotal 3rd-down pass late vs. Bills",
@@ -958,6 +871,109 @@
     "snelson91"
    ],
    "score": 12.5
+  },
+  {
+   "headline": "NFL expected to review catch rules again after recent controversial calls",
+   "url": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
+   "date": "2026-11-29",
+   "kind": "news",
+   "teams": [
+    "JAX",
+    "KC"
+   ],
+   "named": [
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Parker Washington",
+     "p": "WR",
+     "t": "JAX",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Bhayshul Tuten",
+     "p": "RB",
+     "t": "JAX",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jakobi Meyers",
+     "p": "WR",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Brenton Strange",
+     "p": "TE",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Brian Thomas Jr.",
+     "p": "WR",
+     "t": "JAX",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Trevor Lawrence",
+     "p": "QB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Rodriguez Jr.",
+     "p": "RB",
+     "t": "JAX",
+     "h": "snelson91"
+    },
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Emmett Johnson",
+     "p": "RB",
+     "t": "KC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Josh Downs",
+     "p": "WR",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 12.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",
