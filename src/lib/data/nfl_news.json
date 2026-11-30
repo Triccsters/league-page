@@ -1,7 +1,7 @@
 {
- "read_at": "2026-11-29T13:20+00:00",
+ "read_at": "2026-11-30T13:20+00:00",
  "days": 7,
- "count": 88,
+ "count": 91,
  "items": [
   {
    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
@@ -183,7 +183,7 @@
     "Wallner",
     "YoungBuck04"
    ],
-   "score": 19.5
+   "score": 17.5
   },
   {
    "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
@@ -250,12 +250,72 @@
     "snelson91",
     "triccster"
    ],
-   "score": 18.5
+   "score": 16.5
   },
   {
-   "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-   "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-   "date": "2026-11-28",
+   "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+   "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+   "date": "2026-11-29",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    }
+   ],
+   "lead": [
+    "Joe Burrow"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "triccster"
+   ],
+   "score": 14.5
+  },
+  {
+   "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+   "date": "2026-11-29",
    "kind": "news",
    "teams": [
     "CIN"
@@ -313,23 +373,23 @@
    "score": 14.5
   },
   {
-   "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
-   "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
-   "date": "2026-11-27",
+   "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
+   "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
+   "date": "2026-11-29",
    "kind": "news",
    "teams": [
     "NO"
    ],
    "named": [
     {
-     "n": "Juwan Johnson",
-     "p": "TE",
+     "n": "Tyler Shough",
+     "p": "QB",
      "t": "NO",
-     "h": "RockMNwild"
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "Juwan Johnson"
+    "Tyler Shough"
    ],
    "ripple": [
     {
@@ -339,14 +399,14 @@
      "h": "Wallner"
     },
     {
-     "n": "Tyler Shough",
-     "p": "QB",
-     "t": "NO",
-     "h": "butterygoop"
-    },
-    {
      "n": "Jordyn Tyson",
      "p": "WR",
+     "t": "NO",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Juwan Johnson",
+     "p": "TE",
      "t": "NO",
      "h": "RockMNwild"
     },
@@ -371,84 +431,6 @@
     "thecreamer"
    ],
    "score": 14.5
-  },
-  {
-   "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-   "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-   "date": "2026-11-26",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Brock Purdy"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 14.0
   },
   {
    "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
@@ -516,6 +498,72 @@
     "thecreamer"
    ],
    "score": 13.5
+  },
+  {
+   "headline": "Commanders' Antonio Williams set for MRI on right knee",
+   "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "WAS"
+   ],
+   "named": [
+    {
+     "n": "Antonio Williams",
+     "p": "WR",
+     "t": "WAS",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "Antonio Williams"
+   ],
+   "ripple": [
+    {
+     "n": "Jayden Daniels",
+     "p": "QB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Jacory Croskey-Merritt",
+     "p": "RB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Stefon Diggs",
+     "p": "WR",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Rachaad White",
+     "p": "RB",
+     "t": "WAS",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Brandon Aiyuk",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Chig Okonkwo",
+     "p": "TE",
+     "t": "WAS",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 13.0
   },
   {
    "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
@@ -624,8 +672,8 @@
    "score": 13.0
   },
   {
-   "headline": "Sources: Bears' Colston Loveland awaiting second opinion on knee",
-   "url": "https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir",
+   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
    "date": "2026-11-27",
    "kind": "news",
    "teams": [
@@ -691,6 +739,143 @@
    "score": 13.0
   },
   {
+   "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
+   "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
+   "date": "2026-11-26",
+   "kind": "news",
+   "teams": [
+    "SF"
+   ],
+   "named": [
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Brock Purdy"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Mac Jones",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04"
+   ],
+   "score": 13.0
+  },
+  {
+   "headline": "Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation",
+   "url": "https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "MIN"
+   ],
+   "named": [
+    {
+     "n": "Kirk Cousins",
+     "p": "QB",
+     "t": "MIN",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Kirk Cousins"
+   ],
+   "ripple": [
+    {
+     "n": "Jordan Mason",
+     "p": "RB",
+     "t": "MIN",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "T.J. Hockenson",
+     "p": "TE",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jordan Addison",
+     "p": "WR",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Aaron Jones Sr.",
+     "p": "RB",
+     "t": "MIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Justin Jefferson",
+     "p": "WR",
+     "t": "MIN",
+     "h": "brettmn13"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "PapaMidnight",
+    "brettmn13",
+    "butterygoop"
+   ],
+   "score": 12.5
+  },
+  {
    "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
    "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
    "date": "2026-11-27",
@@ -749,231 +934,6 @@
     "thecreamer"
    ],
    "score": 12.5
-  },
-  {
-   "headline": "Rashee Rice, Chiefs believe he caught pivotal 3rd-down pass late vs. Bills",
-   "url": "https://www.espn.com/nfl/story/_/id/50609968/rashee-rice-chiefs-believe-caught-pivotal-3rd-pass",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "KC"
-   ],
-   "named": [
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [
-    "Rashee Rice"
-   ],
-   "ripple": [
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "Chiefs rule RB Kenneth Walker III (groin) out for showdown vs. Bills",
-   "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
-   "date": "2026-11-25",
-   "kind": "news",
-   "teams": [
-    "KC"
-   ],
-   "named": [
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Kenneth Walker III"
-   ],
-   "ripple": [
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "NFL expected to review catch rules again after recent controversial calls",
-   "url": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "JAX",
-    "KC"
-   ],
-   "named": [
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Parker Washington",
-     "p": "WR",
-     "t": "JAX",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Bhayshul Tuten",
-     "p": "RB",
-     "t": "JAX",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jakobi Meyers",
-     "p": "WR",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Brenton Strange",
-     "p": "TE",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Brian Thomas Jr.",
-     "p": "WR",
-     "t": "JAX",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Trevor Lawrence",
-     "p": "QB",
-     "t": "JAX",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Chris Rodriguez Jr.",
-     "p": "RB",
-     "t": "JAX",
-     "h": "snelson91"
-    },
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91",
-    "triccster"
-   ],
-   "score": 12.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",

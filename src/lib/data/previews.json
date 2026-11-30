@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:20:49+00:00",
+ "generated": "2026-11-30T13:20:42+00:00",
  "season": 2026,
  "week": 12,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "triccster",
    "b": "Jbird531",
-   "a_win": 48.8,
+   "a_win": 41.7,
    "rec": {
     "triccster": [
      4,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "triccster": 101.67,
-    "Jbird531": 102.59
+    "triccster": 96.46,
+    "Jbird531": 103.0
    },
    "h2h": {
     "triccster": 4,
@@ -93,9 +93,9 @@
      }
     },
     {
-     "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-     "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-     "date": "2026-11-28",
+     "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+     "date": "2026-11-29",
      "both": true,
      "score": 14.5,
      "touches": {
@@ -116,9 +116,32 @@
      }
     },
     {
-     "headline": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
-     "url": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
+     "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
      "date": "2026-11-29",
+     "both": true,
+     "score": 14.5,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Samaje Perine",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders' Antonio Williams set for MRI on right knee",
+     "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+     "date": "2026-11-30",
      "both": true,
      "score": 13.0,
      "touches": {
@@ -147,41 +170,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "NFL expected to review catch rules again after recent controversial calls",
-     "url": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
-     "date": "2026-11-29",
-     "both": true,
-     "score": 12.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Jakobi Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Josh Downs",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "PapaMidnight",
-   "a_win": 55.7,
+   "a_win": 52.8,
    "rec": {
     "TuanonStan": [
      9,
@@ -209,8 +204,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 112.07,
-    "PapaMidnight": 107.65
+    "TuanonStan": 110.24,
+    "PapaMidnight": 108.03
    },
    "h2h": {
     "TuanonStan": 11,
@@ -280,7 +275,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
      "date": "2026-11-28",
      "both": false,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "TuanonStan": [
        {
@@ -297,9 +292,9 @@
      }
     },
     {
-     "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-     "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-     "date": "2026-11-28",
+     "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+     "date": "2026-11-29",
      "both": false,
      "score": 14.5,
      "touches": {
@@ -307,7 +302,7 @@
        {
         "n": "Tee Higgins",
         "p": "WR",
-        "how": "named"
+        "how": "ripple"
        }
       ]
      }
@@ -317,7 +312,7 @@
   {
    "a": "RockMNwild",
    "b": "brettmn13",
-   "a_win": 57.9,
+   "a_win": 59.0,
    "rec": {
     "RockMNwild": [
      5,
@@ -345,8 +340,8 @@
     ]
    },
    "proj": {
-    "RockMNwild": 110.39,
-    "brettmn13": 104.19
+    "RockMNwild": 111.62,
+    "brettmn13": 104.53
    },
    "h2h": {
     "RockMNwild": 13,
@@ -372,21 +367,21 @@
    ],
    "nfl": [
     {
-     "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
-     "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
-     "date": "2026-11-27",
+     "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
+     "date": "2026-11-29",
      "both": true,
      "score": 14.5,
      "touches": {
       "RockMNwild": [
        {
-        "n": "Juwan Johnson",
-        "p": "TE",
-        "how": "named"
-       },
-       {
         "n": "Jordyn Tyson",
         "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Juwan Johnson",
+        "p": "TE",
         "how": "ripple"
        }
       ],
@@ -420,7 +415,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
      "date": "2026-11-28",
      "both": false,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "RockMNwild": [
        {
@@ -436,7 +431,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
      "date": "2026-11-27",
      "both": false,
-     "score": 18.5,
+     "score": 16.5,
      "touches": {
       "brettmn13": [
        {
@@ -457,7 +452,7 @@
   {
    "a": "snelson91",
    "b": "thecreamer",
-   "a_win": 72.8,
+   "a_win": 72.4,
    "rec": {
     "snelson91": [
      5,
@@ -485,8 +480,8 @@
     ]
    },
    "proj": {
-    "snelson91": 114.62,
-    "thecreamer": 95.77
+    "snelson91": 115.04,
+    "thecreamer": 96.51
    },
    "h2h": {
     "snelson91": 11,
@@ -577,7 +572,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
      "date": "2026-11-27",
      "both": false,
-     "score": 18.5,
+     "score": 16.5,
      "touches": {
       "snelson91": [
        {
@@ -589,9 +584,9 @@
      }
     },
     {
-     "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
-     "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
-     "date": "2026-11-27",
+     "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
+     "date": "2026-11-29",
      "both": false,
      "score": 14.5,
      "touches": {
@@ -609,7 +604,7 @@
   {
    "a": "Wallner",
    "b": "butterygoop",
-   "a_win": 31.9,
+   "a_win": 33.3,
    "rec": {
     "Wallner": [
      4,
@@ -637,8 +632,8 @@
     ]
    },
    "proj": {
-    "Wallner": 95.91,
-    "butterygoop": 110.54
+    "Wallner": 97.57,
+    "butterygoop": 110.96
    },
    "h2h": {
     "Wallner": 6,
@@ -663,23 +658,23 @@
    ],
    "nfl": [
     {
-     "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
-     "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
-     "date": "2026-11-27",
+     "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
+     "date": "2026-11-29",
      "both": true,
      "score": 14.5,
      "touches": {
-      "Wallner": [
-       {
-        "n": "Alvin Kamara",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
       "butterygoop": [
        {
         "n": "Tyler Shough",
         "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Alvin Kamara",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -706,7 +701,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
      "date": "2026-11-28",
      "both": false,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "Wallner": [
        {
@@ -732,7 +727,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
      "date": "2026-11-27",
      "both": false,
-     "score": 18.5,
+     "score": 16.5,
      "touches": {
       "butterygoop": [
        {
@@ -776,8 +771,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 107.21,
-    "Colt45Johnson": 99.15
+    "YoungBuck04": 107.92,
+    "Colt45Johnson": 99.88
    },
    "h2h": {
     "YoungBuck04": 9,
@@ -829,35 +824,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
      "date": "2026-11-28",
      "both": true,
-     "score": 19.5,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Kaelon Black",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Christian McCaffrey",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-     "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 14.0,
+     "score": 17.5,
      "touches": {
       "YoungBuck04": [
        {
@@ -902,6 +869,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Commanders' Antonio Williams set for MRI on right knee",
+     "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 13.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Antonio Williams",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Brandon Aiyuk",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   }
@@ -909,6 +899,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-29T13:20+00:00",
+ "nfl_read_at": "2026-11-30T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
