@@ -6,106 +6,106 @@
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 3487680,
+   "c": 3136041,
    "h": "snelson91"
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 2487352,
+   "c": 2309244,
    "h": "Jbird531"
   },
   {
    "n": "Deshaun Watson",
    "p": "QB",
    "t": "CLE",
-   "c": 1583200,
+   "c": 1529928,
+   "h": null
+  },
+  {
+   "n": "Sam Roush",
+   "p": "TE",
+   "t": "CHI",
+   "c": 1361626,
    "h": null
   },
   {
    "n": "Justice Hill",
    "p": "RB",
    "t": "BAL",
-   "c": 1277244,
+   "c": 1102797,
    "h": "triccster"
   },
   {
-   "n": "New York Giants",
-   "p": "DEF",
-   "t": "NYG",
-   "c": 1072844,
-   "h": "RockMNwild"
+   "n": "Konata Mumpfield",
+   "p": "WR",
+   "t": "LAR",
+   "c": 1018035,
+   "h": "YoungBuck04"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 1044659,
+   "c": 974260,
    "h": "YoungBuck04"
   },
   {
    "n": "Chimere Dike",
    "p": "WR",
    "t": "TEN",
-   "c": 1019817,
+   "c": 944343,
    "h": "YoungBuck04"
   },
   {
-   "n": "Konata Mumpfield",
-   "p": "WR",
-   "t": "LAR",
-   "c": 972900,
-   "h": "YoungBuck04"
+   "n": "New York Giants",
+   "p": "DEF",
+   "t": "NYG",
+   "c": 935840,
+   "h": "RockMNwild"
   },
   {
    "n": "Jacory Croskey-Merritt",
    "p": "RB",
    "t": "WAS",
-   "c": 902493,
+   "c": 788634,
    "h": "triccster"
   },
   {
    "n": "Darren Waller",
    "p": "TE",
    "t": "CAR",
-   "c": 766917,
+   "c": 786906,
    "h": null
   },
   {
-   "n": "Fernando Mendoza",
+   "n": "Joe Milton",
    "p": "QB",
-   "t": "LV",
-   "c": 759024,
+   "t": "PHI",
+   "c": 721008,
    "h": null
   },
   {
    "n": "Samaje Perine",
    "p": "RB",
    "t": "CIN",
-   "c": 750988,
+   "c": 719384,
    "h": "triccster"
   },
   {
    "n": "DJ Uiagalelei",
    "p": "QB",
    "t": "LAC",
-   "c": 708903,
+   "c": 703170,
    "h": null
   },
   {
-   "n": "Ted Hurst III",
-   "p": "WR",
-   "t": "TB",
-   "c": 658914,
-   "h": null
-  },
-  {
-   "n": "Geno Smith",
+   "n": "Fernando Mendoza",
    "p": "QB",
-   "t": "NYJ",
-   "c": 653576,
-   "h": "Jbird531"
+   "t": "LV",
+   "c": 641944,
+   "h": null
   }
  ],
  "drop": [
@@ -113,106 +113,106 @@
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 1791558,
+   "c": 1642968,
    "h": null
   },
   {
    "n": "Detroit Lions",
    "p": "DEF",
    "t": "DET",
-   "c": 1487025,
+   "c": 1356696,
+   "h": null
+  },
+  {
+   "n": "Aaron Rodgers",
+   "p": "QB",
+   "t": null,
+   "c": 1116940,
    "h": null
   },
   {
    "n": "Seth McGowan",
    "p": "RB",
    "t": "IND",
-   "c": 1170200,
+   "c": 1033776,
    "h": "TuanonStan"
-  },
-  {
-   "n": "Aaron Rodgers",
-   "p": "QB",
-   "t": null,
-   "c": 1083056,
-   "h": null
   },
   {
    "n": "Mark Andrews",
    "p": "TE",
    "t": "BAL",
-   "c": 938655,
+   "c": 899424,
+   "h": null
+  },
+  {
+   "n": "Deshaun Watson",
+   "p": "QB",
+   "t": "CLE",
+   "c": 830376,
    "h": null
   },
   {
    "n": "Ryan Flournoy",
    "p": "WR",
    "t": "DAL",
-   "c": 763968,
+   "c": 829968,
    "h": "snelson91"
-  },
-  {
-   "n": "Pat Bryant",
-   "p": "WR",
-   "t": "DEN",
-   "c": 659960,
-   "h": "triccster"
   },
   {
    "n": "Xavier Hutchinson",
    "p": "WR",
    "t": "HOU",
-   "c": 655340,
+   "c": 670964,
    "h": "Wallner"
+  },
+  {
+   "n": "Pat Bryant",
+   "p": "WR",
+   "t": "DEN",
+   "c": 608024,
+   "h": "triccster"
   },
   {
    "n": "Elic Ayomanor",
    "p": "WR",
    "t": "TEN",
-   "c": 643288,
-   "h": null
-  },
-  {
-   "n": "Adonai Mitchell",
-   "p": "WR",
-   "t": "NYJ",
-   "c": 577232,
+   "c": 576260,
    "h": null
   },
   {
    "n": "Tank Dell",
    "p": "WR",
    "t": "HOU",
-   "c": 561240,
+   "c": 515576,
    "h": "TuanonStan"
   },
   {
-   "n": "Terrance Ferguson",
+   "n": "Adonai Mitchell",
+   "p": "WR",
+   "t": "NYJ",
+   "c": 512576,
+   "h": null
+  },
+  {
+   "n": "Malik Washington",
+   "p": "WR",
+   "t": "MIA",
+   "c": 512336,
+   "h": "PapaMidnight"
+  },
+  {
+   "n": "Darren Waller",
    "p": "TE",
-   "t": "LAR",
-   "c": 529288,
+   "t": "CAR",
+   "c": 493875,
    "h": null
   },
   {
    "n": "Courtland Sutton",
    "p": "WR",
    "t": "DEN",
-   "c": 498465,
+   "c": 460890,
    "h": "thecreamer"
-  },
-  {
-   "n": "Puka Nacua",
-   "p": "WR",
-   "t": "LAR",
-   "c": 452886,
-   "h": "Colt45Johnson"
-  },
-  {
-   "n": "Devin Singletary",
-   "p": "RB",
-   "t": "NYG",
-   "c": 441387,
-   "h": "butterygoop"
   }
  ]
 }

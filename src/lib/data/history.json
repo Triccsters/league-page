@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:20:20+00:00",
+ "generated": "2026-12-01T13:20:24+00:00",
  "site": {
   "league_name": "FL Players",
   "season": 2026,
@@ -17344,6 +17344,72 @@
    108.9,
    "snelson91",
    130.06,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "Wallner",
+   83.1,
+   "butterygoop",
+   128.94,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "TuanonStan",
+   120.04,
+   "PapaMidnight",
+   109.04,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "triccster",
+   92.0,
+   "Jbird531",
+   86.5,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "YoungBuck04",
+   113.22,
+   "Colt45Johnson",
+   117.24,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "RockMNwild",
+   120.74,
+   "brettmn13",
+   77.82,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "snelson91",
+   127.96,
+   "thecreamer",
+   118.66,
    false,
    null
   ]

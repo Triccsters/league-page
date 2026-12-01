@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "through_week": 11,
+ "through_week": 12,
  "dynasty": false,
  "projections": "Sleeper",
  "groups": [
@@ -21,76 +21,76 @@
      ],
      "rows": [
       [
-       "@@YoungBuck04",
-       121.5,
-       108.1,
-       13.4
-      ],
-      [
        "@@snelson91",
-       128.5,
-       115.6,
-       12.9
+       137.6,
+       116.6,
+       21.0
       ],
       [
        "@@PapaMidnight",
-       107.5,
-       99.4,
-       8.1
+       118.6,
+       100.2,
+       18.4
+      ],
+      [
+       "@@YoungBuck04",
+       116.3,
+       108.6,
+       7.8
       ],
       [
        "@@brettmn13",
-       108.5,
-       102.0,
-       6.5
+       106.7,
+       100.0,
+       6.7
       ],
       [
        "@@Colt45Johnson",
-       104.0,
-       104.5,
-       -0.5
-      ],
-      [
-       "@@triccster",
-       96.2,
-       99.0,
-       -2.8
-      ],
-      [
-       "@@RockMNwild",
-       99.6,
-       102.6,
-       -2.9
-      ],
-      [
-       "@@TuanonStan",
-       108.3,
-       115.4,
-       -7.1
-      ],
-      [
-       "@@Wallner",
-       96.5,
-       104.3,
-       -7.8
-      ],
-      [
-       "@@butterygoop",
-       108.7,
-       117.5,
-       -8.8
+       107.6,
+       105.6,
+       2.0
       ],
       [
        "@@thecreamer",
-       83.4,
-       92.9,
-       -9.5
+       95.0,
+       95.0,
+       -0.0
+      ],
+      [
+       "@@RockMNwild",
+       102.1,
+       104.1,
+       -2.0
+      ],
+      [
+       "@@butterygoop",
+       114.1,
+       118.5,
+       -4.4
+      ],
+      [
+       "@@triccster",
+       89.6,
+       98.4,
+       -8.8
+      ],
+      [
+       "@@Wallner",
+       93.7,
+       102.6,
+       -8.9
+      ],
+      [
+       "@@TuanonStan",
+       106.0,
+       115.8,
+       -9.8
       ],
       [
        "@@Jbird531",
-       82.5,
-       100.4,
-       -17.9
+       89.0,
+       99.3,
+       -10.3
       ]
      ]
     },
@@ -109,8 +109,8 @@
       [
        "@@thecreamer",
        "Bryce Young",
-       115.1,
-       8,
+       135.3,
+       9,
        "$20"
       ],
       [
@@ -130,8 +130,8 @@
       [
        "@@YoungBuck04",
        "Jordan Love",
-       84.2,
-       4,
+       92.8,
+       5,
        "$12"
       ],
       [
@@ -144,22 +144,22 @@
       [
        "@@brettmn13",
        "Jonah Coleman",
-       68.1,
-       3,
-       "$35"
-      ],
-      [
-       "@@butterygoop",
-       "Kirk Cousins",
-       63.6,
+       79.3,
        4,
-       "-"
+       "$35"
       ],
       [
        "@@Wallner",
        "Spencer Shrader",
-       61.0,
-       8,
+       73.0,
+       9,
+       "-"
+      ],
+      [
+       "@@butterygoop",
+       "Kirk Cousins",
+       72.8,
+       5,
        "-"
       ]
      ],
@@ -179,73 +179,73 @@
       [
        "@@YoungBuck04",
        22,
-       404.4,
+       451.8,
        "$86"
-      ],
-      [
-       "@@brettmn13",
-       26,
-       308.0,
-       "$78"
       ],
       [
        "@@Colt45Johnson",
        43,
-       300.9,
+       366.5,
        "$44"
+      ],
+      [
+       "@@brettmn13",
+       26,
+       334.2,
+       "$78"
       ],
       [
        "@@thecreamer",
        11,
-       257.1,
+       286.3,
        "$56"
       ],
       [
        "@@triccster",
        17,
-       222.5,
+       251.2,
        "$67"
       ],
       [
        "@@Wallner",
        26,
-       217.5,
+       246.9,
        "$55"
       ],
       [
        "@@butterygoop",
        17,
-       173.7,
+       191.8,
        "-"
       ],
       [
        "@@TuanonStan",
        22,
-       161.7,
+       176.7,
        "$80"
       ],
       [
        "@@RockMNwild",
        34,
-       160.9,
+       169.3,
        "$56"
-      ],
-      [
-       "@@Jbird531",
-       9,
-       125.1,
-       "$1"
       ],
       [
        "@@snelson91",
        15,
-       87.6,
+       135.2,
        "$21"
+      ],
+      [
+       "@@Jbird531",
+       9,
+       133.1,
+       "$1"
       ],
       [
        "@@PapaMidnight",
        6,
-       65.4,
+       79.0,
        "$5"
       ]
      ],
@@ -286,31 +286,7 @@
        "QB",
        5,
        "@@YoungBuck04",
-       84.2
-      ],
-      [
-       "@@thecreamer",
-       "Jonah Coleman",
-       "RB",
-       3,
-       "@@brettmn13",
-       68.1
-      ],
-      [
-       "@@snelson91",
-       "Jonah Coleman",
-       "RB",
-       7,
-       "@@brettmn13",
-       68.1
-      ],
-      [
-       "@@brettmn13",
-       "Kirk Cousins",
-       "QB",
-       7,
-       "@@butterygoop",
-       63.6
+       92.8
       ],
       [
        "@@triccster",
@@ -318,15 +294,39 @@
        "QB",
        3,
        "@@Colt45Johnson",
-       60.0
+       84.5
       ],
       [
-       "@@Wallner",
-       "Tre Tucker",
-       "WR",
-       4,
-       "@@RockMNwild",
-       50.5
+       "@@thecreamer",
+       "Jonah Coleman",
+       "RB",
+       3,
+       "@@brettmn13",
+       79.3
+      ],
+      [
+       "@@snelson91",
+       "Jonah Coleman",
+       "RB",
+       7,
+       "@@brettmn13",
+       79.3
+      ],
+      [
+       "@@brettmn13",
+       "Kirk Cousins",
+       "QB",
+       7,
+       "@@butterygoop",
+       72.8
+      ],
+      [
+       "@@YoungBuck04",
+       "Cam Little",
+       "K",
+       6,
+       "@@PapaMidnight",
+       62.0
       ]
      ]
     },
@@ -343,75 +343,75 @@
      "rows": [
       [
        "@@RockMNwild",
-       485.7,
-       25,
-       204.7
+       596.5,
+       27,
+       225.7
       ],
       [
        "@@triccster",
-       479.3,
+       524.9,
        14,
-       192.8
+       216.4
       ],
       [
        "@@brettmn13",
-       470.9,
-       22,
-       198.7
+       506.5,
+       23,
+       220.7
       ],
       [
        "@@YoungBuck04",
-       406.7,
-       15,
-       195.0
+       454.1,
+       16,
+       217.1
       ],
       [
        "@@Colt45Johnson",
-       319.4,
-       23,
-       197.0
+       418.5,
+       25,
+       217.8
       ],
       [
        "@@thecreamer",
-       257.1,
+       286.3,
        9,
-       202.8
+       230.8
       ],
       [
        "@@TuanonStan",
-       255.7,
+       274.3,
        18,
-       193.4
+       220.6
       ],
       [
        "@@Wallner",
-       217.5,
-       14,
-       203.5
+       246.9,
+       15,
+       232.5
       ],
       [
        "@@butterygoop",
-       188.7,
-       11,
-       191.8
-      ],
-      [
-       "@@Jbird531",
-       125.1,
-       8,
-       209.3
+       216.5,
+       12,
+       215.8
       ],
       [
        "@@snelson91",
-       87.6,
-       7,
-       199.7
+       135.2,
+       8,
+       223.3
+      ],
+      [
+       "@@Jbird531",
+       133.1,
+       8,
+       235.3
       ],
       [
        "@@PapaMidnight",
-       65.4,
+       79.0,
        4,
-       189.7
+       205.1
       ]
      ],
      "race": true
@@ -441,57 +441,57 @@
       ],
       [
        "@@YoungBuck04",
-       "94.0%",
+       "92.9%",
        "Lock",
-       "+59.6"
-      ],
-      [
-       "@@brettmn13",
-       "66.4%",
-       "Likely",
-       "+5.0"
-      ],
-      [
-       "@@snelson91",
-       "66.1%",
-       "Likely",
-       "+3.1"
-      ],
-      [
-       "@@Jbird531",
-       "65.5%",
-       "Likely",
-       "+3.5"
+       "+58.5"
       ],
       [
        "@@Colt45Johnson",
-       "57.9%",
-       "Bubble",
-       -11.3
+       "88.2%",
+       "Likely",
+       "+19.0"
+      ],
+      [
+       "@@snelson91",
+       "83.4%",
+       "Likely",
+       "+20.4"
       ],
       [
        "@@RockMNwild",
-       "41.9%",
+       "64.2%",
        "Bubble",
-       "+17.4"
+       "+39.7"
       ],
       [
-       "@@Wallner",
-       "5.0%",
-       "Long shot",
-       -35.2
+       "@@Jbird531",
+       "36.5%",
+       "Bubble",
+       -25.5
+      ],
+      [
+       "@@brettmn13",
+       "32.4%",
+       "Fading",
+       -29.0
       ],
       [
        "@@triccster",
-       "2.3%",
+       "2.2%",
        "Long shot",
-       -33.8
+       -33.9
+      ],
+      [
+       "@@Wallner",
+       "0.3%",
+       "Long shot",
+       -39.9
       ],
       [
        "@@thecreamer",
-       "0.9%",
+       "0.0%",
        "Long shot",
-       -27.3
+       -28.2
       ],
       [
        "@@PapaMidnight",
@@ -557,75 +557,75 @@
      "rows": [
       [
        "@@butterygoop",
-       1292.7,
-       1221.8,
-       70.9
+       1421.7,
+       1331.7,
+       89.9
       ],
       [
        "@@YoungBuck04",
-       1189.6,
-       1152.0,
-       37.6
-      ],
-      [
-       "@@Wallner",
-       1147.5,
-       1129.7,
-       17.8
+       1302.8,
+       1261.5,
+       41.3
       ],
       [
        "@@snelson91",
-       1271.3,
-       1268.4,
-       2.9
+       1399.3,
+       1377.5,
+       21.8
       ],
       [
        "@@Colt45Johnson",
-       1149.9,
-       1163.7,
-       -13.8
+       1267.1,
+       1257.3,
+       9.8
       ],
       [
-       "@@RockMNwild",
-       1128.3,
-       1153.4,
-       -25.1
-      ],
-      [
-       "@@PapaMidnight",
-       1093.4,
-       1124.1,
-       -30.7
-      ],
-      [
-       "@@brettmn13",
-       1122.0,
-       1156.7,
-       -34.7
+       "@@Wallner",
+       1230.6,
+       1222.4,
+       8.2
       ],
       [
        "@@TuanonStan",
-       1269.6,
-       1306.7,
-       -37.2
+       1389.6,
+       1408.7,
+       -19.1
+      ],
+      [
+       "@@RockMNwild",
+       1249.0,
+       1275.5,
+       -26.4
+      ],
+      [
+       "@@PapaMidnight",
+       1202.5,
+       1238.4,
+       -36.0
       ],
       [
        "@@triccster",
-       1088.8,
-       1144.9,
-       -56.2
-      ],
-      [
-       "@@Jbird531",
-       1104.8,
-       1168.1,
-       -63.3
+       1180.8,
+       1239.3,
+       -58.6
       ],
       [
        "@@thecreamer",
-       1021.9,
-       1107.8,
-       -85.9
+       1140.5,
+       1204.5,
+       -64.0
+      ],
+      [
+       "@@brettmn13",
+       1199.8,
+       1265.1,
+       -65.2
+      ],
+      [
+       "@@Jbird531",
+       1191.3,
+       1271.6,
+       -80.3
       ]
      ]
     },
@@ -642,6 +642,38 @@
       "Lost by"
      ],
      "rows": [
+      [
+       12,
+       "@@PapaMidnight",
+       "@@TuanonStan",
+       "Tyler Allgeier (RB) 16.1",
+       "Saquon Barkley 0.7",
+       11.0
+      ],
+      [
+       12,
+       "@@thecreamer",
+       "@@snelson91",
+       "Pittsburgh Steelers (DEF) 28.0",
+       "Los Angeles Chargers 0.0",
+       9.3
+      ],
+      [
+       12,
+       "@@Jbird531",
+       "@@triccster",
+       "Pittsburgh Steelers (DEF) 28.0",
+       "Houston Texans 2.0",
+       5.5
+      ],
+      [
+       12,
+       "@@YoungBuck04",
+       "@@Colt45Johnson",
+       "Joe Milton (QB) 30.7",
+       "Jordan Love 8.6",
+       4.0
+      ],
       [
        11,
        "@@triccster",
@@ -910,7 +942,7 @@
     {
      "id": "market",
      "title": "Trade market",
-     "note": "Need: a starting group in the bottom third of the league on rest-of-season projections. Surplus: a bench player close to what the middle team starts at that spot. Over 3 weeks of projections.",
+     "note": "Need: a starting group in the bottom third of the league on rest-of-season projections. Surplus: a bench player close to what the middle team starts at that spot. Over 2 weeks of projections.",
      "cols": [
       "Team",
       "Surplus",
@@ -922,73 +954,73 @@
        "@@Colt45Johnson",
        "TE",
        "RB, WR",
-       "QB 4 RB 9 WR 12 TE 5"
+       "QB 4 RB 10 WR 12 TE 4"
       ],
       [
        "@@Jbird531",
        "-",
        "RB, TE",
-       "QB 6 RB 11 WR 1 TE 11"
+       "QB 6 RB 12 WR 1 TE 11"
       ],
       [
        "@@PapaMidnight",
        "RB",
-       "QB",
-       "QB 12 RB 3 WR 8 TE 7"
+       "QB, WR",
+       "QB 12 RB 5 WR 11 TE 6"
       ],
       [
        "@@Wallner",
        "-",
-       "QB, TE",
-       "QB 11 RB 8 WR 6 TE 10"
+       "TE",
+       "QB 5 RB 8 WR 6 TE 10"
       ],
       [
        "@@YoungBuck04",
        "RB",
-       "WR, TE",
-       "QB 7 RB 6 WR 10 TE 9"
+       "QB, WR, TE",
+       "QB 9 RB 4 WR 10 TE 9"
+      ],
+      [
+       "@@brettmn13",
+       "RB, WR",
+       "TE",
+       "QB 8 RB 7 WR 3 TE 12"
       ],
       [
        "@@butterygoop",
-       "WR",
+       "RB, WR",
        "QB",
-       "QB 9 RB 5 WR 2 TE 1"
+       "QB 10 RB 2 WR 2 TE 2"
       ],
       [
        "@@snelson91",
-       "RB",
+       "RB, TE",
        "WR",
-       "QB 8 RB 1 WR 11 TE 3"
+       "QB 7 RB 1 WR 9 TE 3"
       ],
       [
        "@@thecreamer",
-       "TE",
-       "QB, RB, WR",
-       "QB 10 RB 10 WR 9 TE 6"
+       "WR, TE",
+       "QB, RB",
+       "QB 11 RB 9 WR 8 TE 5"
       ],
       [
        "@@triccster",
-       "QB, WR",
-       "RB, TE",
-       "QB 2 RB 12 WR 4 TE 12"
+       "QB, TE",
+       "RB",
+       "QB 2 RB 11 WR 5 TE 7"
       ],
       [
        "@@RockMNwild",
-       "RB",
+       "RB, TE",
        "-",
-       "QB 3 RB 2 WR 5 TE 8"
+       "QB 3 RB 3 WR 7 TE 8"
       ],
       [
        "@@TuanonStan",
        "WR",
        "-",
-       "QB 1 RB 4 WR 7 TE 2"
-      ],
-      [
-       "@@brettmn13",
-       "RB",
-       "-",
-       "QB 5 RB 7 WR 3 TE 4"
+       "QB 1 RB 6 WR 4 TE 1"
       ]
      ]
     },
@@ -1012,7 +1044,13 @@
       [
        "@@Colt45Johnson",
        "TE",
-       "@@triccster",
+       "@@brettmn13",
+       "RB/WR"
+      ],
+      [
+       "@@PapaMidnight",
+       "RB",
+       "@@thecreamer",
        "WR"
       ],
       [
@@ -1025,25 +1063,43 @@
        "@@YoungBuck04",
        "RB",
        "@@thecreamer",
-       "TE"
+       "WR/TE"
       ],
       [
        "@@YoungBuck04",
        "RB",
        "@@triccster",
-       "WR"
+       "QB/TE"
+      ],
+      [
+       "@@brettmn13",
+       "WR",
+       "@@snelson91",
+       "TE"
+      ],
+      [
+       "@@brettmn13",
+       "RB",
+       "@@thecreamer",
+       "TE"
+      ],
+      [
+       "@@brettmn13",
+       "RB",
+       "@@triccster",
+       "TE"
+      ],
+      [
+       "@@butterygoop",
+       "RB",
+       "@@triccster",
+       "QB"
       ],
       [
        "@@snelson91",
        "RB",
-       "@@triccster",
-       "WR"
-      ],
-      [
        "@@thecreamer",
-       "TE",
-       "@@triccster",
-       "QB/WR"
+       "WR"
       ]
      ]
     },
@@ -1062,91 +1118,91 @@
        "@@triccster",
        "Jared Goff",
        "QB DET",
-       19.3
+       19.1
       ],
       [
-       "@@PapaMidnight",
-       "Cam Skattebo",
-       "RB NYG",
-       13.0
+       "@@butterygoop",
+       "Bhayshul Tuten",
+       "RB JAX",
+       12.9
       ],
       [
-       "@@RockMNwild",
-       "Rhamondre Stevenson",
-       "RB NE",
-       11.7
+       "@@brettmn13",
+       "Rashee Rice",
+       "WR KC",
+       11.8
       ],
       [
        "@@butterygoop",
        "DeVonta Smith",
        "WR PHI",
-       11.4
-      ],
-      [
-       "@@triccster",
-       "CeeDee Lamb",
-       "WR DAL",
-       10.4
+       11.6
       ],
       [
        "@@brettmn13",
-       "Zach Charbonnet",
-       "RB SEA",
-       10.3
+       "Josh Jacobs",
+       "RB GB",
+       11.5
+      ],
+      [
+       "@@thecreamer",
+       "DJ Moore",
+       "WR BUF",
+       10.9
+      ],
+      [
+       "@@TuanonStan",
+       "Carnell Tate",
+       "WR TEN",
+       10.8
+      ],
+      [
+       "@@RockMNwild",
+       "Jaylen Warren",
+       "RB PIT",
+       10.8
       ],
       [
        "@@butterygoop",
        "Jalen Coker",
        "WR CAR",
-       10.1
+       10.3
       ],
       [
        "@@PapaMidnight",
        "Jordan Mason",
        "RB MIN",
-       10.1
-      ],
-      [
-       "@@YoungBuck04",
-       "Emmett Johnson",
-       "RB KC",
-       9.9
-      ],
-      [
-       "@@YoungBuck04",
-       "Blake Corum",
-       "RB LAR",
-       9.8
+       10.2
       ],
       [
        "@@brettmn13",
        "Aaron Jones Sr.",
        "RB MIN",
-       9.8
+       10.1
       ],
       [
-       "@@snelson91",
-       "David Montgomery",
-       "RB HOU",
-       9.2
+       "@@brettmn13",
+       "Travis Etienne Jr.",
+       "RB NO",
+       9.7
       ],
       [
-       "@@TuanonStan",
-       "Tee Higgins",
-       "WR CIN",
-       8.9
-      ],
-      [
-       "@@butterygoop",
-       "KC Concepcion Jr.",
-       "WR CLE",
-       8.8
+       "@@YoungBuck04",
+       "Blake Corum",
+       "RB LAR",
+       9.5
       ],
       [
        "@@Colt45Johnson",
        "T.J. Hockenson",
        "TE MIN",
-       8.6
+       8.9
+      ],
+      [
+       "@@snelson91",
+       "David Montgomery",
+       "RB HOU",
+       8.4
       ]
      ]
     }
@@ -1171,74 +1227,74 @@
       [
        1,
        "@@butterygoop",
-       38.5,
-       "Tyler Shough, J.J. McCarthy, Jalen Coker"
+       38.6,
+       "Tyler Shough, J.J. McCarthy, DeVonta Smith"
       ],
       [
        2,
        "@@triccster",
-       34.9,
-       "Jared Goff, Jakobi Meyers, DK Metcalf"
+       34.1,
+       "Jared Goff, Brenton Strange, Jakobi Meyers"
       ],
       [
        3,
-       "@@snelson91",
-       29.6,
-       "Matthew Stafford, Chris Rodriguez Jr., Dalton Kincaid"
+       "@@brettmn13",
+       31.3,
+       "Josh Jacobs, Aaron Jones Sr., Travis Etienne Jr."
       ],
       [
        4,
-       "@@brettmn13",
-       27.1,
-       "Aaron Jones Sr., Parker Washington, Josh Jacobs"
+       "@@snelson91",
+       27.8,
+       "Matthew Stafford, Dalton Kincaid, Tyrone Tracy Jr."
       ],
       [
        5,
-       "@@PapaMidnight",
-       23.9,
-       "Jordan Mason, Malik Washington, Keon Coleman"
+       "@@RockMNwild",
+       21.9,
+       "Kyle Pitts Sr., Rico Dowdle, Juwan Johnson"
       ],
       [
        6,
-       "@@thecreamer",
-       23.7,
-       "Jonathan Taylor, Chig Okonkwo, Kalif Raymond"
+       "@@PapaMidnight",
+       21.4,
+       "Cam Skattebo, Keon Coleman, Pat Freiermuth"
       ],
       [
        7,
-       "@@YoungBuck04",
-       23.1,
-       "Blake Corum, Chimere Dike, Konata Mumpfield"
+       "@@thecreamer",
+       21.2,
+       "Chig Okonkwo, Jonathan Taylor, Kalif Raymond"
       ],
       [
        8,
-       "@@RockMNwild",
-       22.3,
-       "Garrett Wilson, Kyle Pitts Sr., Rico Dowdle"
+       "@@TuanonStan",
+       20.7,
+       "Caleb Douglas, Kyle Monangai, Javonte Williams"
       ],
       [
        9,
-       "@@Jbird531",
-       22.1,
-       "Geno Smith, Denzel Boston, Braelon Allen"
+       "@@Colt45Johnson",
+       20.4,
+       "Jordan Addison, Deebo Samuel Sr., Jonathon Brooks"
       ],
       [
        10,
-       "@@TuanonStan",
-       21.9,
-       "Dylan Sampson, Caleb Douglas, Kyle Monangai"
+       "@@Jbird531",
+       18.8,
+       "Geno Smith, Josh Downs, Rachaad White"
       ],
       [
        11,
-       "@@Wallner",
+       "@@YoungBuck04",
        18.7,
-       "Woody Marks, Xavier Hutchinson, Alvin Kamara"
+       "Davante Adams, Emmett Johnson, Konata Mumpfield"
       ],
       [
        12,
-       "@@Colt45Johnson",
-       16.8,
-       "Deebo Samuel Sr., Jordan Addison, Brian Thomas Jr."
+       "@@Wallner",
+       16.3,
+       "Ashton Jeanty, Xavier Hutchinson, Omar Cooper Jr."
       ]
      ]
     },
@@ -1254,63 +1310,63 @@
      "rows": [
       [
        "@@PapaMidnight",
-       162.6,
+       177.2,
        "88%"
       ],
       [
        "@@RockMNwild",
-       157.9,
-       "87%"
+       164.0,
+       "88%"
       ],
       [
        "@@butterygoop",
-       141.6,
-       "91%"
+       161.0,
+       "90%"
       ],
       [
        "@@triccster",
-       133.6,
+       150.4,
        "89%"
-      ],
-      [
-       "@@Wallner",
-       128.1,
-       "90%"
       ],
       [
        "@@Jbird531",
-       127.2,
-       "89%"
+       150.3,
+       "88%"
       ],
       [
-       "@@snelson91",
-       119.1,
-       "92%"
-      ],
-      [
-       "@@brettmn13",
-       117.6,
+       "@@Wallner",
+       140.1,
        "90%"
       ],
       [
-       "@@thecreamer",
-       110.7,
-       "91%"
-      ],
-      [
-       "@@YoungBuck04",
-       101.3,
+       "@@snelson91",
+       127.7,
        "92%"
       ],
       [
+       "@@thecreamer",
+       127.1,
+       "90%"
+      ],
+      [
+       "@@brettmn13",
+       126.0,
+       "90%"
+      ],
+      [
+       "@@YoungBuck04",
+       105.0,
+       "93%"
+      ],
+      [
        "@@TuanonStan",
-       87.4,
-       "94%"
+       102.8,
+       "93%"
       ],
       [
        "@@Colt45Johnson",
-       70.2,
-       "94%"
+       82.9,
+       "93%"
       ]
      ]
     },
@@ -1369,75 +1425,75 @@
      "rows": [
       [
        "@@TuanonStan",
-       "93.9%",
-       11,
+       "93.5%",
+       12,
        0
       ],
       [
        "@@Colt45Johnson",
-       "93.7%",
-       11,
+       "93.4%",
+       12,
        2
       ],
       [
        "@@YoungBuck04",
-       "92.4%",
-       11,
-       2
+       "92.7%",
+       12,
+       3
       ],
       [
        "@@snelson91",
-       "91.8%",
-       11,
+       "92.0%",
+       12,
        6
       ],
       [
-       "@@butterygoop",
-       "90.5%",
-       11,
-       1
-      ],
-      [
        "@@thecreamer",
-       "90.5%",
-       11,
-       2
+       "90.3%",
+       12,
+       3
       ],
       [
-       "@@Wallner",
-       "90.3%",
-       11,
-       4
+       "@@butterygoop",
+       "90.2%",
+       12,
+       1
       ],
       [
        "@@brettmn13",
        "90.2%",
-       11,
+       12,
        3
       ],
       [
+       "@@Wallner",
+       "90.1%",
+       12,
+       4
+      ],
+      [
        "@@triccster",
-       "89.2%",
-       11,
+       "88.8%",
+       12,
        4
       ],
       [
        "@@Jbird531",
-       "89.2%",
-       11,
-       2
-      ],
-      [
-       "@@PapaMidnight",
-       "87.7%",
-       11,
+       "88.4%",
+       12,
        3
       ],
       [
        "@@RockMNwild",
-       "87.4%",
-       11,
+       "88.0%",
+       12,
        3
+      ],
+      [
+       "@@PapaMidnight",
+       "87.8%",
+       12,
+       4
       ]
      ],
      "race": true
@@ -1456,23 +1512,16 @@
      "rows": [
       [
        13,
-       "@@Wallner",
-       2,
-       13.5,
-       "Spencer Shrader, Ashton Jeanty"
-      ],
-      [
-       13,
        "@@Colt45Johnson",
        2,
-       13.5,
+       9.8,
        "Jason Sanders, Derrick Henry"
       ],
       [
        13,
        "@@Jbird531",
        2,
-       12.6,
+       9.2,
        "Tyler Warren, Breece Hall"
       ]
      ]
@@ -1540,73 +1589,73 @@
      "rows": [
       [
        "@@thecreamer",
-       "28.5%",
-       "15.0%",
-       "0.9%",
-       "4-7"
+       "28.0%",
+       "6.9%",
+       "0.0%",
+       "4-8"
       ],
       [
        "@@PapaMidnight",
-       "19.1%",
-       "70.5%",
+       "24.4%",
+       "90.7%",
        "0.0%",
-       "2-9"
-      ],
-      [
-       "@@triccster",
-       "15.6%",
-       "11.6%",
-       "2.3%",
-       "4-7"
+       "2-10"
       ],
       [
        "@@Wallner",
-       "13.2%",
-       "2.8%",
-       "5.0%",
-       "4-7"
+       "13.9%",
+       "2.4%",
+       "0.3%",
+       "4-8"
       ],
       [
-       "@@Colt45Johnson",
-       "7.7%",
+       "@@triccster",
+       "11.8%",
        "0.0%",
-       "57.9%",
-       "6-5"
-      ],
-      [
-       "@@RockMNwild",
-       "5.5%",
-       "0.0%",
-       "41.9%",
-       "5-6"
+       "2.2%",
+       "5-7"
       ],
       [
        "@@Jbird531",
-       "4.9%",
+       "8.5%",
        "0.0%",
-       "65.5%",
-       "6-5"
+       "36.5%",
+       "6-6"
       ],
       [
        "@@brettmn13",
+       "7.0%",
+       "0.0%",
+       "32.4%",
+       "6-6"
+      ],
+      [
+       "@@RockMNwild",
        "3.4%",
        "0.0%",
-       "66.4%",
-       "6-5"
+       "64.2%",
+       "6-6"
+      ],
+      [
+       "@@Colt45Johnson",
+       "1.9%",
+       "0.0%",
+       "88.2%",
+       "7-5"
       ],
       [
        "@@snelson91",
-       "1.8%",
+       "0.6%",
        "0.0%",
-       "66.1%",
-       "5-6"
+       "83.4%",
+       "6-6"
       ],
       [
        "@@YoungBuck04",
-       "0.5%",
+       "0.4%",
        "0.0%",
-       "94.0%",
-       "7-4"
+       "92.9%",
+       "7-5"
       ]
      ]
     },
@@ -1627,14 +1676,14 @@
        "@@Wallner",
        "Brock Purdy",
        "QB",
-       5
+       11
       ],
       [
        "11.01",
        "@@snelson91",
        "Patrick Mahomes",
        "QB",
-       7
+       10
       ],
       [
        "10.01",
@@ -1644,18 +1693,18 @@
        2
       ],
       [
-       "13.07",
-       "@@Jbird531",
-       "Braelon Allen",
-       "RB",
-       51
-      ],
-      [
        "15.06",
        "@@Colt45Johnson",
        "Kyler Murray",
        "QB",
-       74
+       76
+      ],
+      [
+       "13.07",
+       "@@Jbird531",
+       "Braelon Allen",
+       "RB",
+       54
       ],
       [
        "10.03",
@@ -1683,7 +1732,7 @@
        "@@triccster",
        "De'Von Achane",
        "RB",
-       82
+       83
       ],
       [
        "2.09",
@@ -1697,28 +1746,28 @@
        "@@PapaMidnight",
        "Saquon Barkley",
        "RB",
-       55
+       58
       ],
       [
        "5.01",
        "@@snelson91",
        "Terry McLaurin",
        "WR",
-       91
+       92
       ],
       [
        "3.07",
        "@@Jbird531",
        "Breece Hall",
        "RB",
-       65
+       68
       ],
       [
        "3.12",
        "@@PapaMidnight",
        "Cam Skattebo",
        "RB",
-       68
+       67
       ]
      ]
     },

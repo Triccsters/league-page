@@ -1,7 +1,7 @@
 {
- "read_at": "2026-11-30T13:20+00:00",
+ "read_at": "2026-12-01T13:20+00:00",
  "days": 7,
- "count": 91,
+ "count": 93,
  "items": [
   {
    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
@@ -104,86 +104,7 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 20.0
-  },
-  {
-   "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-   "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-   "date": "2026-11-28",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Brock Purdy",
-    "Mac Jones"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 17.5
+   "score": 19.0
   },
   {
    "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
@@ -253,9 +174,153 @@
    "score": 16.5
   },
   {
-   "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-   "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
-   "date": "2026-11-29",
+   "headline": "49ers optimistic QB Purdy will return to practice this week",
+   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "SF"
+   ],
+   "named": [
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Brock Purdy"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Mac Jones",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+   "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "WAS"
+   ],
+   "named": [
+    {
+     "n": "Antonio Williams",
+     "p": "WR",
+     "t": "WAS",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Brandon Aiyuk",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Antonio Williams"
+   ],
+   "ripple": [
+    {
+     "n": "Jayden Daniels",
+     "p": "QB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Jacory Croskey-Merritt",
+     "p": "RB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Stefon Diggs",
+     "p": "WR",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Rachaad White",
+     "p": "RB",
+     "t": "WAS",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Chig Okonkwo",
+     "p": "TE",
+     "t": "WAS",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 15.5
+  },
+  {
+   "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+   "date": "2026-11-30",
    "kind": "news",
    "teams": [
     "CIN"
@@ -266,6 +331,12 @@
      "p": "QB",
      "t": "CIN",
      "h": "RockMNwild"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
     }
    ],
    "lead": [
@@ -277,12 +348,6 @@
      "p": "TE",
      "t": "CIN",
      "h": "Wallner"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
     },
     {
      "n": "Samaje Perine",
@@ -310,7 +375,7 @@
     "Wallner",
     "triccster"
    ],
-   "score": 14.5
+   "score": 15.0
   },
   {
    "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
@@ -433,175 +498,42 @@
    "score": 14.5
   },
   {
-   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 13.5
-  },
-  {
-   "headline": "Commanders' Antonio Williams set for MRI on right knee",
-   "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+   "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
    "date": "2026-11-30",
    "kind": "news",
    "teams": [
-    "WAS"
+    "MIA"
    ],
    "named": [
     {
-     "n": "Antonio Williams",
+     "n": "Malik Washington",
      "p": "WR",
-     "t": "WAS",
-     "h": "YoungBuck04"
+     "t": "MIA",
+     "h": "PapaMidnight"
     }
    ],
    "lead": [
-    "Antonio Williams"
+    "Malik Washington"
    ],
    "ripple": [
     {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
+     "n": "Caleb Douglas",
+     "p": "WR",
+     "t": "MIA",
+     "h": "TuanonStan"
     },
     {
-     "n": "Jacory Croskey-Merritt",
+     "n": "Ollie Gordon II",
      "p": "RB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Stefon Diggs",
-     "p": "WR",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Rachaad White",
-     "p": "RB",
-     "t": "WAS",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Chig Okonkwo",
-     "p": "TE",
-     "t": "WAS",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
-   "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "A.J. Brown",
-     "p": "WR",
-     "t": "NE",
+     "t": "MIA",
      "h": "YoungBuck04"
     }
    ],
-   "lead": [
-    "A.J. Brown"
-   ],
-   "ripple": [
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
-     "h": "thecreamer"
-    }
-   ],
    "managers": [
-    "RockMNwild",
-    "YoungBuck04",
-    "thecreamer"
+    "PapaMidnight",
+    "TuanonStan",
+    "YoungBuck04"
    ],
    "score": 13.0
   },
@@ -672,151 +604,6 @@
    "score": 13.0
   },
   {
-   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [
-    "Colston Loveland"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-   "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-   "date": "2026-11-26",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Brock Purdy"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 13.0
-  },
-  {
    "headline": "Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation",
    "url": "https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause",
    "date": "2026-11-30",
@@ -876,64 +663,271 @@
    "score": 12.5
   },
   {
-   "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
-   "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
    "date": "2026-11-27",
    "kind": "news",
    "teams": [
-    "BUF"
+    "CHI"
    ],
    "named": [
     {
-     "n": "Josh Allen",
+     "n": "Caleb Williams",
      "p": "QB",
-     "t": "BUF",
-     "h": "TuanonStan"
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     }
    ],
    "lead": [
-    "Josh Allen"
+    "Caleb Williams"
    ],
    "ripple": [
     {
-     "n": "James Cook III",
+     "n": "Kyle Monangai",
      "p": "RB",
-     "t": "BUF",
-     "h": "Wallner"
+     "t": "CHI",
+     "h": "TuanonStan"
     },
     {
-     "n": "Keon Coleman",
+     "n": "Luther Burden III",
      "p": "WR",
-     "t": "BUF",
-     "h": "PapaMidnight"
+     "t": "CHI",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Dalton Kincaid",
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
      "p": "TE",
-     "t": "BUF",
-     "h": "snelson91"
+     "t": "CHI",
+     "h": "brettmn13"
     },
     {
-     "n": "Khalil Shakir",
+     "n": "Kalif Raymond",
      "p": "WR",
-     "t": "BUF",
-     "h": "snelson91"
-    },
-    {
-     "n": "DJ Moore",
-     "p": "WR",
-     "t": "BUF",
+     "t": "CHI",
      "h": "thecreamer"
     }
    ],
    "managers": [
-    "PapaMidnight",
+    "Colt45Johnson",
+    "Jbird531",
     "TuanonStan",
-    "Wallner",
-    "snelson91",
+    "YoungBuck04",
+    "brettmn13",
     "thecreamer"
    ],
    "score": 12.5
+  },
+  {
+   "headline": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
+   "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+   "date": "2026-12-01",
+   "kind": "news",
+   "teams": [
+    "CAR"
+   ],
+   "named": [
+    {
+     "n": "Chuba Hubbard",
+     "p": "RB",
+     "t": "CAR",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Chuba Hubbard"
+   ],
+   "ripple": [
+    {
+     "n": "Tetairoa McMillan",
+     "p": "WR",
+     "t": "CAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jalen Coker",
+     "p": "WR",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jonathon Brooks",
+     "p": "RB",
+     "t": "CAR",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Bryce Young",
+     "p": "QB",
+     "t": "CAR",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Wallner",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 12.0
+  },
+  {
+   "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
+   "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
+   "date": "2026-12-01",
+   "kind": "news",
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "named": [],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Tetairoa McMillan",
+     "p": "WR",
+     "t": "CAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jalen Coker",
+     "p": "WR",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Chuba Hubbard",
+     "p": "RB",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jonathon Brooks",
+     "p": "RB",
+     "t": "CAR",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Bryce Young",
+     "p": "QB",
+     "t": "CAR",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Emeka Egbuka",
+     "p": "WR",
+     "t": "TB",
+     "h": "Wallner"
+    },
+    {
+     "n": "Bucky Irving",
+     "p": "RB",
+     "t": "TB",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Kenny Gainwell",
+     "p": "RB",
+     "t": "TB",
+     "h": "RockMNwild"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
+    "Wallner",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 12.0
+  },
+  {
+   "headline": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
+   "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "IND",
+    "NYG"
+   ],
+   "named": [],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Seth McGowan",
+     "p": "RB",
+     "t": "IND",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Tyler Warren",
+     "p": "TE",
+     "t": "IND",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Jonathan Taylor",
+     "p": "RB",
+     "t": "IND",
+     "h": "thecreamer"
+    },
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Devin Singletary",
+     "p": "RB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "PapaMidnight",
+    "TuanonStan",
+    "butterygoop",
+    "snelson91",
+    "thecreamer"
+   ],
+   "score": 12.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",
