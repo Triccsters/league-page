@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-01T13:20+00:00",
+ "read_at": "2026-12-02T13:20+00:00",
  "days": 7,
- "count": 93,
+ "count": 90,
  "items": [
   {
    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
@@ -107,73 +107,6 @@
    "score": 19.0
   },
   {
-   "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-   "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "JAX"
-   ],
-   "named": [
-    {
-     "n": "Parker Washington",
-     "p": "WR",
-     "t": "JAX",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Bhayshul Tuten",
-     "p": "RB",
-     "t": "JAX",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Parker Washington",
-    "Bhayshul Tuten"
-   ],
-   "ripple": [
-    {
-     "n": "Jakobi Meyers",
-     "p": "WR",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Brenton Strange",
-     "p": "TE",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Brian Thomas Jr.",
-     "p": "WR",
-     "t": "JAX",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Trevor Lawrence",
-     "p": "QB",
-     "t": "JAX",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Chris Rodriguez Jr.",
-     "p": "RB",
-     "t": "JAX",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "brettmn13",
-    "butterygoop",
-    "snelson91",
-    "triccster"
-   ],
-   "score": 16.5
-  },
-  {
    "headline": "49ers optimistic QB Purdy will return to practice this week",
    "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
    "date": "2026-11-30",
@@ -252,67 +185,67 @@
    "score": 16.0
   },
   {
-   "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
-   "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
-   "date": "2026-11-30",
+   "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
+   "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
+   "date": "2026-11-27",
    "kind": "news",
    "teams": [
-    "WAS"
+    "JAX"
    ],
    "named": [
     {
-     "n": "Antonio Williams",
+     "n": "Parker Washington",
      "p": "WR",
-     "t": "WAS",
-     "h": "YoungBuck04"
+     "t": "JAX",
+     "h": "brettmn13"
     },
     {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
-     "h": "Colt45Johnson"
+     "n": "Bhayshul Tuten",
+     "p": "RB",
+     "t": "JAX",
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "Antonio Williams"
+    "Parker Washington",
+    "Bhayshul Tuten"
    ],
    "ripple": [
     {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Jacory Croskey-Merritt",
-     "p": "RB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Stefon Diggs",
+     "n": "Jakobi Meyers",
      "p": "WR",
-     "t": "WAS",
+     "t": "JAX",
      "h": "triccster"
     },
     {
-     "n": "Rachaad White",
-     "p": "RB",
-     "t": "WAS",
-     "h": "Jbird531"
+     "n": "Brenton Strange",
+     "p": "TE",
+     "t": "JAX",
+     "h": "triccster"
     },
     {
-     "n": "Chig Okonkwo",
-     "p": "TE",
-     "t": "WAS",
-     "h": "thecreamer"
+     "n": "Josh Cameron",
+     "p": "WR",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Trevor Lawrence",
+     "p": "QB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Rodriguez Jr.",
+     "p": "RB",
+     "t": "JAX",
+     "h": "snelson91"
     }
    ],
    "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "thecreamer",
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
     "triccster"
    ],
    "score": 15.5
@@ -378,6 +311,222 @@
    "score": 15.0
   },
   {
+   "headline": "Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve",
+   "url": "https://www.espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir",
+   "date": "2026-12-01",
+   "kind": "news",
+   "teams": [
+    "CAR"
+   ],
+   "named": [
+    {
+     "n": "Jonathon Brooks",
+     "p": "RB",
+     "t": "CAR",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Jonathon Brooks"
+   ],
+   "ripple": [
+    {
+     "n": "Tetairoa McMillan",
+     "p": "WR",
+     "t": "CAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jalen Coker",
+     "p": "WR",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Chuba Hubbard",
+     "p": "RB",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Bryce Young",
+     "p": "QB",
+     "t": "CAR",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Wallner",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 14.0
+  },
+  {
+   "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+   "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+   "date": "2026-12-01",
+   "kind": "news",
+   "teams": [
+    "NO"
+   ],
+   "named": [
+    {
+     "n": "Tyler Shough",
+     "p": "QB",
+     "t": "NO",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Tyler Shough"
+   ],
+   "ripple": [
+    {
+     "n": "Alvin Kamara",
+     "p": "RB",
+     "t": "NO",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jordyn Tyson",
+     "p": "WR",
+     "t": "NO",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Travis Etienne Jr.",
+     "p": "RB",
+     "t": "NO",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Olave",
+     "p": "WR",
+     "t": "NO",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "RockMNwild",
+    "Wallner",
+    "brettmn13",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 14.0
+  },
+  {
+   "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "MIA"
+   ],
+   "named": [
+    {
+     "n": "Malik Washington",
+     "p": "WR",
+     "t": "MIA",
+     "h": "PapaMidnight"
+    }
+   ],
+   "lead": [
+    "Malik Washington"
+   ],
+   "ripple": [
+    {
+     "n": "Caleb Douglas",
+     "p": "WR",
+     "t": "MIA",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Ollie Gordon II",
+     "p": "RB",
+     "t": "MIA",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "TuanonStan",
+    "YoungBuck04"
+   ],
+   "score": 13.0
+  },
+  {
+   "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
+   "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
+   "date": "2026-12-01",
+   "kind": "story",
+   "teams": [
+    "BUF",
+    "KC"
+   ],
+   "named": [
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
+    },
+    {
+     "n": "Josh Allen",
+     "p": "QB",
+     "t": "BUF",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Patrick Mahomes"
+   ],
+   "ripple": [
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Emmett Johnson",
+     "p": "RB",
+     "t": "KC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Josh Downs",
+     "p": "WR",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 12.5
+  },
+  {
    "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
    "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
    "date": "2026-11-29",
@@ -434,231 +583,6 @@
     "TuanonStan",
     "Wallner",
     "triccster"
-   ],
-   "score": 14.5
-  },
-  {
-   "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
-   "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "NO"
-   ],
-   "named": [
-    {
-     "n": "Tyler Shough",
-     "p": "QB",
-     "t": "NO",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Tyler Shough"
-   ],
-   "ripple": [
-    {
-     "n": "Alvin Kamara",
-     "p": "RB",
-     "t": "NO",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jordyn Tyson",
-     "p": "WR",
-     "t": "NO",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Juwan Johnson",
-     "p": "TE",
-     "t": "NO",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Travis Etienne Jr.",
-     "p": "RB",
-     "t": "NO",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Chris Olave",
-     "p": "WR",
-     "t": "NO",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "RockMNwild",
-    "Wallner",
-    "brettmn13",
-    "butterygoop",
-    "thecreamer"
-   ],
-   "score": 14.5
-  },
-  {
-   "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
-   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
-   "date": "2026-11-30",
-   "kind": "news",
-   "teams": [
-    "MIA"
-   ],
-   "named": [
-    {
-     "n": "Malik Washington",
-     "p": "WR",
-     "t": "MIA",
-     "h": "PapaMidnight"
-    }
-   ],
-   "lead": [
-    "Malik Washington"
-   ],
-   "ripple": [
-    {
-     "n": "Caleb Douglas",
-     "p": "WR",
-     "t": "MIA",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Ollie Gordon II",
-     "p": "RB",
-     "t": "MIA",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "TuanonStan",
-    "YoungBuck04"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
-   "url": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "WAS"
-   ],
-   "named": [
-    {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "lead": [
-    "Brandon Aiyuk"
-   ],
-   "ripple": [
-    {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Jacory Croskey-Merritt",
-     "p": "RB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Stefon Diggs",
-     "p": "WR",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Antonio Williams",
-     "p": "WR",
-     "t": "WAS",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Rachaad White",
-     "p": "RB",
-     "t": "WAS",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Chig Okonkwo",
-     "p": "TE",
-     "t": "WAS",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation",
-   "url": "https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause",
-   "date": "2026-11-30",
-   "kind": "news",
-   "teams": [
-    "MIN"
-   ],
-   "named": [
-    {
-     "n": "Kirk Cousins",
-     "p": "QB",
-     "t": "MIN",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Kirk Cousins"
-   ],
-   "ripple": [
-    {
-     "n": "Jordan Mason",
-     "p": "RB",
-     "t": "MIN",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "T.J. Hockenson",
-     "p": "TE",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jordan Addison",
-     "p": "WR",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Aaron Jones Sr.",
-     "p": "RB",
-     "t": "MIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Justin Jefferson",
-     "p": "WR",
-     "t": "MIN",
-     "h": "brettmn13"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "brettmn13",
-    "butterygoop"
    ],
    "score": 12.5
   },
@@ -853,78 +777,159 @@
    "score": 12.0
   },
   {
-   "headline": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
-   "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-   "date": "2026-11-30",
+   "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+   "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
+   "date": "2026-12-01",
    "kind": "news",
    "teams": [
-    "IND",
-    "NYG"
+    "DAL",
+    "SEA"
    ],
    "named": [],
    "lead": [],
    "ripple": [
     {
-     "n": "Seth McGowan",
+     "n": "Javonte Williams",
      "p": "RB",
-     "t": "IND",
+     "t": "DAL",
      "h": "TuanonStan"
     },
     {
-     "n": "Tyler Warren",
-     "p": "TE",
-     "t": "IND",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jonathan Taylor",
-     "p": "RB",
-     "t": "IND",
-     "h": "thecreamer"
-    },
-    {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Malik Nabers",
+     "n": "CeeDee Lamb",
      "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
+     "t": "DAL",
+     "h": "triccster"
     },
     {
-     "n": "Devin Singletary",
-     "p": "RB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
+     "n": "Dak Prescott",
+     "p": "QB",
+     "t": "DAL",
      "h": "PapaMidnight"
     },
     {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
+     "n": "Ryan Flournoy",
+     "p": "WR",
+     "t": "DAL",
      "h": "snelson91"
+    },
+    {
+     "n": "George Pickens",
+     "p": "WR",
+     "t": "DAL",
+     "h": "snelson91"
+    },
+    {
+     "n": "Cooper Kupp",
+     "p": "WR",
+     "t": "SEA",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Jaxon Smith-Njigba",
+     "p": "WR",
+     "t": "SEA",
+     "h": "Jbird531"
+    },
+    {
+     "n": "AJ Barner",
+     "p": "TE",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Jadarian Price",
+     "p": "RB",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Zach Charbonnet",
+     "p": "RB",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Emanuel Wilson",
+     "p": "RB",
+     "t": "SEA",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Jbird531",
     "PapaMidnight",
+    "RockMNwild",
     "TuanonStan",
-    "butterygoop",
+    "brettmn13",
     "snelson91",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 12.0
+  },
+  {
+   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
+   "date": "2026-11-27",
+   "kind": "news",
+   "teams": [
+    "CHI"
+   ],
+   "named": [
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Colston Loveland"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
     "thecreamer"
    ],
    "score": 12.0
