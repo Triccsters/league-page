@@ -1,0 +1,2266 @@
+{
+ "slug": "2026-w12",
+ "masthead": "FL Players Weekly",
+ "tagline": "The FL Players league newsletter · est. 2008",
+ "headline": "James and Anthony Clinch the Byes, Thanksgiving Swings the Three Closest Games, and Joey Loses a Fifth Straight",
+ "dek": "Inside: both divisions settled, the holiday games that decided three matchups and the night games ahead, the run-in with two weeks left, the bracket if the season ended today, the what-if tracker, four teams on bye, position groups, who is on IR and the moves.",
+ "lead": "James and Anthony both won, and that settled the two divisions with two weeks left. James beat Mikey 120.04 to 109.04 to take Division 2 at 10-2, Anthony beat John 128.94 to 83.10 for Division 1, and the two byes are theirs. They play each other in week 13.\n\nThe three closest games all turned on the holiday slate (see primetime). Colt beat Buckley 117.24 to 113.22 in the game of the week. T.J. beat Joey 92.00 to 86.50, ending Joey's run of eight straight wins in the series and handing him a fifth straight loss after a 6-1 start. Scott beat Nase 127.96 to 118.66 for his third straight win, with 45.7 from Jahmyr Gibbs on Thanksgiving.\n\nAustin beat Brett 120.74 to 77.82. With Scott winning and Joey losing as well, two of the six places changed hands: Scott and Austin are in the field now, Brett and Joey out.",
+ "used_notes": [],
+ "managers": [
+  {
+   "handle": "TuanonStan",
+   "arc": "Division 2 champion",
+   "mood": "up",
+   "text": "Beat Mikey (see the lead) behind Javonte Williams (31.8), Bijan Robinson (25.3) and Carnell Tate (18.1). Tee Higgins was inactive with a hamstring injury and scored 0.0 in the lineup, with Kyle Monangai's 15.4 on the bench; as of Wednesday he is not practicing. Josh Allen scored 3.54 on Thanksgiving night. His previous 10-2 starts ended in a lost final in 2016 and the 2017 title.",
+   "next": "Week 13: Anthony, the two division winners. James leads the series 8-5 but lost the week 2 meeting, and he is a 51% favorite.",
+   "outlook": "In with a bye, 59% to take the 1 seed, and 32% for the title.",
+   "odds": {
+    "playoff": 100.0,
+    "bye": 100.0,
+    "title": 31.6,
+    "proj_w": 11.1,
+    "sos_rest_rank": 2,
+    "teams": 12
+   },
+   "next_opp": "butterygoop",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 3"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Coach of the year"
+    }
+   ],
+   "nfl_hits": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "handle": "butterygoop",
+   "arc": "Five straight",
+   "mood": "up",
+   "text": "Beat John for Division 1 (see the lead), the high score of the week and its biggest margin, 45.84. Chuba Hubbard and DeVonta Smith did most of it (see primetime), Amon-Ra St. Brown added 18.1, and Jalen Coker had 25.2 on the bench. On Thanksgiving he added Tyler Shough, who is now out indefinitely with a shoulder injury (see Around the NFL). Kenneth Walker III scored 0.0 on his bench; as of Wednesday he is expected to play this week. 9-3 ties his best start through twelve weeks, from 2022.",
+   "next": "Week 13: James. Anthony won the week 2 meeting and is at 49%.",
+   "outlook": "In with a bye, 41% for the 1 seed, and the best title odds in the league, 32%.",
+   "odds": {
+    "playoff": 100.0,
+    "bye": 100.0,
+    "title": 31.9,
+    "proj_w": 10.2,
+    "sos_rest_rank": 4,
+    "teams": 12
+   },
+   "next_opp": "TuanonStan",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 1"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Who beats Sleeper's projections"
+    }
+   ],
+   "nfl_hits": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "handle": "YoungBuck04",
+   "arc": "Lost the game of the week",
+   "mood": "down",
+   "text": "Lost to Colt by 4.02 (see the lead and primetime). Emmett Johnson (17.6) and Christian McCaffrey (16.6) led it after Blake Corum, Jordan Love scored 8.62, 12.43 under his average, and Ollie Gordon II had 14.8 on the bench. He then won a receiver and a defense on waivers (see the moves).",
+   "next": "Week 13: Scott, the game of the week and a rematch of the 2023 final, with both of them starting players on Thursday night. Buckley leads the series 18-8 and is at 44%.",
+   "outlook": "94% for the playoffs and the 3 seed today.",
+   "odds": {
+    "playoff": 93.6,
+    "bye": 0.0,
+    "title": 11.6,
+    "proj_w": 8.0,
+    "sos_rest_rank": 1,
+    "teams": 12
+   },
+   "next_opp": "snelson91",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 4 (up 1)"
+    }
+   ],
+   "nfl_hits": []
+  },
+  {
+   "handle": "Colt45Johnson",
+   "arc": "Two straight",
+   "mood": "up",
+   "text": "Beat Buckley (see the lead) with C.J. Stroud (24.54) and T.J. Hockenson (15.8) behind D'Andre Swift. Deebo Samuel Sr. had 13.9 on the bench, and Brian Thomas Jr., added Saturday for Tyler Allgeier, started for 1.2 and is already gone again (see the moves).",
+   "next": "Week 13: Austin. Colt leads the series 13-11, Austin has won the last two meetings, and Colt is at 37%.",
+   "outlook": "90% for the playoffs, holding the 4 seed.",
+   "odds": {
+    "playoff": 89.9,
+    "bye": 0.0,
+    "title": 3.8,
+    "proj_w": 7.9,
+    "sos_rest_rank": 10,
+    "teams": 12
+   },
+   "next_opp": "RockMNwild",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 7 (up 3)"
+    }
+   ],
+   "nfl_hits": [
+    0,
+    4
+   ]
+  },
+  {
+   "handle": "snelson91",
+   "arc": "Three straight",
+   "mood": "up",
+   "text": "Beat Nase (see the lead) with Chris Rodriguez Jr. (21.8) and the San Francisco defense (14.0) behind Gibbs. Kyren Williams had 14.5 on the bench and Patrick Mahomes scored 7.16. He is second in the league in points, 1,399.26. As of Wednesday Williams is questionable with a toe injury and expected to play Thursday.",
+   "next": "Week 13: Buckley (see Buckley). Scott is a 56% favorite.",
+   "outlook": "81% for the playoffs, the 5 seed today.",
+   "odds": {
+    "playoff": 80.6,
+    "bye": 0.0,
+    "title": 11.6,
+    "proj_w": 7.2,
+    "sos_rest_rank": 6,
+    "teams": 12
+   },
+   "next_opp": "YoungBuck04",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 2"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Hot hand"
+    }
+   ],
+   "nfl_hits": [
+    0,
+    7
+   ]
+  },
+  {
+   "handle": "RockMNwild",
+   "arc": "Into the field",
+   "mood": "up",
+   "text": "Beat Brett by 42.92 (see the lead) behind Rhamondre Stevenson (40.0) and Joe Burrow (19.14), with Bucky Irving on Monday night. Ja'Marr Chase scored 2.0 and Dallas Goedert 1.4. As of Wednesday Burrow has a sore ankle and his coach has said he is not concerned about week 13. Austin then made the biggest claim of the week (see the moves).",
+   "next": "Week 13: Colt. Austin is a 63% favorite.",
+   "outlook": "62% for the playoffs, holding the 6 seed.",
+   "odds": {
+    "playoff": 61.9,
+    "bye": 0.0,
+    "title": 5.7,
+    "proj_w": 7.1,
+    "sos_rest_rank": 8,
+    "teams": 12
+   },
+   "next_opp": "Colt45Johnson",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 6"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: GM of the year"
+    }
+   ],
+   "nfl_hits": [
+    3
+   ]
+  },
+  {
+   "handle": "brettmn13",
+   "arc": "First team out",
+   "mood": "down",
+   "text": "Lost to Austin with the low score of the week. Trevor Lawrence (16.42), Aaron Jones Sr. (12.5) and Justin Jefferson (11.4) led it. Colston Loveland left Thanksgiving's game with a knee injury and finished at -1.0; as of Wednesday he is week to week. Wil Lutz, his kicker in the week 11 win, was dropped on Thanksgiving for Drew Stevens, who scored 9.0. The Rams defense scored 11.0 on his bench, and he dropped it this morning. His previous 6-6 starts: a missed postseason in 2016 and the 2024 title.",
+   "next": "Week 13: Nase. Nase leads the series 10-7 and won the week 2 meeting; Brett is a 66% favorite.",
+   "outlook": "36% for the playoffs.",
+   "odds": {
+    "playoff": 36.1,
+    "bye": 0.0,
+    "title": 2.2,
+    "proj_w": 7.0,
+    "sos_rest_rank": 7,
+    "teams": 12
+   },
+   "next_opp": "thecreamer",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 5 (down 1)"
+    }
+   ],
+   "nfl_hits": [
+    2
+   ]
+  },
+  {
+   "handle": "Jbird531",
+   "arc": "Five straight losses",
+   "mood": "down",
+   "text": "Lost to T.J. (see the lead). Caleb Williams (25.3), Jaxon Smith-Njigba (23.3) and Jameson Williams (11.0) led it. Breece Hall scored 2.3, 11.45 under his average, Chase Brown 3.5, and the Washington defense scored 19.0 on his bench. He has two pieces to replace in week 13 (see the bye crunch).",
+   "next": "Week 13: John. Joey has won four straight in the series, leads it 12-7, and is at 49%.",
+   "outlook": "36% for the playoffs.",
+   "odds": {
+    "playoff": 35.7,
+    "bye": 0.0,
+    "title": 1.4,
+    "proj_w": 7.1,
+    "sos_rest_rank": 12,
+    "teams": 12
+   },
+   "next_opp": "Wallner",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 9 (down 2)"
+    }
+   ],
+   "nfl_hits": [
+    0
+   ]
+  },
+  {
+   "handle": "triccster",
+   "arc": "Ended the Joey streak",
+   "mood": "up",
+   "text": "Beat Joey (see the lead), and the holiday slate did most of it (see primetime). Jacory Croskey-Merritt (14.7) led the rest, and Jared Goff had 15.82 on the bench. As of Wednesday Watson is still in the concussion protocol, Brenton Strange's status is up in the air after a concussion, and Brock Bowers, inactive with an ankle injury in week 12, is on bye in week 13.",
+   "next": "Week 13: Mikey. T.J. has won three straight in the series, leads it 9-4, and is at 55%.",
+   "outlook": "2% for the playoffs (see the run-in for what it takes).",
+   "odds": {
+    "playoff": 1.9,
+    "bye": 0.0,
+    "title": 0.1,
+    "proj_w": 5.8,
+    "sos_rest_rank": 3,
+    "teams": 12
+   },
+   "next_opp": "PapaMidnight",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 10 (up 1)"
+    }
+   ],
+   "nfl_hits": [
+    0
+   ]
+  },
+  {
+   "handle": "Wallner",
+   "arc": "Three straight losses",
+   "mood": "down",
+   "text": "Lost to Anthony (see the lead). James Cook III (19.0) led it, Mac Jones, picked up Friday for Bo Nix, scored 16.8 with Brock Purdy out, and Emeka Egbuka had 16.9 on the bench. The Tampa Bay defense started for -1.0. As of Wednesday Purdy's coach says he has a chance to practice this week.",
+   "next": "Week 13: Joey. John is at 52%.",
+   "outlook": "Under 1% for the playoffs, and 2% to finish last.",
+   "odds": {
+    "playoff": 0.3,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 4.9,
+    "sos_rest_rank": 5,
+    "teams": 12
+   },
+   "next_opp": "Jbird531",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 8 (up 1)"
+    }
+   ],
+   "nfl_hits": [
+    1
+   ]
+  },
+  {
+   "handle": "thecreamer",
+   "arc": "Six straight losses",
+   "mood": "down",
+   "text": "Lost to Scott (see the lead), and 118.66 was his best score of the season. Jonathan Taylor (31.4) and Bryce Young (20.16) led it, and Omarion Hampton had 18.9 on the bench. Kansas City at Buffalo alone would have turned it his way (see primetime). He has the league's highest chance of board duty, 29%, losing the losers bracket.",
+   "next": "Week 13: Brett. Nase is at 34%.",
+   "outlook": "No path to the playoffs with points as they stand, and 8% to finish last.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 4.8,
+    "sos_rest_rank": 9,
+    "teams": 12
+   },
+   "next_opp": "brettmn13",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 12"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Pickup of the year"
+    }
+   ],
+   "nfl_hits": [
+    0
+   ]
+  },
+  {
+   "handle": "PapaMidnight",
+   "arc": "2-10",
+   "mood": "down",
+   "text": "Lost to James (see the lead). Dak Prescott (25.54), Zay Flowers (19.5) and the Minnesota defense (18.0) led it. Saquon Barkley left Thanksgiving's game with a stinger (see the wire), and Ka'imi Fairbairn had 14.0 on the bench. Malik Washington, on his bench, is out for the season with a torn ACL.",
+   "next": "Week 13: T.J. Mikey is at 46%.",
+   "outlook": "Out of the playoff race, and 90% to finish last.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 2.9,
+    "sos_rest_rank": 11,
+    "teams": 12
+   },
+   "next_opp": "triccster",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 11 (down 3)"
+    },
+    {
+     "k": "lead",
+     "t": "Most points left on the bench"
+    }
+   ],
+   "nfl_hits": [
+    6
+   ]
+  }
+ ],
+ "moves": {
+  "intro": "No trades again, with the deadline at week 13. Austin made the biggest claim, Colt cycled through a back, a receiver and a kicker, and Anthony picked up two quarterbacks on Thanksgiving.",
+  "items": [
+   {
+    "kind": "pickup",
+    "managers": [
+     "RockMNwild"
+    ],
+    "title": "Tyler Allgeier for $16",
+    "text": "Austin claimed Tyler Allgeier for $16, dropping Dallas Goedert, over bids of $5 from Buckley and $0 from Colt. Colt had dropped Allgeier on Saturday for Brian Thomas Jr. Austin also won the Buffalo defense for $8, dropping the Giants', added Will Shipley for Juwan Johnson, and swapped Cooper Kupp for Malachi Fields this morning.",
+    "verdict": "Allgeier is the wire flip of Mikey's loss this week (see the wire)."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "YoungBuck04"
+    ],
+    "title": "Makai Lemon for $10",
+    "text": "Buckley claimed Makai Lemon for $10 over Austin's $5 and dropped Antonio Williams, who started for 5.2 in week 12. James had let Lemon go a week earlier.",
+    "verdict": "Buckley also took the Philadelphia defense and lost bids on Buffalo's and Green Bay's."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "Colt45Johnson"
+    ],
+    "title": "A kicker and a defense for the bye",
+    "text": "Colt added Brian Thomas Jr. on Saturday for Allgeier, then dropped Thomas this morning for Jason Myers, the kicker Anthony let go on Thanksgiving. He also paid $6 for the Green Bay defense and dropped the Jets', who are on bye.",
+    "verdict": "His kicker Jason Sanders is on the Jets too."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "butterygoop"
+    ],
+    "title": "Two quarterbacks on Thanksgiving",
+    "text": "Anthony added Devin Singletary for Drew Lock, then Drake Maye for Jason Myers, then Tyler Shough for Maye, all on Thanksgiving afternoon.",
+    "verdict": "Shough is now out indefinitely (see Around the NFL)."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "Wallner",
+     "brettmn13",
+     "triccster"
+    ],
+    "title": "The rest",
+    "text": "John added Mac Jones for Bo Nix on Friday. Brett added Drew Stevens for Wil Lutz on Thanksgiving, then AJ Barner for Germie Bernard and Josh Cameron for the Rams defense this morning. T.J. claimed Hunter Henry for $1, dropping Pat Bryant.",
+    "verdict": "Jones started for John that week (see John)."
+   }
+  ]
+ },
+ "trends": [
+  {
+   "title": "What twelve weeks means here",
+   "text": "Every team that was 8-4 or better after twelve weeks has made the playoffs, 39 of 39. 7-5 teams made it 81% of the time, 6-6 teams 52%, 5-7 teams twice in 21 tries, and none of the 45 teams at 4-8 or worse."
+  },
+  {
+   "title": "Scoring",
+   "text": "Week 12 averaged 107.9 a team, up from 101.4 in week 11, and the median score, 115.23, was the highest of any week this season."
+  },
+  {
+   "title": "The wire",
+   "text": "Four losses this week would have been wins with one unrostered player: Mikey's with Tyler Allgeier (16.1) in place of Saquon Barkley (0.7), Nase's and Joey's with the Pittsburgh defense (28.0) in place of the Chargers defense (0.0) and the Houston defense (2.0), and Buckley's with Joe Milton (30.7) in place of Love. Austin had dropped the Pittsburgh defense in week 11. Unrostered that week; waiver timing is not checked."
+  }
+ ],
+ "history": [
+  {
+   "title": "Week 12, all time",
+   "text": "The highest week 12 score on record is Colt's 164.12 against James in 2018. The biggest week 12 blowout was James over Nase, 153.34 to 77.56, in 2023."
+  }
+ ],
+ "ahead": "Game of the week: Buckley, 7-5, against Scott, 6-6, a rematch of the 2023 final, with the 3 and 5 seeds on the line and both starting players on Thursday night. Also: James against Anthony for the 1 seed, and Austin against Colt and Brett against Nase for the last wild cards. The trade deadline is week 13.",
+ "gotw": {
+  "week": 13,
+  "teams": [
+   "YoungBuck04",
+   "snelson91"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-02T13:20+00:00",
+  "note": "Headlines as ESPN reported them on the date shown. Injury and depth-chart news can change before kickoff.",
+  "intro": "The Thanksgiving game that moved three matchups, injuries for John's quarterback and Anthony's newest one, and a back coming off IR for Colt.",
+  "items": [
+   {
+    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+    "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+    "date": "2026-11-27",
+    "kind": "story",
+    "teams": [
+     "CHI",
+     "DET"
+    ],
+    "named": [
+     {
+      "n": "Jameson Williams",
+      "p": "WR",
+      "t": "DET",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Caleb Williams",
+      "p": "QB",
+      "t": "CHI",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Rome Odunze",
+      "p": "WR",
+      "t": "CHI",
+      "h": "thecreamer"
+     },
+     {
+      "n": "Amon-Ra St. Brown",
+      "p": "WR",
+      "t": "DET",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Jahmyr Gibbs",
+      "p": "RB",
+      "t": "DET",
+      "h": "snelson91"
+     },
+     {
+      "n": "Jared Goff",
+      "p": "QB",
+      "t": "DET",
+      "h": "triccster"
+     },
+     {
+      "n": "D'Andre Swift",
+      "p": "RB",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Kyle Monangai",
+      "p": "RB",
+      "t": "CHI",
+      "h": "TuanonStan"
+     }
+    ],
+    "lead": [
+     "Jameson Williams",
+     "Caleb Williams",
+     "Rome Odunze"
+    ],
+    "ripple": [
+     {
+      "n": "Luther Burden III",
+      "p": "WR",
+      "t": "CHI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Colston Loveland",
+      "p": "TE",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Kalif Raymond",
+      "p": "WR",
+      "t": "CHI",
+      "h": "thecreamer"
+     },
+     {
+      "n": "Sam LaPorta",
+      "p": "TE",
+      "t": "DET",
+      "h": "snelson91"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "Jbird531",
+     "TuanonStan",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop",
+     "snelson91",
+     "thecreamer",
+     "triccster"
+    ],
+    "note": "Joey, Nase, Scott, Colt, Buckley, Anthony and Brett all had starters in it (see primetime)."
+   },
+   {
+    "headline": "49ers optimistic QB Purdy will return to practice this week",
+    "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+    "date": "2026-11-30",
+    "kind": "news",
+    "teams": [
+     "SF"
+    ],
+    "named": [
+     {
+      "n": "Brock Purdy",
+      "p": "QB",
+      "t": "SF",
+      "h": "Wallner"
+     }
+    ],
+    "lead": [
+     "Brock Purdy"
+    ],
+    "ripple": [
+     {
+      "n": "Mike Evans",
+      "p": "WR",
+      "t": "SF",
+      "h": "Wallner"
+     },
+     {
+      "n": "Mac Jones",
+      "p": "QB",
+      "t": "SF",
+      "h": "Wallner"
+     },
+     {
+      "n": "Keenan Allen",
+      "p": "WR",
+      "t": "SF",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "George Kittle",
+      "p": "TE",
+      "t": "SF",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Kaelon Black",
+      "p": "RB",
+      "t": "SF",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Christian McCaffrey",
+      "p": "RB",
+      "t": "SF",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "De'Zhaun Stribling",
+      "p": "WR",
+      "t": "SF",
+      "h": "RockMNwild"
+     },
+     {
+      "n": "Deebo Samuel Sr.",
+      "p": "WR",
+      "t": "SF",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "RockMNwild",
+     "TuanonStan",
+     "Wallner",
+     "YoungBuck04"
+    ],
+    "note": "John has Purdy. He started Mac Jones in week 12."
+   },
+   {
+    "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
+    "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
+    "date": "2026-11-27",
+    "kind": "news",
+    "teams": [
+     "JAX"
+    ],
+    "named": [
+     {
+      "n": "Parker Washington",
+      "p": "WR",
+      "t": "JAX",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Bhayshul Tuten",
+      "p": "RB",
+      "t": "JAX",
+      "h": "butterygoop"
+     }
+    ],
+    "lead": [
+     "Parker Washington",
+     "Bhayshul Tuten"
+    ],
+    "ripple": [
+     {
+      "n": "Jakobi Meyers",
+      "p": "WR",
+      "t": "JAX",
+      "h": "triccster"
+     },
+     {
+      "n": "Brenton Strange",
+      "p": "TE",
+      "t": "JAX",
+      "h": "triccster"
+     },
+     {
+      "n": "Josh Cameron",
+      "p": "WR",
+      "t": "JAX",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Trevor Lawrence",
+      "p": "QB",
+      "t": "JAX",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Chris Rodriguez Jr.",
+      "p": "RB",
+      "t": "JAX",
+      "h": "snelson91"
+     }
+    ],
+    "managers": [
+     "brettmn13",
+     "butterygoop",
+     "snelson91",
+     "triccster"
+    ],
+    "note": "Brett has Washington and Anthony has Tuten."
+   },
+   {
+    "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+    "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+    "date": "2026-11-30",
+    "kind": "news",
+    "teams": [
+     "CIN"
+    ],
+    "named": [
+     {
+      "n": "Joe Burrow",
+      "p": "QB",
+      "t": "CIN",
+      "h": "RockMNwild"
+     },
+     {
+      "n": "Tee Higgins",
+      "p": "WR",
+      "t": "CIN",
+      "h": "TuanonStan"
+     }
+    ],
+    "lead": [
+     "Joe Burrow"
+    ],
+    "ripple": [
+     {
+      "n": "Mike Gesicki",
+      "p": "TE",
+      "t": "CIN",
+      "h": "Wallner"
+     },
+     {
+      "n": "Samaje Perine",
+      "p": "RB",
+      "t": "CIN",
+      "h": "triccster"
+     },
+     {
+      "n": "Ja'Marr Chase",
+      "p": "WR",
+      "t": "CIN",
+      "h": "RockMNwild"
+     },
+     {
+      "n": "Chase Brown",
+      "p": "RB",
+      "t": "CIN",
+      "h": "Jbird531"
+     }
+    ],
+    "managers": [
+     "Jbird531",
+     "RockMNwild",
+     "TuanonStan",
+     "Wallner",
+     "triccster"
+    ],
+    "note": "Austin starts Burrow. James has Tee Higgins."
+   },
+   {
+    "headline": "Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve",
+    "url": "https://www.espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir",
+    "date": "2026-12-01",
+    "kind": "news",
+    "teams": [
+     "CAR"
+    ],
+    "named": [
+     {
+      "n": "Jonathon Brooks",
+      "p": "RB",
+      "t": "CAR",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "lead": [
+     "Jonathon Brooks"
+    ],
+    "ripple": [
+     {
+      "n": "Tetairoa McMillan",
+      "p": "WR",
+      "t": "CAR",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jalen Coker",
+      "p": "WR",
+      "t": "CAR",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Chuba Hubbard",
+      "p": "RB",
+      "t": "CAR",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Bryce Young",
+      "p": "QB",
+      "t": "CAR",
+      "h": "thecreamer"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "Wallner",
+     "butterygoop",
+     "thecreamer"
+    ],
+    "note": "Colt has Brooks."
+   },
+   {
+    "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+    "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+    "date": "2026-12-01",
+    "kind": "news",
+    "teams": [
+     "NO"
+    ],
+    "named": [
+     {
+      "n": "Tyler Shough",
+      "p": "QB",
+      "t": "NO",
+      "h": "butterygoop"
+     }
+    ],
+    "lead": [
+     "Tyler Shough"
+    ],
+    "ripple": [
+     {
+      "n": "Alvin Kamara",
+      "p": "RB",
+      "t": "NO",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jordyn Tyson",
+      "p": "WR",
+      "t": "NO",
+      "h": "RockMNwild"
+     },
+     {
+      "n": "Travis Etienne Jr.",
+      "p": "RB",
+      "t": "NO",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Chris Olave",
+      "p": "WR",
+      "t": "NO",
+      "h": "thecreamer"
+     }
+    ],
+    "managers": [
+     "RockMNwild",
+     "Wallner",
+     "brettmn13",
+     "butterygoop",
+     "thecreamer"
+    ],
+    "note": "Anthony added Shough on Thanksgiving."
+   },
+   {
+    "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+    "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+    "date": "2026-11-30",
+    "kind": "news",
+    "teams": [
+     "MIA"
+    ],
+    "named": [
+     {
+      "n": "Malik Washington",
+      "p": "WR",
+      "t": "MIA",
+      "h": "PapaMidnight"
+     }
+    ],
+    "lead": [
+     "Malik Washington"
+    ],
+    "ripple": [
+     {
+      "n": "Caleb Douglas",
+      "p": "WR",
+      "t": "MIA",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Ollie Gordon II",
+      "p": "RB",
+      "t": "MIA",
+      "h": "YoungBuck04"
+     }
+    ],
+    "managers": [
+     "PapaMidnight",
+     "TuanonStan",
+     "YoungBuck04"
+    ],
+    "note": "Mikey has Washington."
+   },
+   {
+    "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
+    "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
+    "date": "2026-12-01",
+    "kind": "story",
+    "teams": [
+     "BUF",
+     "KC"
+    ],
+    "named": [
+     {
+      "n": "Patrick Mahomes",
+      "p": "QB",
+      "t": "KC",
+      "h": "snelson91"
+     },
+     {
+      "n": "Josh Allen",
+      "p": "QB",
+      "t": "BUF",
+      "h": "TuanonStan"
+     }
+    ],
+    "lead": [
+     "Patrick Mahomes"
+    ],
+    "ripple": [
+     {
+      "n": "Kenneth Walker III",
+      "p": "RB",
+      "t": "KC",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Emmett Johnson",
+      "p": "RB",
+      "t": "KC",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Josh Downs",
+      "p": "WR",
+      "t": "KC",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Travis Kelce",
+      "p": "TE",
+      "t": "KC",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Rashee Rice",
+      "p": "WR",
+      "t": "KC",
+      "h": "brettmn13"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "Jbird531",
+     "TuanonStan",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop",
+     "snelson91"
+    ],
+    "note": "Scott has Mahomes and James has Josh Allen."
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "primetime",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Primetime",
+   "title": "The holiday slate swung the three closest games",
+   "dek": "Which matchups week 12's night and holiday games touched and which they decided, and who has what riding on week 13's three night games.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Week 12, looking back"
+    },
+    {
+     "type": "p",
+     "text": "Seven games were played outside Sunday afternoon, from Wednesday night to Monday night. Three of the week's six matchups were decided in them, in the sense that taking that one NFL game out of both box scores hands the other side the win, and those three were the week's three closest games."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Wednesday night, Green Bay at the Rams: two matchups. Buckley got 36.12 from Jordan Love and Blake Corum and still lost. Christian Watson's 14.5 for T.J. was more than his margin over Joey, who had nobody in it.",
+      "Thanksgiving, Chicago at Detroit: five matchups, two decided. Scott's Jahmyr Gibbs and Sam LaPorta outscored Nase's Rome Odunze 58.10 to 23.70, and Colt's D'Andre Swift outscored Buckley's Luther Burden III and Jake Bates 25.70 to 15.00. Joey got 36.30 from Caleb Williams and Jameson Williams and still lost. Chicago won it on a late touchdown from Williams to Odunze, per the headline.",
+      "Thanksgiving, Philadelphia at Dallas: five matchups, one decided. CeeDee Lamb's 16.9 for T.J. was more than his margin, with Joey holding nobody in it. DeVonta Smith scored 37.5 for Anthony.",
+      "Thanksgiving night, Kansas City at Buffalo: all six matchups, two decided. Scott led Nase 11.96 to 2.50 in it, and without it Nase wins by 0.16. T.J.'s Kansas City defense outscored Joey's Josh Downs 10.0 to 1.8.",
+      "Black Friday, Denver at Pittsburgh: four matchups, one decided. Jaylen Waddle's 7.8 for Colt was more than his margin over Buckley, who had nobody in it. The Pittsburgh defense, unrostered, scored in this game too (see the wire in the trends).",
+      "Sunday night, Las Vegas at Cleveland: three matchups, none decided.",
+      "Monday night, Carolina at Tampa Bay: three matchups, none decided. Chuba Hubbard scored 42.0 for Anthony and Bucky Irving 28.7 for Austin, both in wins that were already comfortable."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Week 13, looking ahead"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Thursday, Kansas City at the Rams: five matchups. In the game of the week Scott has Patrick Mahomes and Kyren Williams, 27.92 projected, against Buckley's Blake Corum and Konata Mumpfield, 20.50. Brett has Rashee Rice, Colt has Travis Kelce, T.J. the Kansas City defense and Joey Josh Downs.",
+      "Sunday night, Houston at Pittsburgh: five matchups. Colt's C.J. Stroud, 17.74 projected, goes against Austin's Jaylen Warren, 12.21. Mikey has Nico Collins and Pat Freiermuth, 18.88, and T.J. has nobody in it. Joey has the Houston defense against John's Woody Marks, and Nase has Chris Boswell against Scott's David Montgomery.",
+      "Monday night, Dallas at Seattle: all six matchups have someone in it. Joey's Jaxon Smith-Njigba, 23.95 projected, with John holding nobody in it. Brett has AJ Barner and Zach Charbonnet, 20.53, and Nase nobody. T.J.'s CeeDee Lamb, 14.46, against Mikey's Dak Prescott, 14.66. James has Javonte Williams and Anthony nobody, Scott has George Pickens, and Austin's Brandon Aubrey kicks against Colt's Jason Myers."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Looking back uses who was actually started and what he scored. Looking ahead uses Sleeper's projections, scored with this league's settings, for the lineups as they stood Wednesday morning; lineups can change before each kickoff. Kickoff days from the NFL schedule."
+    }
+   ]
+  },
+  {
+   "id": "division-races",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The races",
+   "title": "Both divisions are decided",
+   "dek": "The byes go to the division winners, and both were settled this week.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Division 1",
+      "Record",
+      "Wins division",
+      "Makes playoffs"
+     ],
+     "rows": [
+      [
+       "Anthony",
+       "9-3",
+       "100%",
+       "100%"
+      ],
+      [
+       "Joey",
+       "6-6",
+       "0%",
+       "36%"
+      ],
+      [
+       "T.J.",
+       "5-7",
+       "0%",
+       "2%"
+      ],
+      [
+       "John",
+       "4-8",
+       "0%",
+       "<1%"
+      ],
+      [
+       "Nase",
+       "4-8",
+       "0%",
+       "0%"
+      ],
+      [
+       "Mikey",
+       "2-10",
+       "0%",
+       "0%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anthony clinched Division 1 with his fifth straight win. Joey, the only other team in the division still alive for the playoffs on records, is three games back with two to play."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Division 2",
+      "Record",
+      "Wins division",
+      "Makes playoffs"
+     ],
+     "rows": [
+      [
+       "James",
+       "10-2",
+       "100%",
+       "100%"
+      ],
+      [
+       "Buckley",
+       "7-5",
+       "0%",
+       "94%"
+      ],
+      [
+       "Colt",
+       "7-5",
+       "0%",
+       "90%"
+      ],
+      [
+       "Scott",
+       "6-6",
+       "0%",
+       "81%"
+      ],
+      [
+       "Austin",
+       "6-6",
+       "0%",
+       "62%"
+      ],
+      [
+       "Brett",
+       "6-6",
+       "0%",
+       "36%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "James clinched Division 2 by beating Mikey. The other five Division 2 teams are all still alive for the wild cards, and four of the games left are between two of them."
+    },
+    {
+     "type": "p",
+     "text": "What is left between the two winners is the 1 seed, and they play each other in week 13. James is a game ahead on record, and Anthony is 32.06 ahead on points, which is the tiebreaker if they finish level."
+    },
+    {
+     "type": "note",
+     "text": "Chances come from [10,000 simulated finishes](/odds) of the season after week 12."
+    }
+   ]
+  },
+  {
+   "id": "whatif-tracker",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The what-if tracker",
+   "title": "The what-if tracker, week 12 update",
+   "dek": "Two rule changes that keep coming up in the chat, tracked every week. Week 9 carried the full tables; this is what moved since.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "No game flipped without kickers this week, so the count stays at four, three of them against John. Without kickers he would be 7-5 and the 4 seed. The no-kicker field changed anyway: it is now John in and Austin out, where last week it was John and Scott in, Brett and Colt out. Mikey stretched his lead in kicker points to 123, and Anthony still has the fewest, 75."
+    },
+    {
+     "type": "p",
+     "text": "With a median game, Scott's top-half score this week makes it nine of twelve, still the most in the league, and he would be the 3 seed. Last week the median game was what put him in the field; now he is in the real one too, so the only difference left is Brett in and Austin out."
+    },
+    {
+     "type": "note",
+     "text": "The full no-kicker and median tables ran in week 9 and stay on the site: the [standings page](/standings) has the median toggle and the [trackers page](/trackers) has the kicker file."
+    }
+   ]
+  },
+  {
+   "id": "if-today",
+   "style": "article",
+   "place": "after-lead",
+   "label": "If the season ended today",
+   "title": "The playoff field after week 12",
+   "dek": "The standings as they are. The two division winners take seeds 1 and 2.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Seed",
+      "Team",
+      "Record",
+      "Points for"
+     ],
+     "rows": [
+      [
+       "1",
+       "James",
+       "10-2",
+       "1,389.60"
+      ],
+      [
+       "2",
+       "Anthony",
+       "9-3",
+       "1,421.66"
+      ],
+      [
+       "3",
+       "Buckley",
+       "7-5",
+       "1,302.80"
+      ],
+      [
+       "4",
+       "Colt",
+       "7-5",
+       "1,267.14"
+      ],
+      [
+       "5",
+       "Scott",
+       "6-6",
+       "1,399.26"
+      ],
+      [
+       "6",
+       "Austin",
+       "6-6",
+       "1,249.04"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Byes: James, who has won Division 2, and Anthony, who has won Division 1.",
+      "First round: 3 Buckley against 6 Austin, and 4 Colt against 5 Scott.",
+      "First team out: Brett, level with Austin at 6-6 and 49.22 behind him on points. Joey is 6-6 as well, 57.78 behind Austin."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Seeds by league rules: division winners first, then record, then points for. The [standings](/standings) have the full table."
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The run-in",
+   "title": "What each manager actually needs",
+   "dek": "Two weeks left and 4,096 ways they can fall. What is already settled, and what each team has to do.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Manager",
+      "Record",
+      "Left",
+      "What gets them in"
+     ],
+     "rows": [
+      [
+       "▲ James",
+       "10-2",
+       "Anthony, John",
+       "In, with Division 2 and a bye. Playing for the 1 seed."
+      ],
+      [
+       "▲ Anthony",
+       "9-3",
+       "James, T.J.",
+       "In, with Division 1 and a bye. Playing for the 1 seed."
+      ],
+      [
+       "Buckley",
+       "7-5",
+       "Scott, Austin",
+       "One win and he is in, every time. Lose both and he is in 864 of 1,024."
+      ],
+      [
+       "Colt",
+       "7-5",
+       "Austin, Nase",
+       "One win and he is in, every time. Lose both and he is in 848 of 1,024."
+      ],
+      [
+       "Scott",
+       "6-6",
+       "Buckley, Brett",
+       "Win out and he is in. One win gets him in 1,952 of 2,048; none, 48 of 1,024."
+      ],
+      [
+       "Austin",
+       "6-6",
+       "Colt, Buckley",
+       "Win out and he is in. One win gets him in 1,408 of 2,048."
+      ],
+      [
+       "Brett",
+       "6-6",
+       "Nase, Scott",
+       "Win out and he is in. One win gets him in 704 of 2,048. Lose both and he misses every time."
+      ],
+      [
+       "Joey",
+       "6-6",
+       "John, Mikey",
+       "Must win at least one. Win out and he is in 1,008 of 1,024; one win, only 256 of 2,048."
+      ],
+      [
+       "T.J.",
+       "5-7",
+       "Mikey, Anthony",
+       "Must win out, and even then he is in only 32 of 1,024."
+      ],
+      [
+       "John",
+       "4-8",
+       "Joey, James",
+       "With points as they stand, none of the 4,096 finishes gets him in."
+      ],
+      [
+       "Nase",
+       "4-8",
+       "Brett, Colt",
+       "With points as they stand, none of the 4,096 finishes gets him in."
+      ],
+      [
+       "▼ Mikey",
+       "2-10",
+       "T.J., Joey",
+       "Out. He cannot reach the wins the sixth seed already has."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Scoreboard watching"
+    },
+    {
+     "type": "p",
+     "text": "With two weeks left, some results are now hard requirements, with points as they stand. Joey, at one win, needs Colt to beat Austin in week 13 and Buckley to beat Austin in week 14. T.J., even winning out, needs John over Joey, Colt over Austin, Buckley over Austin and Mikey over Joey, and that still leaves 32 finishes. For everyone else it is leverage. Below is the one result outside his own control that moves each manager most, assuming he gets the record next to his name."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Manager",
+      "Assuming he goes",
+      "The game that moves him most",
+      "He wants",
+      "Share of finishes"
+     ],
+     "rows": [
+      [
+       "Buckley",
+       "0-2",
+       "Week 13, Austin vs Colt (four other games move him as much)",
+       "Colt",
+       "75% to 94%"
+      ],
+      [
+       "Colt",
+       "0-2",
+       "Week 14, Buckley vs Austin",
+       "Buckley",
+       "69% to 97%"
+      ],
+      [
+       "Scott",
+       "1-1",
+       "Week 13, John vs Joey (or Mikey over Joey in week 14)",
+       "John",
+       "91% to 100%"
+      ],
+      [
+       "Austin",
+       "1-1",
+       "Week 13, John vs Joey (or Mikey over Joey in week 14)",
+       "John",
+       "50% to 88%"
+      ],
+      [
+       "Brett",
+       "1-1",
+       "Week 13, Austin vs Colt",
+       "Colt",
+       "19% to 50%"
+      ],
+      [
+       "Joey",
+       "2-0",
+       "Week 13, Brett vs Nase",
+       "Nase",
+       "97% to 100%"
+      ],
+      [
+       "T.J.",
+       "2-0",
+       "Week 13, John vs Joey",
+       "John",
+       "0% to 6%"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Every one of the 4,096 ways the last two weeks can fall, counted one by one rather than simulated. Seeds by league rules: division winners first, then record, then points for, with points as they stand after week 12. The second table holds each manager's own two results fixed and counts the finishes either way in the game named. Counts are finishes, not chances; the [playoff odds](/odds) weight them by how each team actually scores, and they still give John a sliver because his points can move."
+    }
+   ]
+  },
+  {
+   "id": "position-groups",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Position groups",
+   "title": "What each spot has actually produced",
+   "dek": "Two different questions. From the lineup is what a manager has banked at that position over twelve weeks from whoever he started, with the flex counting toward whichever position filled it. On paper is every point the roster as it stands today has scored this season on a roster in this league, including points scored for a previous owner.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Spot",
+      "Most from the lineup",
+      "Least from the lineup",
+      "Best room on paper (started)"
+     ],
+     "rows": [
+      [
+       "QB",
+       "Austin 336, John 273, Mikey 263",
+       "Nase 177, Anthony 170",
+       "T.J. 318 (205)"
+      ],
+      [
+       "RB",
+       "Anthony 587, Scott 534, James 494",
+       "Joey 274, T.J. 163",
+       "Austin 690 (212)"
+      ],
+      [
+       "WR",
+       "T.J. 514, Joey 466, Austin 406",
+       "Nase 281, Buckley 264",
+       "T.J. 681 (514)"
+      ],
+      [
+       "TE",
+       "Buckley 159, James 149, Colt 148",
+       "Brett 69, Austin 40",
+       "T.J. 202 (136)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "T.J. is still first from receiver and last from running back, now 111.6 behind eleventh. On paper his backs have scored 138.8, also last, so that one is the roster and not the lineup."
+    },
+    {
+     "type": "p",
+     "text": "Anthony leads the league in points with the least from quarterback. His quarterbacks on paper have scored 276, the third-best room, but only 83 of it was started for him, because most of those points came before they were his."
+    },
+    {
+     "type": "p",
+     "text": "Austin has the most from quarterback and the least from tight end again, and the tight end room that was the best on paper last week is gone: he dropped Juwan Johnson and Dallas Goedert this week, and the room is down to 66.9. His running backs are now the best on paper, 690, with 212 of it in his lineup."
+    },
+    {
+     "type": "note",
+     "text": "Through week 12, from Sleeper box scores, read Wednesday morning. From the lineup counts only players actually started that week. On paper counts every point the current roster has scored this season while rostered in this league, whoever owned the player at the time. Started is the part of that the current owner started."
+    }
+   ]
+  },
+  {
+   "id": "on-ir",
+   "style": "notes",
+   "place": "after-lead",
+   "label": "On IR",
+   "title": "Who is in the IR slot, and who has it open",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Each team has one IR slot. The same seven of the twelve are using it as last week."
+    },
+    {
+     "type": "list",
+     "items": [
+      "James: Brian Robinson Jr.",
+      "Buckley: Jeremiyah Love",
+      "Colt: Puka Nacua",
+      "Joey: Jayden Reed",
+      "Scott: Tyrone Tracy Jr.",
+      "Austin: De'Zhaun Stribling",
+      "John: RJ Harvey"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anthony, T.J., Brett, Nase and Mikey have the slot open."
+    },
+    {
+     "type": "note",
+     "text": "Read from the Sleeper rosters Wednesday morning, after waivers."
+    }
+   ]
+  },
+  {
+   "id": "bye-crunch",
+   "style": "notes",
+   "place": "after-lead",
+   "label": "The bye crunch",
+   "title": "Four teams off in week 13",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Baltimore, Indianapolis, Las Vegas and the Jets are on bye in week 13, and Arizona and Dallas in week 14. Last week's issue said byes were finished for the season; they are not. Who is hit in week 13, by how much his best lineup loses:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "John loses 13.82, with Ashton Jeanty and Spencer Shrader to replace. Omar Cooper Jr. and Mike Washington Jr. are off his bench too.",
+      "Colt loses 13.04, with Derrick Henry and Jason Sanders to replace. He has already added Jason Myers.",
+      "Joey loses 12.47, with Breece Hall and Tyler Warren to replace, and Braelon Allen and Geno Smith are off his bench as well.",
+      "T.J. loses 9.46, with Brock Bowers and Justice Hill to replace.",
+      "Nase loses 6.30, with Jonathan Taylor to replace.",
+      "Mikey loses 6.11, with Zay Flowers to replace.",
+      "Austin loses 3.78, with Garrett Wilson to replace."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "James loses only Seth McGowan, from his bench. Anthony, Buckley, Scott and Brett have nobody off."
+    },
+    {
+     "type": "note",
+     "text": "From the Sleeper rosters read Wednesday morning, after waivers. Each loss is how much the best possible lineup drops when the bye players come out, valuing every player at his points per game played this season in this league's scoring. It says nothing about who is in anyone's lineup."
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 12,
+  "dynasty": false,
+  "teams": [
+   {
+    "h": "butterygoop",
+    "rank": 1,
+    "prev": 1,
+    "ros_rank": 1,
+    "ppg_rank": 1,
+    "allplay": 0.674,
+    "dyn_rank": null
+   },
+   {
+    "h": "snelson91",
+    "rank": 2,
+    "prev": 2,
+    "ros_rank": 2,
+    "ppg_rank": 2,
+    "allplay": 0.682,
+    "dyn_rank": null
+   },
+   {
+    "h": "TuanonStan",
+    "rank": 3,
+    "prev": 3,
+    "ros_rank": 3,
+    "ppg_rank": 3,
+    "allplay": 0.644,
+    "dyn_rank": null
+   },
+   {
+    "h": "YoungBuck04",
+    "rank": 4,
+    "prev": 5,
+    "ros_rank": 5,
+    "ppg_rank": 4,
+    "allplay": 0.561,
+    "dyn_rank": null
+   },
+   {
+    "h": "brettmn13",
+    "rank": 5,
+    "prev": 4,
+    "ros_rank": 4,
+    "ppg_rank": 9,
+    "allplay": 0.447,
+    "dyn_rank": null
+   },
+   {
+    "h": "RockMNwild",
+    "rank": 6,
+    "prev": 6,
+    "ros_rank": 6,
+    "ppg_rank": 6,
+    "allplay": 0.462,
+    "dyn_rank": null
+   },
+   {
+    "h": "Colt45Johnson",
+    "rank": 7,
+    "prev": 10,
+    "ros_rank": 10,
+    "ppg_rank": 5,
+    "allplay": 0.53,
+    "dyn_rank": null
+   },
+   {
+    "h": "Wallner",
+    "rank": 8,
+    "prev": 9,
+    "ros_rank": 9,
+    "ppg_rank": 7,
+    "allplay": 0.47,
+    "dyn_rank": null
+   },
+   {
+    "h": "Jbird531",
+    "rank": 9,
+    "prev": 7,
+    "ros_rank": 8,
+    "ppg_rank": 10,
+    "allplay": 0.439,
+    "dyn_rank": null
+   },
+   {
+    "h": "triccster",
+    "rank": 10,
+    "prev": 11,
+    "ros_rank": 7,
+    "ppg_rank": 11,
+    "allplay": 0.379,
+    "dyn_rank": null
+   },
+   {
+    "h": "PapaMidnight",
+    "rank": 11,
+    "prev": 8,
+    "ros_rank": 12,
+    "ppg_rank": 8,
+    "allplay": 0.364,
+    "dyn_rank": null
+   },
+   {
+    "h": "thecreamer",
+    "rank": 12,
+    "prev": 12,
+    "ros_rank": 11,
+    "ppg_rank": 12,
+    "allplay": 0.348,
+    "dyn_rank": null
+   }
+  ]
+ },
+ "board": {
+  "review": [
+   {
+    "id": "hot",
+    "title": "Hot hand",
+    "note": "Points per game over the last three weeks against the season average.",
+    "cols": [
+     "Team",
+     "Last 3",
+     "Season",
+     "Change"
+    ],
+    "rows": [
+     [
+      "@@snelson91",
+      137.6,
+      116.6,
+      21.0
+     ],
+     [
+      "@@PapaMidnight",
+      118.6,
+      100.2,
+      18.4
+     ],
+     [
+      "@@YoungBuck04",
+      116.3,
+      108.6,
+      7.8
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "coach",
+    "title": "Coach of the year",
+    "note": "Average lineup efficiency: started points as a share of the best possible lineup each week. Wire flips: losses one free agent would have turned into wins.",
+    "cols": [
+     "Team",
+     "Efficiency",
+     "Weeks",
+     "Wire flips"
+    ],
+    "rows": [
+     [
+      "@@TuanonStan",
+      "93.5%",
+      12,
+      0
+     ],
+     [
+      "@@Colt45Johnson",
+      "93.4%",
+      12,
+      2
+     ],
+     [
+      "@@YoungBuck04",
+      "92.7%",
+      12,
+      3
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "pickup",
+    "title": "Pickup of the year",
+    "note": "Waiver and free-agent adds this season, by points scored in that team's starting lineup since.",
+    "cols": [
+     "Team",
+     "Player",
+     "Started pts",
+     "Starts",
+     "FAAB"
+    ],
+    "rows": [
+     [
+      "@@thecreamer",
+      "Bryce Young",
+      135.3,
+      9,
+      "$20"
+     ],
+     [
+      "@@triccster",
+      "Jared Goff",
+      112.5,
+      6,
+      "-"
+     ],
+     [
+      "@@Colt45Johnson",
+      "Tyler Shough",
+      96.4,
+      5,
+      "$19"
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gm",
+    "title": "GM of the year",
+    "note": "Points started this season by players brought in by trade or off the wire, not the draft. Wire pts missed: each week's best possible free-agent upgrade over a starter, added up.",
+    "cols": [
+     "Team",
+     "Started pts",
+     "Players used",
+     "Wire pts missed"
+    ],
+    "rows": [
+     [
+      "@@RockMNwild",
+      596.5,
+      27,
+      225.7
+     ],
+     [
+      "@@triccster",
+      524.9,
+      14,
+      216.4
+     ],
+     [
+      "@@brettmn13",
+      506.5,
+      23,
+      220.7
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gotaway",
+    "title": "The one that got away",
+    "note": "Players cut this season, by points they have since scored in someone else's starting lineup.",
+    "cols": [
+     "Cut by",
+     "Player",
+     "Pos",
+     "Week",
+     "Now starting for",
+     "Pts since"
+    ],
+    "rows": [
+     [
+      "@@butterygoop",
+      "Jared Goff",
+      "QB",
+      3,
+      "@@triccster",
+      112.5
+     ],
+     [
+      "@@triccster",
+      "Tyler Shough",
+      "QB",
+      1,
+      "@@Colt45Johnson",
+      96.4
+     ],
+     [
+      "@@Jbird531",
+      "Jordan Love",
+      "QB",
+      5,
+      "@@YoungBuck04",
+      92.8
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "regret",
+    "title": "Bench regret",
+    "note": "Points left on the bench all season: the best lineup each week on real points, minus the lineup that was started.",
+    "cols": [
+     "Team",
+     "Points left",
+     "Lineup efficiency"
+    ],
+    "rows": [
+     [
+      "@@PapaMidnight",
+      177.2,
+      "88%"
+     ],
+     [
+      "@@RockMNwild",
+      164.0,
+      "88%"
+     ],
+     [
+      "@@butterygoop",
+      161.0,
+      "90%"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "beatproj",
+    "title": "Who beats Sleeper's projections",
+    "note": "Points from started players this season against what Sleeper projected for those same players.",
+    "cols": [
+     "Team",
+     "Scored",
+     "Projected",
+     "Over / under"
+    ],
+    "rows": [
+     [
+      "@@butterygoop",
+      1421.7,
+      1331.7,
+      89.9
+     ],
+     [
+      "@@YoungBuck04",
+      1302.8,
+      1261.5,
+      41.3
+     ],
+     [
+      "@@snelson91",
+      1399.3,
+      1377.5,
+      21.8
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "kickers",
+    "title": "The kicker file",
+    "note": "Games this season where the kickers decided it: take both kickers out and the result flips.",
+    "cols": [
+     "Week",
+     "Winner",
+     "Loser",
+     "Margin",
+     "Kickers"
+    ],
+    "rows": [
+     [
+      2,
+      "@@Jbird531",
+      "@@Wallner",
+      2.84,
+      "15.0 to 8.0"
+     ],
+     [
+      7,
+      "@@Colt45Johnson",
+      "@@Wallner",
+      0.66,
+      "8.0 to 4.0"
+     ],
+     [
+      9,
+      "@@RockMNwild",
+      "@@triccster",
+      1.64,
+      "9.0 to 6.0"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "steals",
+    "title": "Draft steals",
+    "note": "This year's QB, RB, WR and TE picks returning far more than their draft slot, by started points for the team that drafted them. Traded players left out.",
+    "cols": [
+     "Pick",
+     "Team",
+     "Player",
+     "Pos",
+     "Value rank"
+    ],
+    "rows": [
+     [
+      "14.05",
+      "@@Wallner",
+      "Brock Purdy",
+      "QB",
+      11
+     ],
+     [
+      "11.01",
+      "@@snelson91",
+      "Patrick Mahomes",
+      "QB",
+      10
+     ],
+     [
+      "10.01",
+      "@@PapaMidnight",
+      "Dak Prescott",
+      "QB",
+      2
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "busts",
+    "title": "Draft busts",
+    "note": "Early picks (first five rounds) returning the least so far. Traded players left out.",
+    "cols": [
+     "Pick",
+     "Team",
+     "Player",
+     "Pos",
+     "Value rank"
+    ],
+    "rows": [
+     [
+      "1.11",
+      "@@triccster",
+      "De'Von Achane",
+      "RB",
+      83
+     ],
+     [
+      "2.09",
+      "@@YoungBuck04",
+      "A.J. Brown",
+      "WR",
+      88
+     ],
+     [
+      "1.12",
+      "@@PapaMidnight",
+      "Saquon Barkley",
+      "RB",
+      58
+     ]
+    ],
+    "race": false
+   }
+  ],
+  "ahead": [
+   {
+    "id": "locks",
+    "title": "Locks and long shots",
+    "note": "Playoff chances from 10,000 simulated seasons, and the move since week 1.",
+    "cols": [
+     "Team",
+     "Playoffs",
+     "Status",
+     "Since week 1"
+    ],
+    "rows": [
+     [
+      "@@butterygoop",
+      "100.0%",
+      "Lock",
+      "+13.2"
+     ],
+     [
+      "@@TuanonStan",
+      "100.0%",
+      "Lock",
+      "+45.3"
+     ],
+     [
+      "@@YoungBuck04",
+      "93.6%",
+      "Lock",
+      "+59.2"
+     ],
+     [
+      "@@Colt45Johnson",
+      "89.9%",
+      "Likely",
+      "+20.7"
+     ],
+     [
+      "@@snelson91",
+      "80.6%",
+      "Likely",
+      "+17.6"
+     ],
+     [
+      "@@RockMNwild",
+      "61.9%",
+      "Bubble",
+      "+37.4"
+     ],
+     [
+      "@@brettmn13",
+      "36.1%",
+      "Bubble",
+      -25.3
+     ],
+     [
+      "@@Jbird531",
+      "35.7%",
+      "Bubble",
+      -26.3
+     ],
+     [
+      "@@triccster",
+      "1.9%",
+      "Long shot",
+      -34.2
+     ],
+     [
+      "@@Wallner",
+      "0.3%",
+      "Long shot",
+      -39.9
+     ],
+     [
+      "@@thecreamer",
+      "0.0%",
+      "Long shot",
+      -28.2
+     ],
+     [
+      "@@PapaMidnight",
+      "0.0%",
+      "Long shot",
+      -39.6
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "byes",
+    "title": "Bye week danger",
+    "note": "Teams losing two or more of their usual starters to byes in the next four weeks, with those starters' projected points.",
+    "cols": [
+     "Week",
+     "Team",
+     "Starters out",
+     "Proj pts lost",
+     "Who"
+    ],
+    "rows": [
+     [
+      13,
+      "@@Jbird531",
+      2,
+      9.4,
+      "Breece Hall, Tyler Warren"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "partners",
+    "title": "Natural trade partners",
+    "note": "Pairs where each side has a surplus at the other's weak spot.",
+    "cols": [
+     "Team",
+     "Can send",
+     "Partner",
+     "Can send back"
+    ],
+    "rows": [
+     [
+      "@@Colt45Johnson",
+      "TE",
+      "@@YoungBuck04",
+      "RB"
+     ],
+     [
+      "@@Colt45Johnson",
+      "TE",
+      "@@brettmn13",
+      "RB"
+     ],
+     [
+      "@@PapaMidnight",
+      "RB",
+      "@@thecreamer",
+      "WR"
+     ],
+     [
+      "@@PapaMidnight",
+      "RB",
+      "@@triccster",
+      "QB"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "sell",
+    "title": "Selling pieces",
+    "note": "Bench players projected close to a starter for most teams. Points are projected per remaining week.",
+    "cols": [
+     "Team",
+     "Player",
+     "Pos",
+     "Proj/wk"
+    ],
+    "rows": [
+     [
+      "@@triccster",
+      "Jayden Daniels",
+      "QB WAS",
+      19.8
+     ],
+     [
+      "@@butterygoop",
+      "Bhayshul Tuten",
+      "RB JAX",
+      12.7
+     ],
+     [
+      "@@TuanonStan",
+      "Carnell Tate",
+      "WR TEN",
+      11.6
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "bench",
+    "title": "Best bench",
+    "note": "The three best bench players on rest-of-season projections, per week combined. Depth for byes and injuries.",
+    "cols": [
+     "#",
+     "Team",
+     "Top 3 bench / wk",
+     "Who"
+    ],
+    "rows": [
+     [
+      1,
+      "@@triccster",
+      34.5,
+      "Jayden Daniels, DK Metcalf, CeeDee Lamb"
+     ],
+     [
+      2,
+      "@@butterygoop",
+      33.6,
+      "J.J. McCarthy, Malik Nabers, Jalen Coker"
+     ],
+     [
+      3,
+      "@@brettmn13",
+      27.3,
+      "Travis Etienne Jr., Aaron Jones Sr., Jadarian Price"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "board",
+    "title": "Board duty race",
+    "note": "Chance of losing the losers bracket, played out in the same simulations as the playoff odds. In Sleeper's losers bracket the worst two teams get byes and the loser of each game moves on, so finishing last does not settle it.",
+    "cols": [
+     "Team",
+     "Board duty",
+     "Last place",
+     "Playoffs",
+     "Record"
+    ],
+    "rows": [
+     [
+      "@@thecreamer",
+      "29.0%",
+      "7.5%",
+      "0.0%",
+      "4-8"
+     ],
+     [
+      "@@PapaMidnight",
+      "24.6%",
+      "90.4%",
+      "0.0%",
+      "2-10"
+     ],
+     [
+      "@@Wallner",
+      "13.8%",
+      "2.1%",
+      "0.3%",
+      "4-8"
+     ]
+    ],
+    "race": false
+   }
+  ]
+ },
+ "links": [
+  {
+   "href": "/trackers",
+   "label": "League trackers",
+   "why": "Season races, the trade market, bench depth and bye-week danger."
+  },
+  {
+   "href": "/standings",
+   "label": "Standings, with a median toggle",
+   "why": "Flip between head-to-head and a league-median game and see who moves."
+  },
+  {
+   "href": "/odds",
+   "label": "Playoff odds",
+   "why": "10,000 simulated finishes, updated every week."
+  },
+  {
+   "href": "/what-if",
+   "label": "What if",
+   "why": "Pick winners for the games left and watch the odds re-run."
+  },
+  {
+   "href": "/preview",
+   "label": "Week 13 preview",
+   "why": "Every matchup with win odds and the head-to-head history."
+  },
+  {
+   "href": "/trade-grades",
+   "label": "Trade grades",
+   "why": "Every trade graded by the starting-lineup points each side got."
+  },
+  {
+   "href": "/waivers",
+   "label": "Waiver returns",
+   "why": "Which pickups actually turned into starts."
+  },
+  {
+   "href": "/luck",
+   "label": "Luck meter",
+   "why": "Your record against what it would be if you played everyone every week."
+  },
+  {
+   "href": "/record-book",
+   "label": "Record book",
+   "why": "The highs, lows and blowouts on record."
+  }
+ ]
+}
