@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:20:43+00:00",
+ "generated": "2026-12-03T13:20:45+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "Jbird531",
-   "a_win": 51.5,
+   "a_win": 57.2,
    "rec": {
     "Wallner": [
      4,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 98.25,
-    "Jbird531": 97.1
+    "Wallner": 102.13,
+    "Jbird531": 96.57
    },
    "h2h": {
     "Wallner": 7,
@@ -66,7 +66,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
      "date": "2026-11-30",
      "both": true,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "Wallner": [
        {
@@ -85,11 +85,11 @@
      }
     },
     {
-     "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
-     "date": "2026-11-29",
+     "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
+     "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
+     "date": "2026-11-28",
      "both": true,
-     "score": 12.5,
+     "score": 11.5,
      "touches": {
       "Wallner": [
        {
@@ -129,26 +129,16 @@
      }
     },
     {
-     "headline": "49ers optimistic QB Purdy will return to practice this week",
-     "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-     "date": "2026-11-30",
+     "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+     "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+     "date": "2026-12-03",
      "both": false,
-     "score": 16.0,
+     "score": 14.5,
      "touches": {
-      "Wallner": [
+      "Jbird531": [
        {
-        "n": "Brock Purdy",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Mike Evans",
+        "n": "Josh Downs",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Mac Jones",
-        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -159,7 +149,7 @@
   {
    "a": "triccster",
    "b": "PapaMidnight",
-   "a_win": 54.5,
+   "a_win": 54.0,
    "rec": {
     "triccster": [
      5,
@@ -187,8 +177,8 @@
     ]
    },
    "proj": {
-    "triccster": 102.46,
-    "PapaMidnight": 99.0
+    "triccster": 101.78,
+    "PapaMidnight": 98.74
    },
    "h2h": {
     "triccster": 9,
@@ -278,7 +268,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
      "date": "2026-11-30",
      "both": false,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "triccster": [
        {
@@ -322,8 +312,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 110.09,
-    "snelson91": 114.49
+    "YoungBuck04": 109.67,
+    "snelson91": 114.07
    },
    "h2h": {
     "YoungBuck04": 18,
@@ -377,6 +367,29 @@
      }
     },
     {
+     "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+     "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+     "date": "2026-12-03",
+     "both": true,
+     "score": 14.5,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Emmett Johnson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "snelson91": [
+       {
+        "n": "Patrick Mahomes",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
      "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
      "date": "2026-12-01",
@@ -393,27 +406,6 @@
       "YoungBuck04": [
        {
         "n": "Emmett Johnson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers optimistic QB Purdy will return to practice this week",
-     "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-     "date": "2026-11-30",
-     "both": false,
-     "score": 16.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Kaelon Black",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Christian McCaffrey",
         "p": "RB",
         "how": "ripple"
        }
@@ -441,7 +433,7 @@
   {
    "a": "butterygoop",
    "b": "TuanonStan",
-   "a_win": 49.0,
+   "a_win": 49.1,
    "rec": {
     "butterygoop": [
      9,
@@ -469,8 +461,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 116.38,
-    "TuanonStan": 117.13
+    "butterygoop": 116.13,
+    "TuanonStan": 116.84
    },
    "h2h": {
     "butterygoop": 5,
@@ -541,27 +533,6 @@
      }
     },
     {
-     "headline": "49ers optimistic QB Purdy will return to practice this week",
-     "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-     "date": "2026-11-30",
-     "both": false,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "George Kittle",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
      "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
      "date": "2026-11-27",
@@ -576,13 +547,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+     "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+     "date": "2026-12-03",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Kenneth Walker III",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "RockMNwild",
    "b": "Colt45Johnson",
-   "a_win": 62.6,
+   "a_win": 63.6,
    "rec": {
     "RockMNwild": [
      6,
@@ -610,8 +597,8 @@
     ]
    },
    "proj": {
-    "RockMNwild": 108.24,
-    "Colt45Johnson": 98.38
+    "RockMNwild": 108.54,
+    "Colt45Johnson": 97.92
    },
    "h2h": {
     "RockMNwild": 11,
@@ -640,7 +627,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
      "date": "2026-11-30",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "RockMNwild": [
        {
@@ -653,34 +640,6 @@
        {
         "n": "Deebo Samuel Sr.",
         "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
-     "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
-     "date": "2026-12-01",
-     "both": true,
-     "score": 12.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Jonathon Brooks",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "RockMNwild": [
-       {
-        "n": "Bucky Irving",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kenny Gainwell",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -703,20 +662,31 @@
      }
     },
     {
-     "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
-     "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
-     "date": "2026-11-30",
+     "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+     "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+     "date": "2026-12-03",
      "both": false,
-     "score": 15.0,
+     "score": 14.5,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Travis Kelce",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
+     "date": "2026-12-03",
+     "both": false,
+     "score": 14.0,
      "touches": {
       "RockMNwild": [
        {
-        "n": "Joe Burrow",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Ja'Marr Chase",
+        "n": "Jordyn Tyson",
         "p": "WR",
         "how": "ripple"
        }
@@ -728,7 +698,7 @@
   {
    "a": "brettmn13",
    "b": "thecreamer",
-   "a_win": 66.0,
+   "a_win": 65.6,
    "rec": {
     "brettmn13": [
      6,
@@ -756,8 +726,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 107.85,
-    "thecreamer": 95.22
+    "brettmn13": 107.23,
+    "thecreamer": 94.97
    },
    "h2h": {
     "brettmn13": 7,
@@ -810,9 +780,9 @@
      }
     },
     {
-     "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
-     "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
-     "date": "2026-12-01",
+     "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
+     "date": "2026-12-03",
      "both": true,
      "score": 14.0,
      "touches": {
@@ -899,6 +869,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-02T13:20+00:00",
+ "nfl_read_at": "2026-12-03T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
