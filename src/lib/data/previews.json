@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:20:45+00:00",
+ "generated": "2026-12-04T13:20:46+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "Jbird531",
-   "a_win": 57.2,
+   "a_win": 58.3,
    "rec": {
     "Wallner": [
      4,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 102.13,
-    "Jbird531": 96.57
+    "Wallner": 102.28,
+    "Jbird531": 95.91
    },
    "h2h": {
     "Wallner": 7,
@@ -108,22 +108,17 @@
      }
     },
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+     "date": "2026-12-03",
      "both": false,
-     "score": 19.0,
+     "score": 15.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Jameson Williams",
+        "n": "Jayden Reed",
         "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "named"
+        "how": "ripple"
        }
       ]
      }
@@ -149,7 +144,7 @@
   {
    "a": "triccster",
    "b": "PapaMidnight",
-   "a_win": 54.0,
+   "a_win": 53.5,
    "rec": {
     "triccster": [
      5,
@@ -177,8 +172,8 @@
     ]
    },
    "proj": {
-    "triccster": 101.78,
-    "PapaMidnight": 98.74
+    "triccster": 101.0,
+    "PapaMidnight": 98.31
    },
    "h2h": {
     "triccster": 9,
@@ -204,40 +199,29 @@
    ],
    "nfl": [
     {
-     "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
-     "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
-     "date": "2026-12-01",
+     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+     "date": "2026-12-03",
      "both": true,
-     "score": 12.0,
+     "score": 15.0,
      "touches": {
       "triccster": [
        {
-        "n": "CeeDee Lamb",
+        "n": "Christian Watson",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "PapaMidnight": [
        {
-        "n": "Dak Prescott",
-        "p": "QB",
+        "n": "MarShawn Lloyd",
+        "p": "RB",
         "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
-     "both": false,
-     "score": 19.0,
-     "touches": {
-      "triccster": [
+       },
        {
-        "n": "Jared Goff",
-        "p": "QB",
-        "how": "named"
+        "n": "Tucker Kraft",
+        "p": "TE",
+        "how": "ripple"
        }
       ]
      }
@@ -278,13 +262,39 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
+     "url": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
+     "date": "2026-12-02",
+     "both": false,
+     "score": 12.5,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jacory Croskey-Merritt",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Stefon Diggs",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "YoungBuck04",
    "b": "snelson91",
-   "a_win": 44.3,
+   "a_win": 44.5,
    "rec": {
     "YoungBuck04": [
      7,
@@ -312,8 +322,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 109.67,
-    "snelson91": 114.07
+    "YoungBuck04": 109.33,
+    "snelson91": 113.6
    },
    "h2h": {
     "YoungBuck04": 18,
@@ -339,27 +349,60 @@
    ],
    "nfl": [
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+     "date": "2026-12-03",
      "both": true,
-     "score": 19.0,
+     "score": 15.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Jordan Love",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "snelson91": [
+       {
+        "n": "Matthew Golden",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 14.5,
      "touches": {
       "snelson91": [
        {
-        "n": "Jahmyr Gibbs",
-        "p": "RB",
+        "n": "Matthew Stafford",
+        "p": "QB",
         "how": "named"
        },
        {
-        "n": "Sam LaPorta",
-        "p": "TE",
+        "n": "Kyren Williams",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Luther Burden III",
+        "n": "Blake Corum",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Konata Mumpfield",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Davante Adams",
         "p": "WR",
         "how": "ripple"
        }
@@ -390,15 +433,20 @@
      }
     },
     {
-     "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-     "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-     "date": "2026-12-01",
+     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+     "date": "2026-12-04",
      "both": true,
-     "score": 12.5,
+     "score": 14.0,
      "touches": {
       "snelson91": [
        {
         "n": "Patrick Mahomes",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Matthew Stafford",
         "p": "QB",
         "how": "named"
        }
@@ -411,29 +459,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-     "date": "2026-11-27",
-     "both": false,
-     "score": 15.5,
-     "touches": {
-      "snelson91": [
-       {
-        "n": "Chris Rodriguez Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "butterygoop",
    "b": "TuanonStan",
-   "a_win": 49.1,
+   "a_win": 50.4,
    "rec": {
     "butterygoop": [
      9,
@@ -461,8 +493,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 116.13,
-    "TuanonStan": 116.84
+    "butterygoop": 116.93,
+    "TuanonStan": 116.63
    },
    "h2h": {
     "butterygoop": 5,
@@ -487,46 +519,43 @@
    ],
    "nfl": [
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+     "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+     "date": "2026-12-03",
      "both": true,
-     "score": 19.0,
+     "score": 12.0,
      "touches": {
       "butterygoop": [
        {
-        "n": "Amon-Ra St. Brown",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "named"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-     "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-     "date": "2026-12-01",
-     "both": true,
-     "score": 12.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Josh Allen",
+        "n": "J.J. McCarthy",
         "p": "QB",
-        "how": "named"
+        "how": "ripple"
+       },
+       {
+        "n": "Malik Nabers",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Devin Singletary",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Isaiah Likely",
+        "p": "TE",
+        "how": "ripple"
        }
       ],
-      "butterygoop": [
+      "TuanonStan": [
        {
-        "n": "Kenneth Walker III",
-        "p": "RB",
+        "n": "Keenan Allen",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "George Kittle",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -563,13 +592,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+     "date": "2026-12-04",
+     "both": false,
+     "score": 14.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Kenneth Walker III",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "RockMNwild",
    "b": "Colt45Johnson",
-   "a_win": 63.6,
+   "a_win": 60.5,
    "rec": {
     "RockMNwild": [
      6,
@@ -597,8 +642,8 @@
     ]
    },
    "proj": {
-    "RockMNwild": 108.54,
-    "Colt45Johnson": 97.92
+    "RockMNwild": 108.43,
+    "Colt45Johnson": 100.31
    },
    "h2h": {
     "RockMNwild": 11,
@@ -646,17 +691,45 @@
      }
     },
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+     "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+     "date": "2026-12-03",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Malachi Fields",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "De'Zhaun Stribling",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Deebo Samuel Sr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+     "date": "2026-12-04",
      "both": false,
-     "score": 19.0,
+     "score": 14.5,
      "touches": {
       "Colt45Johnson": [
        {
-        "n": "D'Andre Swift",
-        "p": "RB",
-        "how": "named"
+        "n": "Puka Nacua",
+        "p": "WR",
+        "how": "ripple"
        }
       ]
      }
@@ -676,29 +749,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
-     "date": "2026-12-03",
-     "both": false,
-     "score": 14.0,
-     "touches": {
-      "RockMNwild": [
-       {
-        "n": "Jordyn Tyson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "thecreamer",
-   "a_win": 65.6,
+   "a_win": 65.7,
    "rec": {
     "brettmn13": [
      6,
@@ -726,8 +783,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 107.23,
-    "thecreamer": 94.97
+    "brettmn13": 107.08,
+    "thecreamer": 94.74
    },
    "h2h": {
     "brettmn13": 7,
@@ -752,85 +809,6 @@
    ],
    "nfl": [
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 19.0,
-     "touches": {
-      "thecreamer": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Kalif Raymond",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
-     "date": "2026-12-03",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Travis Etienne Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Chris Olave",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 12.5,
-     "touches": {
-      "thecreamer": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Kalif Raymond",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
      "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
      "date": "2026-12-01",
@@ -838,11 +816,6 @@
      "score": 12.0,
      "touches": {
       "brettmn13": [
-       {
-        "n": "AJ Barner",
-        "p": "TE",
-        "how": "ripple"
-       },
        {
         "n": "Jadarian Price",
         "p": "RB",
@@ -862,6 +835,64 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
+     "date": "2026-11-27",
+     "both": false,
+     "score": 15.5,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Parker Washington",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Josh Cameron",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+     "date": "2026-12-03",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Josh Jacobs",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+     "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+     "date": "2026-12-03",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Rashee Rice",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   }
@@ -869,6 +900,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-03T13:20+00:00",
+ "nfl_read_at": "2026-12-04T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

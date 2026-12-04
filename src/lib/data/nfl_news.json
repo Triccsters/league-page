@@ -1,111 +1,8 @@
 {
- "read_at": "2026-12-03T13:20+00:00",
+ "read_at": "2026-12-04T13:20+00:00",
  "days": 7,
- "count": 98,
+ "count": 93,
  "items": [
-  {
-   "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-   "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-   "date": "2026-11-27",
-   "kind": "story",
-   "teams": [
-    "CHI",
-    "DET"
-   ],
-   "named": [
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Jameson Williams",
-    "Caleb Williams",
-    "Rome Odunze"
-   ],
-   "ripple": [
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 19.0
-  },
   {
    "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
    "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
@@ -173,6 +70,131 @@
    "score": 15.5
   },
   {
+   "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+   "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+   "date": "2026-12-03",
+   "kind": "news",
+   "teams": [
+    "GB"
+   ],
+   "named": [
+    {
+     "n": "Josh Jacobs",
+     "p": "RB",
+     "t": "GB",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Josh Jacobs"
+   ],
+   "ripple": [
+    {
+     "n": "Christian Watson",
+     "p": "WR",
+     "t": "GB",
+     "h": "triccster"
+    },
+    {
+     "n": "Jordan Love",
+     "p": "QB",
+     "t": "GB",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Jayden Reed",
+     "p": "WR",
+     "t": "GB",
+     "h": "Jbird531"
+    },
+    {
+     "n": "MarShawn Lloyd",
+     "p": "RB",
+     "t": "GB",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tucker Kraft",
+     "p": "TE",
+     "t": "GB",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Matthew Golden",
+     "p": "WR",
+     "t": "GB",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "PapaMidnight",
+    "YoungBuck04",
+    "brettmn13",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+   "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+   "date": "2026-12-04",
+   "kind": "news",
+   "teams": [
+    "LAR"
+   ],
+   "named": [
+    {
+     "n": "Matthew Stafford",
+     "p": "QB",
+     "t": "LAR",
+     "h": "snelson91"
+    }
+   ],
+   "lead": [
+    "Matthew Stafford"
+   ],
+   "ripple": [
+    {
+     "n": "Blake Corum",
+     "p": "RB",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Konata Mumpfield",
+     "p": "WR",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Davante Adams",
+     "p": "WR",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Puka Nacua",
+     "p": "WR",
+     "t": "LAR",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Kyren Williams",
+     "p": "RB",
+     "t": "LAR",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "YoungBuck04",
+    "snelson91"
+   ],
+   "score": 14.5
+  },
+  {
    "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
    "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
    "date": "2026-12-03",
@@ -234,56 +256,71 @@
    "score": 14.5
   },
   {
-   "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
-   "date": "2026-12-03",
-   "kind": "news",
+   "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+   "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+   "date": "2026-12-04",
+   "kind": "story",
    "teams": [
-    "NO"
+    "KC",
+    "LAR"
    ],
    "named": [
     {
-     "n": "Tyler Shough",
+     "n": "Patrick Mahomes",
      "p": "QB",
-     "t": "NO",
+     "t": "KC",
+     "h": "snelson91"
+    },
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
      "h": "butterygoop"
+    },
+    {
+     "n": "Matthew Stafford",
+     "p": "QB",
+     "t": "LAR",
+     "h": "snelson91"
     }
    ],
    "lead": [
-    "Tyler Shough"
+    "Patrick Mahomes",
+    "Kenneth Walker III"
    ],
    "ripple": [
     {
-     "n": "Alvin Kamara",
+     "n": "Emmett Johnson",
      "p": "RB",
-     "t": "NO",
-     "h": "Wallner"
+     "t": "KC",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Jordyn Tyson",
+     "n": "Josh Downs",
      "p": "WR",
-     "t": "NO",
-     "h": "RockMNwild"
+     "t": "KC",
+     "h": "Jbird531"
     },
     {
-     "n": "Travis Etienne Jr.",
-     "p": "RB",
-     "t": "NO",
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
      "h": "brettmn13"
-    },
-    {
-     "n": "Chris Olave",
-     "p": "WR",
-     "t": "NO",
-     "h": "thecreamer"
     }
    ],
    "managers": [
-    "RockMNwild",
-    "Wallner",
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
     "brettmn13",
     "butterygoop",
-    "thecreamer"
+    "snelson91"
    ],
    "score": 14.0
   },
@@ -538,140 +575,125 @@
    "score": 12.5
   },
   {
-   "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-   "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-   "date": "2026-12-01",
-   "kind": "story",
+   "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+   "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+   "date": "2026-12-03",
+   "kind": "news",
    "teams": [
-    "BUF",
-    "KC"
+    "NYG",
+    "SF"
    ],
-   "named": [
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    },
-    {
-     "n": "Josh Allen",
-     "p": "QB",
-     "t": "BUF",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Patrick Mahomes"
-   ],
+   "named": [],
+   "lead": [],
    "ripple": [
     {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
      "h": "butterygoop"
     },
     {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
+     "n": "Malik Nabers",
      "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
+     "t": "NYG",
+     "h": "butterygoop"
     },
     {
-     "n": "Travis Kelce",
+     "n": "Devin Singletary",
+     "p": "RB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
      "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
+     "t": "NYG",
+     "h": "butterygoop"
     },
     {
-     "n": "Rashee Rice",
+     "n": "Malachi Fields",
      "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
+     "t": "NYG",
+     "h": "RockMNwild"
     },
     {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
+     "n": "Cam Skattebo",
      "p": "RB",
-     "t": "CHI",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    },
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Mac Jones",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
      "h": "TuanonStan"
     },
     {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
      "h": "YoungBuck04"
     },
     {
-     "n": "D'Andre Swift",
+     "n": "Christian McCaffrey",
      "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
+     "t": "SF",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kalif Raymond",
+     "n": "De'Zhaun Stribling",
      "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "Jbird531",
+    "PapaMidnight",
+    "RockMNwild",
     "TuanonStan",
+    "Wallner",
     "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
+    "butterygoop",
+    "snelson91"
    ],
-   "score": 12.5
+   "score": 12.0
   },
   {
    "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
@@ -682,50 +704,23 @@
     "DAL",
     "SEA"
    ],
-   "named": [],
-   "lead": [],
-   "ripple": [
+   "named": [
     {
-     "n": "Javonte Williams",
-     "p": "RB",
-     "t": "DAL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "CeeDee Lamb",
-     "p": "WR",
-     "t": "DAL",
-     "h": "triccster"
-    },
-    {
-     "n": "Dak Prescott",
+     "n": "Sam Darnold",
      "p": "QB",
-     "t": "DAL",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Ryan Flournoy",
-     "p": "WR",
-     "t": "DAL",
-     "h": "snelson91"
-    },
-    {
-     "n": "George Pickens",
-     "p": "WR",
-     "t": "DAL",
-     "h": "snelson91"
-    },
+     "t": "SEA",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Sam Darnold"
+   ],
+   "ripple": [
     {
      "n": "Jaxon Smith-Njigba",
      "p": "WR",
      "t": "SEA",
      "h": "Jbird531"
-    },
-    {
-     "n": "AJ Barner",
-     "p": "TE",
-     "t": "SEA",
-     "h": "brettmn13"
     },
     {
      "n": "Jadarian Price",
@@ -748,81 +743,57 @@
    ],
    "managers": [
     "Jbird531",
-    "PapaMidnight",
-    "TuanonStan",
     "brettmn13",
-    "snelson91",
-    "thecreamer",
-    "triccster"
+    "butterygoop",
+    "thecreamer"
    ],
    "score": 12.0
   },
   {
-   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
-   "date": "2026-11-27",
+   "headline": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
+   "url": "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
+   "date": "2026-12-03",
    "kind": "news",
    "teams": [
-    "CHI"
+    "ARI"
    ],
    "named": [
     {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "YoungBuck04"
     }
    ],
    "lead": [
-    "Colston Loveland"
+    "Jeremiyah Love"
    ],
    "ripple": [
     {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
      "h": "YoungBuck04"
     },
     {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
+     "n": "Tyler Allgeier",
      "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
+     "t": "ARI",
+     "h": "RockMNwild"
     },
     {
-     "n": "Rome Odunze",
+     "n": "Michael Wilson",
      "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
+     "t": "ARI",
+     "h": "Jbird531"
     }
    ],
    "managers": [
-    "Colt45Johnson",
     "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
+    "RockMNwild",
+    "YoungBuck04"
    ],
-   "score": 12.0
+   "score": 11.5
   },
   {
    "headline": "Sources: Giants QB Jameis Winston has minor hamstring injury, may still play",
