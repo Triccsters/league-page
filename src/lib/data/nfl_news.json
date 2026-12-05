@@ -1,14 +1,15 @@
 {
- "read_at": "2026-12-04T13:20+00:00",
+ "read_at": "2026-12-05T13:20+00:00",
  "days": 7,
- "count": 93,
+ "count": 91,
  "items": [
   {
-   "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-   "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-   "date": "2026-11-27",
+   "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
+   "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
+   "date": "2026-12-04",
    "kind": "news",
    "teams": [
+    "CHI",
     "JAX"
    ],
    "named": [
@@ -23,6 +24,12 @@
      "p": "RB",
      "t": "JAX",
      "h": "butterygoop"
+    },
+    {
+     "n": "Brenton Strange",
+     "p": "TE",
+     "t": "JAX",
+     "h": "triccster"
     }
    ],
    "lead": [
@@ -33,12 +40,6 @@
     {
      "n": "Jakobi Meyers",
      "p": "WR",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Brenton Strange",
-     "p": "TE",
      "t": "JAX",
      "h": "triccster"
     },
@@ -67,7 +68,201 @@
     "snelson91",
     "triccster"
    ],
-   "score": 15.5
+   "score": 19.0
+  },
+  {
+   "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+   "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+   "date": "2026-12-04",
+   "kind": "news",
+   "teams": [
+    "NYG"
+   ],
+   "named": [
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Cam Skattebo",
+    "Malik Nabers"
+   ],
+   "ripple": [
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Devin Singletary",
+     "p": "RB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Malachi Fields",
+     "p": "WR",
+     "t": "NYG",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "RockMNwild",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 18.5
+  },
+  {
+   "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+   "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+   "date": "2026-12-04",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Joe Burrow",
+    "Tee Higgins"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "triccster"
+   ],
+   "score": 18.0
+  },
+  {
+   "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
+   "date": "2026-12-04",
+   "kind": "news",
+   "teams": [
+    "CHI"
+   ],
+   "named": [
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Colston Loveland"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 15.0
   },
   {
    "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
@@ -137,6 +332,88 @@
    "score": 15.0
   },
   {
+   "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+   "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+   "date": "2026-12-05",
+   "kind": "story",
+   "teams": [
+    "ATL",
+    "DAL",
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "snelson91"
+    },
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Jahmyr Gibbs",
+    "Bijan Robinson"
+   ],
+   "ripple": [
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "p": "TE",
+     "t": "ATL",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 14.5
+  },
+  {
    "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
    "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
    "date": "2026-12-04",
@@ -190,67 +467,6 @@
    "managers": [
     "Colt45Johnson",
     "YoungBuck04",
-    "snelson91"
-   ],
-   "score": 14.5
-  },
-  {
-   "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
-   "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
-   "date": "2026-12-03",
-   "kind": "news",
-   "teams": [
-    "KC"
-   ],
-   "named": [
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Kenneth Walker III"
-   ],
-   "ripple": [
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
     "snelson91"
    ],
    "score": 14.5
@@ -325,57 +541,80 @@
    "score": 14.0
   },
   {
-   "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-   "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-   "date": "2026-12-02",
+   "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+   "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+   "date": "2026-12-05",
    "kind": "news",
    "teams": [
-    "CAR"
+    "SF"
    ],
    "named": [
     {
-     "n": "Jonathon Brooks",
-     "p": "RB",
-     "t": "CAR",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "lead": [
-    "Jonathon Brooks"
-   ],
-   "ripple": [
-    {
-     "n": "Tetairoa McMillan",
-     "p": "WR",
-     "t": "CAR",
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
      "h": "Wallner"
     },
     {
-     "n": "Jalen Coker",
-     "p": "WR",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Chuba Hubbard",
-     "p": "RB",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Bryce Young",
+     "n": "Mac Jones",
      "p": "QB",
-     "t": "CAR",
-     "h": "thecreamer"
+     "t": "SF",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
     }
    ],
    "managers": [
     "Colt45Johnson",
+    "RockMNwild",
+    "TuanonStan",
     "Wallner",
-    "butterygoop",
-    "thecreamer"
+    "YoungBuck04"
    ],
-   "score": 14.0
+   "score": 13.5
   },
   {
    "headline": "49ers optimistic QB Purdy will return to practice this week",
@@ -453,124 +692,66 @@
     "Wallner",
     "YoungBuck04"
    ],
-   "score": 14.0
-  },
-  {
-   "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
-   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
-   "date": "2026-11-30",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Joe Burrow"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
-   ],
    "score": 13.0
   },
   {
-   "headline": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
-   "url": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
-   "date": "2026-12-02",
+   "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+   "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+   "date": "2026-12-03",
    "kind": "news",
    "teams": [
-    "WAS"
+    "KC"
    ],
    "named": [
     {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
-     "h": "Colt45Johnson"
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "Brandon Aiyuk"
+    "Kenneth Walker III"
    ],
    "ripple": [
     {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Jacory Croskey-Merritt",
+     "n": "Emmett Johnson",
      "p": "RB",
-     "t": "WAS",
-     "h": "triccster"
+     "t": "KC",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Stefon Diggs",
+     "n": "Josh Downs",
      "p": "WR",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Rachaad White",
-     "p": "RB",
-     "t": "WAS",
+     "t": "KC",
      "h": "Jbird531"
     },
     {
-     "n": "Chig Okonkwo",
+     "n": "Travis Kelce",
      "p": "TE",
-     "t": "WAS",
-     "h": "thecreamer"
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
     }
    ],
    "managers": [
     "Colt45Johnson",
     "Jbird531",
-    "thecreamer",
-    "triccster"
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "snelson91"
    ],
    "score": 12.5
   },
@@ -696,6 +877,59 @@
    "score": 12.0
   },
   {
+   "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+   "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
+   "date": "2026-12-02",
+   "kind": "news",
+   "teams": [
+    "CAR"
+   ],
+   "named": [
+    {
+     "n": "Jonathon Brooks",
+     "p": "RB",
+     "t": "CAR",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Jonathon Brooks"
+   ],
+   "ripple": [
+    {
+     "n": "Tetairoa McMillan",
+     "p": "WR",
+     "t": "CAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jalen Coker",
+     "p": "WR",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Chuba Hubbard",
+     "p": "RB",
+     "t": "CAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Bryce Young",
+     "p": "QB",
+     "t": "CAR",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Wallner",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 12.0
+  },
+  {
    "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
    "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
    "date": "2026-12-01",
@@ -748,174 +982,6 @@
     "thecreamer"
    ],
    "score": 12.0
-  },
-  {
-   "headline": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
-   "url": "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
-   "date": "2026-12-03",
-   "kind": "news",
-   "teams": [
-    "ARI"
-   ],
-   "named": [
-    {
-     "n": "Jeremiyah Love",
-     "p": "RB",
-     "t": "ARI",
-     "h": "YoungBuck04"
-    }
-   ],
-   "lead": [
-    "Jeremiyah Love"
-   ],
-   "ripple": [
-    {
-     "n": "Trey McBride",
-     "p": "TE",
-     "t": "ARI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Tyler Allgeier",
-     "p": "RB",
-     "t": "ARI",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Michael Wilson",
-     "p": "WR",
-     "t": "ARI",
-     "h": "Jbird531"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "YoungBuck04"
-   ],
-   "score": 11.5
-  },
-  {
-   "headline": "Sources: Giants QB Jameis Winston has minor hamstring injury, may still play",
-   "url": "https://www.espn.com/nfl/story/_/id/50664685/sources-giants-qb-jameis-winston-minor-hamstring-injury",
-   "date": "2026-12-02",
-   "kind": "news",
-   "teams": [
-    "NYG"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Devin Singletary",
-     "p": "RB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Malachi Fields",
-     "p": "WR",
-     "t": "NYG",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "RockMNwild",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 11.5
-  },
-  {
-   "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-   "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-   "date": "2026-11-28",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Tee Higgins"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    },
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
-   ],
-   "score": 11.5
   }
  ],
  "source": "ESPN NFL news, headlines and links only",
