@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-05T13:20+00:00",
+ "read_at": "2026-12-06T13:20+00:00",
  "days": 7,
- "count": 91,
+ "count": 96,
  "items": [
   {
    "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
@@ -50,6 +50,12 @@
      "h": "brettmn13"
     },
     {
+     "n": "Ameer Abdullah",
+     "p": "RB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
      "n": "Trevor Lawrence",
      "p": "QB",
      "t": "JAX",
@@ -68,7 +74,7 @@
     "snelson91",
     "triccster"
    ],
-   "score": 19.0
+   "score": 19.5
   },
   {
    "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
@@ -198,6 +204,95 @@
    "score": 18.0
   },
   {
+   "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+   "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+   "date": "2026-12-05",
+   "kind": "story",
+   "teams": [
+    "ATL",
+    "DAL",
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "snelson91"
+    },
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Jahmyr Gibbs",
+    "Bijan Robinson"
+   ],
+   "ripple": [
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "p": "TE",
+     "t": "ATL",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Isiah Pacheco",
+     "p": "RB",
+     "t": "DET",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 15.0
+  },
+  {
    "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
    "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
    "date": "2026-12-04",
@@ -265,6 +360,132 @@
    "score": 15.0
   },
   {
+   "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+   "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+   "date": "2026-12-05",
+   "kind": "news",
+   "teams": [
+    "NE"
+   ],
+   "named": [
+    {
+     "n": "Romeo Doubs",
+     "p": "WR",
+     "t": "NE",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Romeo Doubs"
+   ],
+   "ripple": [
+    {
+     "n": "Hunter Henry",
+     "p": "TE",
+     "t": "NE",
+     "h": "triccster"
+    },
+    {
+     "n": "A.J. Brown",
+     "p": "WR",
+     "t": "NE",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Rhamondre Stevenson",
+     "p": "RB",
+     "t": "NE",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "DeMario Douglas",
+     "p": "WR",
+     "t": "NE",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "RockMNwild",
+    "Wallner",
+    "YoungBuck04",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 14.0
+  },
+  {
+   "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+   "date": "2026-12-06",
+   "kind": "news",
+   "teams": [
+    "SF"
+   ],
+   "named": [
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Brock Purdy"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04"
+   ],
+   "score": 13.5
+  },
+  {
    "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
    "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
    "date": "2026-12-03",
@@ -329,89 +550,66 @@
     "snelson91",
     "triccster"
    ],
-   "score": 15.0
+   "score": 13.0
   },
   {
-   "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-   "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+   "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+   "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
    "date": "2026-12-05",
-   "kind": "story",
+   "kind": "news",
    "teams": [
-    "ATL",
-    "DAL",
-    "DET"
+    "WAS"
    ],
    "named": [
     {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Bijan Robinson",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
+     "n": "Brandon Aiyuk",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Colt45Johnson"
     }
    ],
    "lead": [
-    "Jahmyr Gibbs",
-    "Bijan Robinson"
+    "Brandon Aiyuk"
    ],
    "ripple": [
     {
-     "n": "Drake London",
-     "p": "WR",
-     "t": "ATL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Brian Robinson Jr.",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kyle Pitts Sr.",
-     "p": "TE",
-     "t": "ATL",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jared Goff",
+     "n": "Jayden Daniels",
      "p": "QB",
-     "t": "DET",
+     "t": "WAS",
      "h": "triccster"
     },
     {
-     "n": "Jameson Williams",
+     "n": "Jacory Croskey-Merritt",
+     "p": "RB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Stefon Diggs",
      "p": "WR",
-     "t": "DET",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Rachaad White",
+     "p": "RB",
+     "t": "WAS",
      "h": "Jbird531"
     },
     {
-     "n": "Sam LaPorta",
+     "n": "Chig Okonkwo",
      "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
+     "t": "WAS",
+     "h": "thecreamer"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "butterygoop",
-    "snelson91",
+    "thecreamer",
     "triccster"
    ],
-   "score": 14.5
+   "score": 12.5
   },
   {
    "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
@@ -469,7 +667,207 @@
     "YoungBuck04",
     "snelson91"
    ],
-   "score": 14.5
+   "score": 12.5
+  },
+  {
+   "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+   "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+   "date": "2026-12-03",
+   "kind": "news",
+   "teams": [
+    "KC"
+   ],
+   "named": [
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Kenneth Walker III"
+   ],
+   "ripple": [
+    {
+     "n": "Emmett Johnson",
+     "p": "RB",
+     "t": "KC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Josh Downs",
+     "p": "WR",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 12.5
+  },
+  {
+   "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+   "url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
+   "date": "2026-12-06",
+   "kind": "news",
+   "teams": [
+    "ATL",
+    "SEA"
+   ],
+   "named": [],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "p": "TE",
+     "t": "ATL",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Sam Darnold",
+     "p": "QB",
+     "t": "SEA",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jaxon Smith-Njigba",
+     "p": "WR",
+     "t": "SEA",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Zach Charbonnet",
+     "p": "RB",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Emanuel Wilson",
+     "p": "RB",
+     "t": "SEA",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "brettmn13",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 12.0
+  },
+  {
+   "headline": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+   "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+   "date": "2026-12-05",
+   "kind": "news",
+   "teams": [
+    "JAX"
+   ],
+   "named": [],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Bhayshul Tuten",
+     "p": "RB",
+     "t": "JAX",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jakobi Meyers",
+     "p": "WR",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Brenton Strange",
+     "p": "TE",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Josh Cameron",
+     "p": "WR",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Ameer Abdullah",
+     "p": "RB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Trevor Lawrence",
+     "p": "QB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Parker Washington",
+     "p": "WR",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Rodriguez Jr.",
+     "p": "RB",
+     "t": "JAX",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 12.0
   },
   {
    "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
@@ -537,449 +935,6 @@
     "brettmn13",
     "butterygoop",
     "snelson91"
-   ],
-   "score": 14.0
-  },
-  {
-   "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
-   "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-   "date": "2026-12-05",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 13.5
-  },
-  {
-   "headline": "49ers optimistic QB Purdy will return to practice this week",
-   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-   "date": "2026-11-30",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Brock Purdy"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
-   "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
-   "date": "2026-12-03",
-   "kind": "news",
-   "teams": [
-    "KC"
-   ],
-   "named": [
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Kenneth Walker III"
-   ],
-   "ripple": [
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
-   "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-   "date": "2026-12-03",
-   "kind": "news",
-   "teams": [
-    "NYG",
-    "SF"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Devin Singletary",
-     "p": "RB",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Malachi Fields",
-     "p": "WR",
-     "t": "NYG",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "snelson91"
-    },
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "butterygoop",
-    "snelson91"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-   "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-   "date": "2026-12-02",
-   "kind": "news",
-   "teams": [
-    "CAR"
-   ],
-   "named": [
-    {
-     "n": "Jonathon Brooks",
-     "p": "RB",
-     "t": "CAR",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "lead": [
-    "Jonathon Brooks"
-   ],
-   "ripple": [
-    {
-     "n": "Tetairoa McMillan",
-     "p": "WR",
-     "t": "CAR",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jalen Coker",
-     "p": "WR",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Chuba Hubbard",
-     "p": "RB",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Bryce Young",
-     "p": "QB",
-     "t": "CAR",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Wallner",
-    "butterygoop",
-    "thecreamer"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
-   "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
-   "date": "2026-12-01",
-   "kind": "news",
-   "teams": [
-    "DAL",
-    "SEA"
-   ],
-   "named": [
-    {
-     "n": "Sam Darnold",
-     "p": "QB",
-     "t": "SEA",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Sam Darnold"
-   ],
-   "ripple": [
-    {
-     "n": "Jaxon Smith-Njigba",
-     "p": "WR",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jadarian Price",
-     "p": "RB",
-     "t": "SEA",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Zach Charbonnet",
-     "p": "RB",
-     "t": "SEA",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Emanuel Wilson",
-     "p": "RB",
-     "t": "SEA",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "brettmn13",
-    "butterygoop",
-    "thecreamer"
    ],
    "score": 12.0
   }

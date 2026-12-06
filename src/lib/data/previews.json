@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:20:41+00:00",
+ "generated": "2026-12-06T13:20:41+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "Jbird531",
-   "a_win": 59.8,
+   "a_win": 60.5,
    "rec": {
     "Wallner": [
      4,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 103.07,
-    "Jbird531": 95.49
+    "Wallner": 103.32,
+    "Jbird531": 95.18
    },
    "h2h": {
     "Wallner": 7,
@@ -85,6 +85,22 @@
      }
     },
     {
+     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+     "date": "2026-12-05",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Jameson Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
      "date": "2026-12-04",
@@ -101,33 +117,17 @@
      }
     },
     {
-     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
-     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
-     "date": "2026-12-03",
-     "both": false,
-     "score": 15.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Jayden Reed",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+     "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+     "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
      "date": "2026-12-05",
      "both": false,
-     "score": 14.5,
+     "score": 14.0,
      "touches": {
-      "Jbird531": [
+      "Wallner": [
        {
-        "n": "Jameson Williams",
+        "n": "Romeo Doubs",
         "p": "WR",
-        "how": "ripple"
+        "how": "named"
        }
       ]
      }
@@ -137,7 +137,7 @@
   {
    "a": "triccster",
    "b": "PapaMidnight",
-   "a_win": 52.7,
+   "a_win": 52.3,
    "rec": {
     "triccster": [
      5,
@@ -165,8 +165,8 @@
     ]
    },
    "proj": {
-    "triccster": 100.48,
-    "PapaMidnight": 98.37
+    "triccster": 100.54,
+    "PapaMidnight": 98.77
    },
    "h2h": {
     "triccster": 9,
@@ -196,7 +196,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
      "date": "2026-12-03",
      "both": true,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "triccster": [
        {
@@ -224,7 +224,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
      "date": "2026-12-04",
      "both": false,
-     "score": 19.0,
+     "score": 19.5,
      "touches": {
       "triccster": [
        {
@@ -277,7 +277,7 @@
   {
    "a": "YoungBuck04",
    "b": "snelson91",
-   "a_win": 41.0,
+   "a_win": 40.9,
    "rec": {
     "YoungBuck04": [
      7,
@@ -305,8 +305,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 108.82,
-    "snelson91": 115.79
+    "YoungBuck04": 108.87,
+    "snelson91": 115.87
    },
    "h2h": {
     "YoungBuck04": 18,
@@ -336,7 +336,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
      "date": "2026-12-03",
      "both": true,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "YoungBuck04": [
        {
@@ -359,7 +359,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
      "date": "2026-12-04",
      "both": true,
-     "score": 14.5,
+     "score": 12.5,
      "touches": {
       "snelson91": [
        {
@@ -393,34 +393,6 @@
      }
     },
     {
-     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "snelson91": [
-       {
-        "n": "Patrick Mahomes",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Matthew Stafford",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Emmett Johnson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
      "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
      "date": "2026-12-03",
@@ -442,13 +414,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "snelson91": [
+       {
+        "n": "Patrick Mahomes",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Emmett Johnson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "butterygoop",
    "b": "TuanonStan",
-   "a_win": 50.5,
+   "a_win": 49.8,
    "rec": {
     "butterygoop": [
      9,
@@ -476,8 +476,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 116.88,
-    "TuanonStan": 116.48
+    "butterygoop": 116.4,
+    "TuanonStan": 116.52
    },
    "h2h": {
     "butterygoop": 5,
@@ -506,7 +506,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
      "date": "2026-12-05",
      "both": true,
-     "score": 14.5,
+     "score": 15.0,
      "touches": {
       "TuanonStan": [
        {
@@ -535,43 +535,33 @@
      }
     },
     {
-     "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
-     "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-     "date": "2026-12-03",
+     "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
+     "date": "2026-12-06",
      "both": true,
      "score": 12.0,
      "touches": {
-      "butterygoop": [
+      "TuanonStan": [
        {
-        "n": "J.J. McCarthy",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Malik Nabers",
+        "n": "Drake London",
         "p": "WR",
         "how": "ripple"
        },
        {
-        "n": "Devin Singletary",
+        "n": "Brian Robinson Jr.",
         "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Isaiah Likely",
-        "p": "TE",
+        "n": "Bijan Robinson",
+        "p": "RB",
         "how": "ripple"
        }
       ],
-      "TuanonStan": [
+      "butterygoop": [
        {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "George Kittle",
-        "p": "TE",
+        "n": "Sam Darnold",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -582,7 +572,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
      "date": "2026-12-04",
      "both": false,
-     "score": 19.0,
+     "score": 19.5,
      "touches": {
       "butterygoop": [
        {
@@ -629,7 +619,7 @@
   {
    "a": "RockMNwild",
    "b": "Colt45Johnson",
-   "a_win": 60.1,
+   "a_win": 59.9,
    "rec": {
     "RockMNwild": [
      6,
@@ -657,8 +647,8 @@
     ]
    },
    "proj": {
-    "RockMNwild": 107.78,
-    "Colt45Johnson": 99.95
+    "RockMNwild": 107.63,
+    "Colt45Johnson": 99.94
    },
    "h2h": {
     "RockMNwild": 11,
@@ -683,64 +673,13 @@
    ],
    "nfl": [
     {
-     "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
-     "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-     "date": "2026-12-05",
+     "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+     "date": "2026-12-06",
      "both": true,
      "score": 13.5,
      "touches": {
       "RockMNwild": [
-       {
-        "n": "De'Zhaun Stribling",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers optimistic QB Purdy will return to practice this week",
-     "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 13.0,
-     "touches": {
-      "RockMNwild": [
-       {
-        "n": "De'Zhaun Stribling",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
-     "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-     "date": "2026-12-03",
-     "both": true,
-     "score": 12.0,
-     "touches": {
-      "RockMNwild": [
-       {
-        "n": "Malachi Fields",
-        "p": "WR",
-        "how": "ripple"
-       },
        {
         "n": "De'Zhaun Stribling",
         "p": "WR",
@@ -771,13 +710,50 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": false,
+     "score": 18.0,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Ja'Marr Chase",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+     "date": "2026-12-05",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Kyle Pitts Sr.",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "thecreamer",
-   "a_win": 66.1,
+   "a_win": 66.7,
    "rec": {
     "brettmn13": [
      6,
@@ -805,8 +781,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 107.08,
-    "thecreamer": 94.39
+    "brettmn13": 107.39,
+    "thecreamer": 94.16
    },
    "h2h": {
     "brettmn13": 7,
@@ -859,18 +835,13 @@
      }
     },
     {
-     "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
-     "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
-     "date": "2026-12-01",
+     "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
+     "date": "2026-12-06",
      "both": true,
      "score": 12.0,
      "touches": {
       "brettmn13": [
-       {
-        "n": "Jadarian Price",
-        "p": "RB",
-        "how": "ripple"
-       },
        {
         "n": "Zach Charbonnet",
         "p": "RB",
@@ -891,7 +862,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
      "date": "2026-12-04",
      "both": false,
-     "score": 19.0,
+     "score": 19.5,
      "touches": {
       "brettmn13": [
        {
@@ -905,6 +876,11 @@
         "how": "ripple"
        },
        {
+        "n": "Ameer Abdullah",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
         "n": "Trevor Lawrence",
         "p": "QB",
         "how": "ripple"
@@ -913,17 +889,17 @@
      }
     },
     {
-     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
-     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
-     "date": "2026-12-03",
+     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+     "date": "2026-12-05",
      "both": false,
      "score": 15.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Josh Jacobs",
+        "n": "Isiah Pacheco",
         "p": "RB",
-        "how": "named"
+        "how": "ripple"
        }
       ]
      }
@@ -934,6 +910,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-05T13:20+00:00",
+ "nfl_read_at": "2026-12-06T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
