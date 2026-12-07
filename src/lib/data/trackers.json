@@ -190,7 +190,7 @@
       ],
       [
        "@@brettmn13",
-       31,
+       32,
        334.2,
        "$79"
       ],
@@ -226,7 +226,7 @@
       ],
       [
        "@@RockMNwild",
-       39,
+       40,
        169.3,
        "$72"
       ],
@@ -238,7 +238,7 @@
       ],
       [
        "@@Jbird531",
-       9,
+       11,
        133.1,
        "$1"
       ],
@@ -428,58 +428,58 @@
      ],
      "rows": [
       [
-       "@@TuanonStan",
-       "100.0%",
-       "Lock",
-       "+45.3"
-      ],
-      [
        "@@butterygoop",
        "100.0%",
        "Lock",
        "+13.2"
       ],
       [
-       "@@YoungBuck04",
-       "92.5%",
+       "@@TuanonStan",
+       "100.0%",
        "Lock",
-       "+58.1"
+       "+45.3"
+      ],
+      [
+       "@@YoungBuck04",
+       "92.3%",
+       "Lock",
+       "+57.9"
       ],
       [
        "@@Colt45Johnson",
-       "90.9%",
+       "91.2%",
        "Lock",
-       "+21.7"
+       "+22.0"
       ],
       [
        "@@snelson91",
-       "81.4%",
+       "80.9%",
        "Likely",
-       "+18.4"
+       "+17.9"
       ],
       [
        "@@RockMNwild",
-       "66.0%",
-       "Likely",
-       "+41.5"
+       "63.9%",
+       "Bubble",
+       "+39.4"
       ],
       [
        "@@brettmn13",
-       "37.6%",
+       "37.7%",
        "Bubble",
-       -23.8
+       -23.7
       ],
       [
        "@@Jbird531",
-       "29.5%",
+       "31.7%",
        "Fading",
-       -32.5
+       -30.3
       ],
       [
        "@@triccster",
-       "1.9%",
+       "2.0%",
        "Long shot",
-       -34.2
+       -34.1
       ],
       [
        "@@Wallner",
@@ -960,37 +960,37 @@
        "@@Jbird531",
        "-",
        "RB, TE",
-       "QB 5 RB 12 WR 1 TE 12"
+       "QB 6 RB 12 WR 1 TE 11"
       ],
       [
        "@@PapaMidnight",
        "RB",
        "QB, WR",
-       "QB 12 RB 7 WR 11 TE 6"
+       "QB 12 RB 7 WR 11 TE 5"
       ],
       [
        "@@RockMNwild",
        "RB",
        "TE",
-       "QB 2 RB 4 WR 8 TE 9"
+       "QB 3 RB 4 WR 8 TE 9"
       ],
       [
        "@@Wallner",
        "-",
        "TE",
-       "QB 4 RB 8 WR 4 TE 10"
+       "QB 4 RB 8 WR 3 TE 12"
       ],
       [
        "@@YoungBuck04",
        "RB",
        "WR, TE",
-       "QB 7 RB 3 WR 10 TE 11"
+       "QB 5 RB 3 WR 10 TE 10"
       ],
       [
        "@@brettmn13",
        "RB",
        "QB",
-       "QB 9 RB 5 WR 5 TE 7"
+       "QB 9 RB 5 WR 4 TE 6"
       ],
       [
        "@@butterygoop",
@@ -1002,25 +1002,25 @@
        "@@snelson91",
        "TE",
        "WR",
-       "QB 6 RB 1 WR 9 TE 2"
+       "QB 7 RB 1 WR 9 TE 2"
       ],
       [
        "@@thecreamer",
        "WR, TE",
        "QB, RB",
-       "QB 11 RB 10 WR 7 TE 5"
+       "QB 11 RB 10 WR 7 TE 7"
       ],
       [
        "@@triccster",
        "QB",
        "RB",
-       "QB 1 RB 11 WR 6 TE 8"
+       "QB 2 RB 11 WR 5 TE 8"
       ],
       [
        "@@TuanonStan",
-       "WR",
        "-",
-       "QB 3 RB 6 WR 3 TE 1"
+       "-",
+       "QB 1 RB 6 WR 6 TE 1"
       ]
      ]
     },
@@ -1082,13 +1082,7 @@
        "@@triccster",
        "Jayden Daniels",
        "QB WAS",
-       19.3
-      ],
-      [
-       "@@TuanonStan",
-       "Carnell Tate",
-       "WR TEN",
-       11.6
+       18.4
       ],
       [
        "@@butterygoop",
@@ -1106,48 +1100,48 @@
        "@@brettmn13",
        "Josh Jacobs",
        "RB GB",
-       10.8
+       11.3
       ],
       [
        "@@thecreamer",
        "DJ Moore",
        "WR BUF",
-       10.6
+       10.8
       ],
       [
        "@@brettmn13",
        "Travis Etienne Jr.",
        "RB NO",
-       10.4
+       10.6
       ],
       [
        "@@butterygoop",
        "Jalen Coker",
        "WR CAR",
-       10.2
+       10.3
       ],
       [
        "@@PapaMidnight",
        "Jordan Mason",
        "RB MIN",
-       10.1
+       10.0
       ],
       [
        "@@YoungBuck04",
        "Ollie Gordon II",
        "RB MIA",
-       9.9
-      ],
-      [
-       "@@thecreamer",
-       "Chig Okonkwo",
-       "TE WAS",
-       7.7
+       9.4
       ],
       [
        "@@snelson91",
        "Dalton Kincaid",
        "TE BUF",
+       7.8
+      ],
+      [
+       "@@thecreamer",
+       "Chig Okonkwo",
+       "TE WAS",
        7.6
       ]
      ]
@@ -1173,74 +1167,74 @@
       [
        1,
        "@@butterygoop",
-       39.6,
-       "Kirk Cousins, J.J. McCarthy, Jalen Coker"
+       39.8,
+       "Sam Darnold, J.J. McCarthy, Jalen Coker"
       ],
       [
        2,
        "@@triccster",
-       33.7,
+       32.7,
        "Jayden Daniels, DK Metcalf, CeeDee Lamb"
       ],
       [
        3,
-       "@@snelson91",
-       29.2,
-       "Matthew Stafford, David Montgomery, Dalton Kincaid"
+       "@@brettmn13",
+       31.8,
+       "Joe Milton, Travis Etienne Jr., Parker Washington"
       ],
       [
        4,
-       "@@brettmn13",
-       22.5,
-       "Travis Etienne Jr., Parker Washington, Josh Cameron"
+       "@@snelson91",
+       29.4,
+       "Matthew Stafford, David Montgomery, Dalton Kincaid"
       ],
       [
        5,
        "@@thecreamer",
-       21.1,
+       21.2,
        "Chig Okonkwo, Jonathan Taylor, DeMario Douglas"
       ],
       [
        6,
-       "@@TuanonStan",
-       20.6,
-       "Caleb Douglas, Kyle Monangai, Tank Dell"
+       "@@Wallner",
+       20.0,
+       "Woody Marks, Romeo Doubs, Ashton Jeanty"
       ],
       [
        7,
-       "@@RockMNwild",
-       19.9,
-       "Rico Dowdle, Tyler Allgeier, Malachi Fields"
+       "@@TuanonStan",
+       20.0,
+       "Kyle Monangai, Tee Higgins, Javonte Williams"
       ],
       [
        8,
-       "@@Wallner",
-       19.8,
-       "Woody Marks, Ashton Jeanty, Romeo Doubs"
+       "@@RockMNwild",
+       19.9,
+       "Rico Dowdle, Malachi Fields, Tyler Allgeier"
       ],
       [
        9,
-       "@@Jbird531",
-       19.1,
-       "Geno Smith, Josh Downs, Rachaad White"
-      ],
-      [
-       10,
        "@@YoungBuck04",
-       17.3,
+       17.4,
        "Emmett Johnson, Makai Lemon, Kaelon Black"
       ],
       [
+       10,
+       "@@Jbird531",
+       15.6,
+       "Josh Downs, Tyler Warren, Rachaad White"
+      ],
+      [
        11,
-       "@@PapaMidnight",
-       16.6,
-       "Keon Coleman, Pat Freiermuth, Cam Skattebo"
+       "@@Colt45Johnson",
+       15.5,
+       "Derrick Henry, Jonathon Brooks, Deebo Samuel Sr."
       ],
       [
        12,
-       "@@Colt45Johnson",
-       15.3,
-       "Derrick Henry, Jonathon Brooks, Deebo Samuel Sr."
+       "@@PapaMidnight",
+       13.4,
+       "Pat Freiermuth, Cam Skattebo, Keon Coleman"
       ]
      ]
     },
@@ -1443,27 +1437,6 @@
       ]
      ],
      "race": true
-    },
-    {
-     "id": "byes",
-     "title": "Bye week danger",
-     "note": "Teams losing two or more of their usual starters to byes in the next four weeks, with those starters' projected points.",
-     "cols": [
-      "Week",
-      "Team",
-      "Starters out",
-      "Proj pts lost",
-      "Who"
-     ],
-     "rows": [
-      [
-       13,
-       "@@Jbird531",
-       2,
-       9.4,
-       "Tyler Warren, Breece Hall"
-      ]
-     ]
     }
    ]
   },
@@ -1528,72 +1501,72 @@
      "rows": [
       [
        "@@thecreamer",
-       "28.9%",
-       "8.1%",
+       "28.8%",
+       "7.6%",
        "0.0%",
        "4-8"
       ],
       [
        "@@PapaMidnight",
-       "24.8%",
-       "90.2%",
+       "24.7%",
+       "90.7%",
        "0.0%",
        "2-10"
       ],
       [
        "@@Wallner",
-       "13.3%",
-       "1.8%",
+       "13.6%",
+       "1.7%",
        "0.3%",
        "4-8"
       ],
       [
        "@@triccster",
-       "11.8%",
+       "11.6%",
        "0.0%",
-       "1.9%",
+       "2.0%",
        "5-7"
       ],
       [
        "@@Jbird531",
-       "9.4%",
+       "9.5%",
        "0.0%",
-       "29.5%",
+       "31.7%",
        "6-6"
       ],
       [
        "@@brettmn13",
-       "6.4%",
+       "6.5%",
        "0.0%",
-       "37.6%",
+       "37.7%",
        "6-6"
       ],
       [
        "@@RockMNwild",
-       "2.9%",
+       "3.1%",
        "0.0%",
-       "66.0%",
+       "63.9%",
        "6-6"
       ],
       [
        "@@Colt45Johnson",
-       "1.4%",
+       "1.3%",
        "0.0%",
-       "90.9%",
+       "91.2%",
        "7-5"
       ],
       [
        "@@snelson91",
        "0.7%",
        "0.0%",
-       "81.4%",
+       "80.9%",
        "6-6"
       ],
       [
        "@@YoungBuck04",
        "0.4%",
        "0.0%",
-       "92.5%",
+       "92.3%",
        "7-5"
       ]
      ]
