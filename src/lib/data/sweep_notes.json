@@ -1,6 +1,114 @@
 {
  "_about": "Written by the weekly league sweep (weekly-league-sweep skill). Shown on /insights. h is the manager handle exactly as in insights.json teams[].name; leave h out for a league-wide note.",
- "week": null,
- "written": null,
- "notes": []
+ "week": 14,
+ "written": "2026-12-09",
+ "notes": [
+  {
+   "kind": "bye",
+   "text": "Week 14 byes: Arizona and Dallas. Every other team plays.",
+   "source": "ESPN NFL scoreboard, read Dec 9"
+  },
+  {
+   "h": "butterygoop",
+   "kind": "injury",
+   "text": "Bhayshul Tuten was ruled out of Week 13 with an ankle and foot injury; this week's practice reports are not out yet. He is on butterygoop's roster.",
+   "source": "FantasyPros news, Dec 4"
+  },
+  {
+   "h": "butterygoop",
+   "kind": "trend",
+   "text": "DeVonta Smith has a 51% target share over the last two weeks. He is on butterygoop's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "TuanonStan",
+   "kind": "trend",
+   "text": "Carnell Tate had 174 receiving yards in the first half of Week 13. He is on TuanonStan's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "TuanonStan",
+   "kind": "trend",
+   "text": "Keenan Allen's target share rose from 9% in Week 12 to 21% in Week 13. He is on TuanonStan's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "triccster",
+   "kind": "injury",
+   "text": "Jayden Daniels left Week 13 with an ankle injury; his MRI came back clean and he is expected to practice this week. He is on triccster's roster.",
+   "source": "FantasyPros news, Dec 7"
+  },
+  {
+   "h": "triccster",
+   "kind": "injury",
+   "text": "Brock Bowers missed Week 12 with an ankle injury before the Raiders' Week 13 bye; this week's practice reports are not out yet. He is on triccster's roster.",
+   "source": "FantasyPros news, Nov 30"
+  },
+  {
+   "h": "triccster",
+   "kind": "injury",
+   "text": "Brenton Strange was ruled out of Week 13 while in the concussion protocol; this week's practice reports are not out yet. He is on triccster's roster.",
+   "source": "FantasyPros news, Dec 4"
+  },
+  {
+   "h": "YoungBuck04",
+   "kind": "bye",
+   "text": "YoungBuck04 starts Trey McBride, whose team (ARI) is on bye this week.",
+   "source": "Sleeper lineup, read Dec 9"
+  },
+  {
+   "h": "RockMNwild",
+   "kind": "trend",
+   "text": "Bucky Irving has at least 100 scrimmage yards in six straight games. He is on RockMNwild's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "RockMNwild",
+   "kind": "trend",
+   "text": "Ja'Marr Chase drew 23 targets in Week 13, tying his career high. He is on RockMNwild's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "PapaMidnight",
+   "kind": "bye",
+   "text": "PapaMidnight starts Dak Prescott, whose team (DAL) is on bye this week.",
+   "source": "Sleeper lineup, read Dec 9"
+  },
+  {
+   "h": "PapaMidnight",
+   "kind": "injury",
+   "text": "Cam Skattebo missed Week 13 with a calf injury; John Harbaugh said he could return in Week 14. He is on PapaMidnight's roster.",
+   "source": "FantasyPros news, Dec 7"
+  },
+  {
+   "h": "Colt45Johnson",
+   "kind": "injury",
+   "text": "Deebo Samuel Sr. missed Week 13 with a shoulder injury; Kyle Shanahan said it is too early to tell about Week 14. He is on Colt45Johnson's roster.",
+   "source": "FantasyPros news, Dec 8"
+  },
+  {
+   "h": "brettmn13",
+   "kind": "trend",
+   "text": "Zach Charbonnet scored 26.5 PPR points on 23 carries in Week 13. He is on brettmn13's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  },
+  {
+   "h": "snelson91",
+   "kind": "injury",
+   "text": "Sean McVay said Kyren Williams' toe injury has limited his workload, with Blake Corum leading the Rams backfield. He is on snelson91's roster.",
+   "source": "FantasyPros news, Dec 7"
+  },
+  {
+   "h": "snelson91",
+   "kind": "injury",
+   "text": "Jahmyr Gibbs has a low ankle sprain from Week 13, and Detroit may hold him out of Week 14 as a precaution. He is on snelson91's roster.",
+   "source": "FantasyPros news, Dec 7"
+  },
+  {
+   "h": "thecreamer",
+   "kind": "trend",
+   "text": "Harold Fannin Jr. drew 45% of Cleveland's targets in Week 13. He is on thecreamer's roster.",
+   "source": "Week 13 Postgame Notebook, Dec 8"
+  }
+ ]
 }
