@@ -3,215 +3,215 @@
  "rostered_known": true,
  "add": [
   {
-   "n": "Sam Roush",
-   "p": "TE",
-   "t": "CHI",
-   "c": 3597377,
-   "h": null
-  },
-  {
-   "n": "Devin Singletary",
+   "n": "Sione Vaki",
    "p": "RB",
-   "t": "NYG",
-   "c": 2939067,
-   "h": "butterygoop"
-  },
-  {
-   "n": "Malachi Fields",
-   "p": "WR",
-   "t": "NYG",
-   "c": 1834545,
-   "h": "RockMNwild"
-  },
-  {
-   "n": "Sean Tucker",
-   "p": "RB",
-   "t": "TB",
-   "c": 1756062,
-   "h": "RockMNwild"
-  },
-  {
-   "n": "Emanuel Wilson",
-   "p": "RB",
-   "t": "SEA",
-   "c": 1735902,
-   "h": "thecreamer"
-  },
-  {
-   "n": "Spencer Rattler",
-   "p": "QB",
-   "t": "NO",
-   "c": 1703976,
-   "h": null
-  },
-  {
-   "n": "Shedeur Sanders",
-   "p": "QB",
-   "t": "CLE",
-   "c": 1682296,
-   "h": null
+   "t": "DET",
+   "c": 3356304,
+   "h": "brettmn13"
   },
   {
    "n": "Pat Bryant",
    "p": "WR",
    "t": "DEN",
-   "c": 1433008,
+   "c": 3042608,
+   "h": "Wallner"
+  },
+  {
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 2867940,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Emanuel Wilson",
+   "p": "RB",
+   "t": "SEA",
+   "c": 2161134,
+   "h": "thecreamer"
+  },
+  {
+   "n": "Cleveland Browns",
+   "p": "DEF",
+   "t": "CLE",
+   "c": 1894900,
+   "h": "TuanonStan"
+  },
+  {
+   "n": "Sean Tucker",
+   "p": "RB",
+   "t": "TB",
+   "c": 1748943,
+   "h": "RockMNwild"
+  },
+  {
+   "n": "Shedeur Sanders",
+   "p": "QB",
+   "t": "CLE",
+   "c": 1531208,
+   "h": null
+  },
+  {
+   "n": "Sam Roush",
+   "p": "TE",
+   "t": "CHI",
+   "c": 1258047,
    "h": null
   },
   {
    "n": "AJ Barner",
    "p": "TE",
    "t": "SEA",
-   "c": 1416822,
+   "c": 1214916,
    "h": "Jbird531"
   },
   {
-   "n": "Joe Milton",
-   "p": "QB",
-   "t": "PHI",
-   "c": 1296184,
-   "h": "brettmn13"
-  },
-  {
-   "n": "Brandon McManus",
-   "p": "K",
-   "t": "LAR",
-   "c": 1186352,
-   "h": "Wallner"
-  },
-  {
-   "n": "Sione Vaki",
-   "p": "RB",
-   "t": "DET",
-   "c": 1069670,
-   "h": null
-  },
-  {
-   "n": "Jerry Jeudy",
-   "p": "WR",
-   "t": "CLE",
-   "c": 1025325,
-   "h": null
-  },
-  {
-   "n": "Chimere Dike",
-   "p": "WR",
-   "t": "TEN",
-   "c": 984753,
-   "h": null
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 782046,
+   "h": "RockMNwild"
   },
   {
    "n": "Cooper Kupp",
    "p": "WR",
    "t": "SEA",
-   "c": 971916,
+   "c": 755106,
    "h": null
+  },
+  {
+   "n": "Devaughn Vele",
+   "p": "WR",
+   "t": "NO",
+   "c": 744205,
+   "h": "YoungBuck04"
+  },
+  {
+   "n": "Brandon McManus",
+   "p": "K",
+   "t": "LAR",
+   "c": 743856,
+   "h": null
+  },
+  {
+   "n": "Malachi Fields",
+   "p": "WR",
+   "t": "NYG",
+   "c": 738340,
+   "h": null
+  },
+  {
+   "n": "Matt Gay",
+   "p": "K",
+   "t": "LV",
+   "c": 716300,
+   "h": "Colt45Johnson"
   }
  ],
  "drop": [
   {
-   "n": "Tyler Shough",
-   "p": "QB",
-   "t": "NO",
-   "c": 1798512,
-   "h": null
-  },
-  {
    "n": "Jadarian Price",
    "p": "RB",
    "t": "SEA",
-   "c": 1759734,
+   "c": 1950399,
    "h": null
   },
   {
    "n": "Chimere Dike",
    "p": "WR",
    "t": "TEN",
-   "c": 1728621,
+   "c": 1921689,
    "h": null
   },
   {
-   "n": "Deshaun Watson",
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 1210311,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Sam Roush",
+   "p": "TE",
+   "t": "CHI",
+   "c": 1182643,
+   "h": null
+  },
+  {
+   "n": "Chris Rodriguez Jr.",
+   "p": "RB",
+   "t": "JAX",
+   "c": 1162494,
+   "h": "snelson91"
+  },
+  {
+   "n": "Washington Commanders",
+   "p": "DEF",
+   "t": "WAS",
+   "c": 1073793,
+   "h": "Jbird531"
+  },
+  {
+   "n": "Tyler Shough",
    "p": "QB",
-   "t": "CLE",
-   "c": 1615600,
+   "t": "NO",
+   "c": 939616,
+   "h": null
+  },
+  {
+   "n": "Kenny Gainwell",
+   "p": "RB",
+   "t": "TB",
+   "c": 911048,
    "h": null
   },
   {
    "n": "Malik Washington",
    "p": "WR",
    "t": "MIA",
-   "c": 1491416,
+   "c": 847712,
    "h": "PapaMidnight"
-  },
-  {
-   "n": "Washington Commanders",
-   "p": "DEF",
-   "t": "WAS",
-   "c": 1148749,
-   "h": "Jbird531"
-  },
-  {
-   "n": "Jacksonville Jaguars",
-   "p": "DEF",
-   "t": "JAX",
-   "c": 1146678,
-   "h": "butterygoop"
-  },
-  {
-   "n": "Michael Mayer",
-   "p": "TE",
-   "t": "LV",
-   "c": 1044144,
-   "h": null
   },
   {
    "n": "Ryan Flournoy",
    "p": "WR",
    "t": "DAL",
-   "c": 1031704,
+   "c": 846304,
    "h": "snelson91"
   },
   {
-   "n": "Kenny Gainwell",
+   "n": "Michael Mayer",
+   "p": "TE",
+   "t": "LV",
+   "c": 794511,
+   "h": null
+  },
+  {
+   "n": "Sean Tucker",
    "p": "RB",
    "t": "TB",
-   "c": 989888,
-   "h": null
+   "c": 781083,
+   "h": "RockMNwild"
   },
   {
    "n": "Brenton Strange",
    "p": "TE",
    "t": "JAX",
-   "c": 886824,
+   "c": 764028,
    "h": "triccster"
   },
   {
-   "n": "Xavier Hutchinson",
-   "p": "WR",
-   "t": "HOU",
-   "c": 834029,
-   "h": "Wallner"
-  },
-  {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 831663,
-   "h": null
-  },
-  {
-   "n": "New York Giants",
+   "n": "Jacksonville Jaguars",
    "p": "DEF",
-   "t": "NYG",
-   "c": 794060,
-   "h": null
+   "t": "JAX",
+   "c": 729420,
+   "h": "butterygoop"
   },
   {
-   "n": "Mark Andrews",
-   "p": "TE",
-   "t": "BAL",
-   "c": 773559,
+   "n": "Deshaun Watson",
+   "p": "QB",
+   "t": "CLE",
+   "c": 726632,
    "h": null
   }
  ]
