@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:20:50+00:00",
+ "generated": "2026-12-10T13:20:42+00:00",
  "season": 2026,
  "through_week": 13,
  "sims": 10000,
@@ -17,7 +17,7 @@
    "w": 11,
    "l": 2,
    "pf": 1499.38,
-   "mu": 112.42,
+   "mu": 112.55,
    "proj_w": 11.6,
    "playoff": 100.0,
    "bye": 100.0,
@@ -28,16 +28,16 @@
    "div": 2,
    "div_win": 100.0,
    "sos_faced": 104.02,
-   "sos_rest": 103.7,
+   "sos_rest": 104.77,
    "rest_opponents": [
     "Wallner"
    ],
    "tau": 5.06,
    "mu_scores": 112.79,
-   "mu_roster": 112.05,
-   "mu_playoff": 114.89,
+   "mu_roster": 112.31,
+   "mu_playoff": 114.97,
    "mu_weeks": {
-    "14": 112.42
+    "14": 112.55
    }
   },
   {
@@ -45,27 +45,27 @@
    "w": 9,
    "l": 4,
    "pf": 1507.64,
-   "mu": 117.94,
+   "mu": 118.13,
    "proj_w": 9.7,
    "playoff": 100.0,
    "bye": 100.0,
    "seed1": 0.0,
-   "title": 30.8,
+   "title": 30.9,
    "last": 0.0,
    "board": 0.0,
    "div": 1,
    "div_win": 100.0,
    "sos_faced": 104.35,
-   "sos_rest": 98.17,
+   "sos_rest": 98.35,
    "rest_opponents": [
     "triccster"
    ],
    "tau": 5.06,
    "mu_scores": 113.27,
-   "mu_roster": 122.61,
-   "mu_playoff": 114.32,
+   "mu_roster": 123.0,
+   "mu_playoff": 114.24,
    "mu_weeks": {
-    "14": 117.94
+    "14": 118.13
    }
   },
   {
@@ -73,7 +73,7 @@
    "w": 8,
    "l": 5,
    "pf": 1406.96,
-   "mu": 100.52,
+   "mu": 99.96,
    "proj_w": 8.4,
    "playoff": 100.0,
    "bye": 0.0,
@@ -84,16 +84,16 @@
    "div": 2,
    "div_win": 0.0,
    "sos_faced": 104.88,
-   "sos_rest": 106.88,
+   "sos_rest": 106.89,
    "rest_opponents": [
     "RockMNwild"
    ],
    "tau": 5.06,
    "mu_scores": 107.35,
-   "mu_roster": 93.7,
-   "mu_playoff": 108.95,
+   "mu_roster": 92.57,
+   "mu_playoff": 108.86,
    "mu_weeks": {
-    "14": 100.52
+    "14": 99.96
    }
   },
   {
@@ -101,9 +101,9 @@
    "w": 7,
    "l": 6,
    "pf": 1351.56,
-   "mu": 105.88,
+   "mu": 105.45,
    "proj_w": 7.6,
-   "playoff": 95.9,
+   "playoff": 95.8,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 4.3,
@@ -112,16 +112,16 @@
    "div": 2,
    "div_win": 0.0,
    "sos_faced": 104.78,
-   "sos_rest": 99.03,
+   "sos_rest": 98.8,
    "rest_opponents": [
     "thecreamer"
    ],
    "tau": 5.06,
    "mu_scores": 104.09,
-   "mu_roster": 107.67,
-   "mu_playoff": 99.25,
+   "mu_roster": 106.81,
+   "mu_playoff": 99.14,
    "mu_weeks": {
-    "14": 105.88
+    "14": 105.45
    }
   },
   {
@@ -129,7 +129,7 @@
    "w": 7,
    "l": 6,
    "pf": 1348.88,
-   "mu": 106.88,
+   "mu": 106.89,
    "proj_w": 7.6,
    "playoff": 95.2,
    "bye": 0.0,
@@ -140,16 +140,16 @@
    "div": 2,
    "div_win": 0.0,
    "sos_faced": 104.33,
-   "sos_rest": 100.52,
+   "sos_rest": 99.96,
    "rest_opponents": [
     "YoungBuck04"
    ],
    "tau": 5.06,
    "mu_scores": 103.94,
-   "mu_roster": 109.82,
-   "mu_playoff": 106.25,
+   "mu_roster": 109.85,
+   "mu_playoff": 106.13,
    "mu_weeks": {
-    "14": 106.88
+    "14": 106.89
    }
   },
   {
@@ -157,27 +157,27 @@
    "w": 6,
    "l": 7,
    "pf": 1477.36,
-   "mu": 109.98,
+   "mu": 109.93,
    "proj_w": 6.6,
-   "playoff": 56.4,
+   "playoff": 55.9,
    "bye": 0.0,
    "seed1": 0.0,
-   "title": 6.8,
+   "title": 6.6,
    "last": 0.0,
-   "board": 2.4,
+   "board": 2.5,
    "div": 2,
    "div_win": 0.0,
    "sos_faced": 103.33,
-   "sos_rest": 104.96,
+   "sos_rest": 105.21,
    "rest_opponents": [
     "brettmn13"
    ],
    "tau": 5.06,
    "mu_scores": 111.49,
-   "mu_roster": 108.47,
-   "mu_playoff": 109.88,
+   "mu_roster": 108.38,
+   "mu_playoff": 109.63,
    "mu_weeks": {
-    "14": 109.98
+    "14": 109.93
    }
   },
   {
@@ -185,27 +185,27 @@
    "w": 7,
    "l": 6,
    "pf": 1326.52,
-   "mu": 104.96,
+   "mu": 105.21,
    "proj_w": 7.4,
-   "playoff": 51.6,
+   "playoff": 52.2,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 4.3,
    "last": 0.0,
-   "board": 4.3,
+   "board": 4.4,
    "div": 2,
    "div_win": 0.0,
    "sos_faced": 103.88,
-   "sos_rest": 109.98,
+   "sos_rest": 109.93,
    "rest_opponents": [
     "snelson91"
    ],
    "tau": 5.06,
    "mu_scores": 102.62,
-   "mu_roster": 107.3,
-   "mu_playoff": 104.07,
+   "mu_roster": 107.81,
+   "mu_playoff": 103.99,
    "mu_weeks": {
-    "14": 104.96
+    "14": 105.21
    }
   },
   {
@@ -213,27 +213,27 @@
    "w": 6,
    "l": 7,
    "pf": 1277.52,
-   "mu": 99.9,
+   "mu": 99.65,
    "proj_w": 6.6,
    "playoff": 0.6,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 0.0,
    "last": 0.0,
-   "board": 14.1,
+   "board": 14.4,
    "div": 1,
    "div_win": 0.0,
    "sos_faced": 104.34,
-   "sos_rest": 94.7,
+   "sos_rest": 94.36,
    "rest_opponents": [
     "PapaMidnight"
    ],
    "tau": 5.06,
    "mu_scores": 99.74,
-   "mu_roster": 100.07,
-   "mu_playoff": 98.52,
+   "mu_roster": 99.57,
+   "mu_playoff": 98.36,
    "mu_weeks": {
-    "14": 99.9
+    "14": 99.65
    }
   },
   {
@@ -241,27 +241,27 @@
    "w": 6,
    "l": 7,
    "pf": 1268.76,
-   "mu": 98.17,
+   "mu": 98.35,
    "proj_w": 6.3,
    "playoff": 0.3,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 0.0,
    "last": 0.0,
-   "board": 10.2,
+   "board": 10.3,
    "div": 1,
    "div_win": 0.0,
    "sos_faced": 104.03,
-   "sos_rest": 117.94,
+   "sos_rest": 118.13,
    "rest_opponents": [
     "butterygoop"
    ],
    "tau": 5.06,
    "mu_scores": 99.22,
-   "mu_roster": 97.13,
-   "mu_playoff": 101.74,
+   "mu_roster": 97.48,
+   "mu_playoff": 101.64,
    "mu_weeks": {
-    "14": 98.17
+    "14": 98.35
    }
   },
   {
@@ -269,27 +269,27 @@
    "w": 5,
    "l": 8,
    "pf": 1339.54,
-   "mu": 103.7,
+   "mu": 104.77,
    "proj_w": 5.4,
    "playoff": 0.0,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 0.0,
    "last": 0.0,
-   "board": 11.2,
+   "board": 10.1,
    "div": 1,
    "div_win": 0.0,
    "sos_faced": 105.02,
-   "sos_rest": 112.42,
+   "sos_rest": 112.55,
    "rest_opponents": [
     "TuanonStan"
    ],
    "tau": 5.06,
    "mu_scores": 103.39,
-   "mu_roster": 104.01,
-   "mu_playoff": 101.55,
+   "mu_roster": 106.16,
+   "mu_playoff": 102.58,
    "mu_weeks": {
-    "14": 103.7
+    "14": 104.77
    }
   },
   {
@@ -297,27 +297,27 @@
    "w": 4,
    "l": 9,
    "pf": 1229.94,
-   "mu": 99.03,
+   "mu": 98.8,
    "proj_w": 4.4,
    "playoff": 0.0,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 0.0,
    "last": 0.0,
-   "board": 32.0,
+   "board": 32.3,
    "div": 1,
    "div_win": 0.0,
    "sos_faced": 105.78,
-   "sos_rest": 105.88,
+   "sos_rest": 105.45,
    "rest_opponents": [
     "Colt45Johnson"
    ],
    "tau": 5.06,
    "mu_scores": 96.94,
-   "mu_roster": 101.12,
-   "mu_playoff": 95.13,
+   "mu_roster": 100.66,
+   "mu_playoff": 95.06,
    "mu_weeks": {
-    "14": 99.03
+    "14": 98.8
    }
   },
   {
@@ -325,27 +325,27 @@
    "w": 2,
    "l": 11,
    "pf": 1268.98,
-   "mu": 94.7,
+   "mu": 94.36,
    "proj_w": 2.4,
    "playoff": 0.0,
    "bye": 0.0,
    "seed1": 0.0,
    "title": 0.0,
    "last": 100.0,
-   "board": 24.8,
+   "board": 25.0,
    "div": 1,
    "div_win": 0.0,
    "sos_faced": 105.34,
-   "sos_rest": 99.9,
+   "sos_rest": 99.65,
    "rest_opponents": [
     "Jbird531"
    ],
    "tau": 5.06,
    "mu_scores": 99.24,
-   "mu_roster": 90.16,
-   "mu_playoff": 99.53,
+   "mu_roster": 89.49,
+   "mu_playoff": 99.49,
    "mu_weeks": {
-    "14": 94.7
+    "14": 94.36
    }
   }
  ],
@@ -522,10 +522,10 @@
    "TuanonStan": 100.0,
    "butterygoop": 100.0,
    "YoungBuck04": 100.0,
-   "Colt45Johnson": 95.9,
+   "Colt45Johnson": 95.8,
    "RockMNwild": 95.2,
-   "snelson91": 56.4,
-   "brettmn13": 51.6,
+   "snelson91": 55.9,
+   "brettmn13": 52.2,
    "Jbird531": 0.6,
    "triccster": 0.3,
    "Wallner": 0.0,

@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-09T13:20+00:00",
+ "read_at": "2026-12-10T13:20+00:00",
  "days": 7,
- "count": 80,
+ "count": 70,
  "items": [
   {
    "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
@@ -57,6 +57,187 @@
     "thecreamer"
    ],
    "score": 16.0
+  },
+  {
+   "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+   "date": "2026-12-09",
+   "kind": "news",
+   "teams": [
+    "HOU"
+   ],
+   "named": [
+    {
+     "n": "David Montgomery",
+     "p": "RB",
+     "t": "HOU",
+     "h": "snelson91"
+    },
+    {
+     "n": "Woody Marks",
+     "p": "RB",
+     "t": "HOU",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "David Montgomery"
+   ],
+   "ripple": [
+    {
+     "n": "Xavier Hutchinson",
+     "p": "WR",
+     "t": "HOU",
+     "h": "Wallner"
+    },
+    {
+     "n": "Dalton Schultz",
+     "p": "TE",
+     "t": "HOU",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Nico Collins",
+     "p": "WR",
+     "t": "HOU",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "C.J. Stroud",
+     "p": "QB",
+     "t": "HOU",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "PapaMidnight",
+    "RockMNwild",
+    "Wallner",
+    "snelson91"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+   "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+   "date": "2026-12-04",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Joe Burrow",
+    "Tee Higgins"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "triccster"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
+   "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+   "date": "2026-12-10",
+   "kind": "story",
+   "teams": [
+    "MIN"
+   ],
+   "named": [
+    {
+     "n": "T.J. Hockenson",
+     "p": "TE",
+     "t": "MIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Kirk Cousins",
+     "p": "QB",
+     "t": "MIN",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "T.J. Hockenson",
+    "Kirk Cousins"
+   ],
+   "ripple": [
+    {
+     "n": "Jordan Mason",
+     "p": "RB",
+     "t": "MIN",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Aaron Jones Sr.",
+     "p": "RB",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jordan Addison",
+     "p": "WR",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Justin Jefferson",
+     "p": "WR",
+     "t": "MIN",
+     "h": "brettmn13"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "PapaMidnight",
+    "brettmn13",
+    "butterygoop"
+   ],
+   "score": 13.0
   },
   {
    "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
@@ -123,7 +304,7 @@
     "brettmn13",
     "thecreamer"
    ],
-   "score": 15.0
+   "score": 13.0
   },
   {
    "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
@@ -189,68 +370,7 @@
     "snelson91",
     "triccster"
    ],
-   "score": 15.0
-  },
-  {
-   "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-   "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-   "date": "2026-12-04",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Joe Burrow",
-    "Tee Higgins"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
-   ],
-   "score": 15.0
+   "score": 13.0
   },
   {
    "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
@@ -309,7 +429,7 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 14.5
+   "score": 12.5
   },
   {
    "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
@@ -370,75 +490,6 @@
     "triccster"
    ],
    "score": 12.5
-  },
-  {
-   "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
-   "date": "2026-12-08",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
-   ],
-   "score": 12.0
   },
   {
    "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
@@ -505,113 +556,6 @@
     "brettmn13",
     "snelson91",
     "triccster"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
-   "date": "2026-12-07",
-   "kind": "news",
-   "teams": [
-    "LAR",
-    "SF"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Blake Corum",
-     "p": "RB",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Konata Mumpfield",
-     "p": "WR",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Davante Adams",
-     "p": "WR",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Puka Nacua",
-     "p": "WR",
-     "t": "LAR",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Matthew Stafford",
-     "p": "QB",
-     "t": "LAR",
-     "h": "snelson91"
-    },
-    {
-     "n": "Kyren Williams",
-     "p": "RB",
-     "t": "LAR",
-     "h": "snelson91"
-    },
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "snelson91"
    ],
    "score": 12.0
   },
@@ -711,60 +655,6 @@
    "score": 12.0
   },
   {
-   "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
-   "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-   "date": "2026-12-05",
-   "kind": "news",
-   "teams": [
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "Romeo Doubs",
-     "p": "WR",
-     "t": "NE",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Romeo Doubs"
-   ],
-   "ripple": [
-    {
-     "n": "Hunter Henry",
-     "p": "TE",
-     "t": "NE",
-     "h": "triccster"
-    },
-    {
-     "n": "A.J. Brown",
-     "p": "WR",
-     "t": "NE",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "RockMNwild",
-    "Wallner",
-    "YoungBuck04",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 12.0
-  },
-  {
    "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
    "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
    "date": "2026-12-03",
@@ -832,8 +722,8 @@
    "score": 12.0
   },
   {
-   "headline": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
-   "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+   "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+   "url": "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
    "date": "2026-12-09",
    "kind": "news",
    "teams": [
@@ -896,62 +786,120 @@
    "score": 11.5
   },
   {
-   "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
-   "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production",
-   "date": "2026-12-08",
-   "kind": "story",
+   "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
+   "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
+   "date": "2026-12-07",
+   "kind": "news",
    "teams": [
-    "BUF"
+    "PIT"
    ],
    "named": [
     {
-     "n": "Josh Allen",
-     "p": "QB",
-     "t": "BUF",
-     "h": "TuanonStan"
+     "n": "Rico Dowdle",
+     "p": "RB",
+     "t": "PIT",
+     "h": "RockMNwild"
     }
    ],
    "lead": [
-    "Josh Allen"
+    "Rico Dowdle"
    ],
    "ripple": [
     {
-     "n": "James Cook III",
+     "n": "DK Metcalf",
+     "p": "WR",
+     "t": "PIT",
+     "h": "triccster"
+    },
+    {
+     "n": "Jaylen Warren",
      "p": "RB",
-     "t": "BUF",
-     "h": "Wallner"
+     "t": "PIT",
+     "h": "RockMNwild"
     },
     {
-     "n": "Keon Coleman",
-     "p": "WR",
-     "t": "BUF",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Dalton Kincaid",
+     "n": "Pat Freiermuth",
      "p": "TE",
-     "t": "BUF",
-     "h": "snelson91"
-    },
-    {
-     "n": "Khalil Shakir",
-     "p": "WR",
-     "t": "BUF",
-     "h": "snelson91"
-    },
-    {
-     "n": "DJ Moore",
-     "p": "WR",
-     "t": "BUF",
-     "h": "thecreamer"
+     "t": "PIT",
+     "h": "PapaMidnight"
     }
    ],
    "managers": [
     "PapaMidnight",
+    "RockMNwild",
+    "triccster"
+   ],
+   "score": 11.5
+  },
+  {
+   "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+   "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+   "date": "2026-12-07",
+   "kind": "news",
+   "teams": [
+    "SF"
+   ],
+   "named": [
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Brock Purdy"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
     "TuanonStan",
     "Wallner",
-    "snelson91",
-    "thecreamer"
+    "YoungBuck04"
    ],
    "score": 11.5
   }
