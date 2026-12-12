@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-11T13:20+00:00",
+ "read_at": "2026-12-12T13:20+00:00",
  "days": 7,
- "count": 71,
+ "count": 77,
  "items": [
   {
    "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
@@ -63,122 +63,127 @@
    "score": 16.0
   },
   {
-   "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-   "date": "2026-12-09",
+   "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+   "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+   "date": "2026-12-11",
    "kind": "news",
    "teams": [
-    "HOU"
+    "CLE"
    ],
    "named": [
     {
-     "n": "David Montgomery",
+     "n": "Quinshon Judkins",
      "p": "RB",
-     "t": "HOU",
-     "h": "snelson91"
+     "t": "CLE",
+     "h": "thecreamer"
     },
     {
-     "n": "Woody Marks",
+     "n": "Dylan Sampson",
      "p": "RB",
-     "t": "HOU",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "David Montgomery"
-   ],
-   "ripple": [
-    {
-     "n": "Xavier Hutchinson",
-     "p": "WR",
-     "t": "HOU",
-     "h": "Wallner"
-    },
-    {
-     "n": "Dalton Schultz",
-     "p": "TE",
-     "t": "HOU",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Nico Collins",
-     "p": "WR",
-     "t": "HOU",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "C.J. Stroud",
-     "p": "QB",
-     "t": "HOU",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "RockMNwild",
-    "Wallner",
-    "snelson91"
-   ],
-   "score": 15.0
-  },
-  {
-   "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-   "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-   "date": "2026-12-04",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
+     "t": "CLE",
      "h": "TuanonStan"
+    },
+    {
+     "n": "Raheim Sanders",
+     "p": "RB",
+     "t": "CLE",
+     "h": "YoungBuck04"
     }
    ],
    "lead": [
-    "Joe Burrow",
-    "Tee Higgins"
+    "Quinshon Judkins"
    ],
    "ripple": [
     {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    },
-    {
-     "n": "Ja'Marr Chase",
+     "n": "KC Concepcion Jr.",
      "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
+     "t": "CLE",
+     "h": "butterygoop"
     },
     {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
+     "n": "Denzel Boston",
+     "p": "WR",
+     "t": "CLE",
      "h": "Jbird531"
+    },
+    {
+     "n": "Harold Fannin Jr.",
+     "p": "TE",
+     "t": "CLE",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Jbird531",
-    "RockMNwild",
     "TuanonStan",
-    "Wallner",
+    "YoungBuck04",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 15.5
+  },
+  {
+   "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+   "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+   "date": "2026-12-11",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "lead": [
+    "Jahmyr Gibbs"
+   ],
+   "ripple": [
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sione Vaki",
+     "p": "RB",
+     "t": "DET",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Isiah Pacheco",
+     "p": "RB",
+     "t": "DET",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
     "triccster"
    ],
    "score": 15.0
@@ -365,97 +370,19 @@
    "score": 14.5
   },
   {
-   "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
-   "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
-   "date": "2026-12-10",
-   "kind": "story",
-   "teams": [
-    "MIN"
-   ],
-   "named": [
-    {
-     "n": "T.J. Hockenson",
-     "p": "TE",
-     "t": "MIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kirk Cousins",
-     "p": "QB",
-     "t": "MIN",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "T.J. Hockenson",
-    "Kirk Cousins"
-   ],
-   "ripple": [
-    {
-     "n": "Jordan Mason",
-     "p": "RB",
-     "t": "MIN",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Aaron Jones Sr.",
-     "p": "RB",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jordan Addison",
-     "p": "WR",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Justin Jefferson",
-     "p": "WR",
-     "t": "MIN",
-     "h": "brettmn13"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 13.0
-  },
-  {
-   "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-   "date": "2026-12-07",
+   "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+   "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+   "date": "2026-12-11",
    "kind": "news",
    "teams": [
-    "CHI"
+    "ATL",
+    "CHI",
+    "DET",
+    "JAX",
+    "MIA",
+    "TB"
    ],
    "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
     {
      "n": "D'Andre Swift",
      "p": "RB",
@@ -467,6 +394,29 @@
      "p": "TE",
      "t": "CHI",
      "h": "brettmn13"
+    },
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "D'Andre Swift"
+   ],
+   "ripple": [
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
     },
     {
      "n": "Rome Odunze",
@@ -489,26 +439,26 @@
     "brettmn13",
     "thecreamer"
    ],
-   "score": 13.0
+   "score": 14.0
   },
   {
-   "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
-   "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
-   "date": "2026-12-07",
+   "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+   "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+   "date": "2026-12-11",
    "kind": "news",
    "teams": [
     "DET"
    ],
    "named": [
     {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
+     "n": "Sam LaPorta",
+     "p": "TE",
      "t": "DET",
      "h": "snelson91"
     }
    ],
    "lead": [
-    "Jahmyr Gibbs"
+    "Sam LaPorta"
    ],
    "ripple": [
     {
@@ -542,8 +492,8 @@
      "h": "brettmn13"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
      "t": "DET",
      "h": "snelson91"
     }
@@ -556,6 +506,127 @@
     "triccster"
    ],
    "score": 13.0
+  },
+  {
+   "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+   "date": "2026-12-09",
+   "kind": "news",
+   "teams": [
+    "HOU"
+   ],
+   "named": [
+    {
+     "n": "David Montgomery",
+     "p": "RB",
+     "t": "HOU",
+     "h": "snelson91"
+    },
+    {
+     "n": "Woody Marks",
+     "p": "RB",
+     "t": "HOU",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "David Montgomery"
+   ],
+   "ripple": [
+    {
+     "n": "Xavier Hutchinson",
+     "p": "WR",
+     "t": "HOU",
+     "h": "Wallner"
+    },
+    {
+     "n": "Dalton Schultz",
+     "p": "TE",
+     "t": "HOU",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Nico Collins",
+     "p": "WR",
+     "t": "HOU",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "C.J. Stroud",
+     "p": "QB",
+     "t": "HOU",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "PapaMidnight",
+    "RockMNwild",
+    "Wallner",
+    "snelson91"
+   ],
+   "score": 13.0
+  },
+  {
+   "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+   "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+   "date": "2026-12-11",
+   "kind": "news",
+   "teams": [
+    "KC"
+   ],
+   "named": [
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Rashee Rice"
+   ],
+   "ripple": [
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Emmett Johnson",
+     "p": "RB",
+     "t": "KC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Josh Downs",
+     "p": "WR",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 12.5
   },
   {
    "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
@@ -701,97 +772,69 @@
    "score": 12.0
   },
   {
-   "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-   "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-   "date": "2026-12-05",
-   "kind": "story",
+   "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+   "date": "2026-12-07",
+   "kind": "news",
    "teams": [
-    "ATL",
-    "DAL",
-    "DET"
+    "CHI"
    ],
    "named": [
     {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Bijan Robinson",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
     }
    ],
    "lead": [
-    "Jahmyr Gibbs",
-    "Bijan Robinson"
+    "Caleb Williams"
    ],
    "ripple": [
     {
-     "n": "Drake London",
-     "p": "WR",
-     "t": "ATL",
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
      "h": "TuanonStan"
     },
     {
-     "n": "Brian Robinson Jr.",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Kyle Pitts Sr.",
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
      "p": "TE",
-     "t": "ATL",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    },
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Sione Vaki",
-     "p": "RB",
-     "t": "DET",
+     "t": "CHI",
      "h": "brettmn13"
     },
     {
-     "n": "Isiah Pacheco",
-     "p": "RB",
-     "t": "DET",
-     "h": "brettmn13"
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
-    "RockMNwild",
     "TuanonStan",
+    "YoungBuck04",
     "brettmn13",
-    "butterygoop",
-    "snelson91",
-    "triccster"
+    "thecreamer"
    ],
    "score": 12.0
   },
@@ -853,70 +896,6 @@
     "brettmn13",
     "butterygoop",
     "snelson91"
-   ],
-   "score": 11.5
-  },
-  {
-   "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
-   "url": "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
-   "date": "2026-12-09",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
    ],
    "score": 11.5
   }

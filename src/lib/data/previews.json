@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:20:43+00:00",
+ "generated": "2026-12-12T13:20:42+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "YoungBuck04",
    "b": "RockMNwild",
-   "a_win": 43.5,
+   "a_win": 44.6,
    "rec": {
     "YoungBuck04": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 101.12,
-    "RockMNwild": 106.08
+    "YoungBuck04": 101.99,
+    "RockMNwild": 106.09
    },
    "h2h": {
     "YoungBuck04": 12,
@@ -63,38 +63,17 @@
    ],
    "nfl": [
     {
-     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-     "date": "2026-12-09",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
      "both": false,
-     "score": 15.0,
+     "score": 15.5,
      "touches": {
-      "RockMNwild": [
+      "YoungBuck04": [
        {
-        "n": "Dalton Schultz",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": false,
-     "score": 15.0,
-     "touches": {
-      "RockMNwild": [
-       {
-        "n": "Joe Burrow",
-        "p": "QB",
+        "n": "Raheim Sanders",
+        "p": "RB",
         "how": "named"
-       },
-       {
-        "n": "Ja'Marr Chase",
-        "p": "WR",
-        "how": "ripple"
        }
       ]
      }
@@ -121,16 +100,32 @@
      }
     },
     {
-     "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-     "date": "2026-12-07",
+     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+     "date": "2026-12-11",
      "both": false,
-     "score": 13.0,
+     "score": 14.0,
      "touches": {
       "YoungBuck04": [
        {
         "n": "Luther Burden III",
         "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
+     "both": false,
+     "score": 13.0,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Dalton Schultz",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -169,8 +164,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 117.29,
-    "triccster": 97.67
+    "butterygoop": 117.13,
+    "triccster": 97.52
    },
    "h2h": {
     "butterygoop": 4,
@@ -196,11 +191,11 @@
    ],
    "nfl": [
     {
-     "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
-     "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
-     "date": "2026-12-07",
+     "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+     "date": "2026-12-11",
      "both": true,
-     "score": 13.0,
+     "score": 15.0,
      "touches": {
       "butterygoop": [
        {
@@ -219,11 +214,11 @@
      }
     },
     {
-     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-     "date": "2026-12-05",
+     "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+     "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+     "date": "2026-12-11",
      "both": true,
-     "score": 12.0,
+     "score": 13.0,
      "touches": {
       "butterygoop": [
        {
@@ -273,16 +268,16 @@
      }
     },
     {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
      "both": false,
-     "score": 15.0,
+     "score": 15.5,
      "touches": {
-      "triccster": [
+      "butterygoop": [
        {
-        "n": "Samaje Perine",
-        "p": "RB",
+        "n": "KC Concepcion Jr.",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -293,7 +288,7 @@
   {
    "a": "Jbird531",
    "b": "PapaMidnight",
-   "a_win": 46.6,
+   "a_win": 47.0,
    "rec": {
     "Jbird531": [
      6,
@@ -321,8 +316,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 98.41,
-    "PapaMidnight": 101.0
+    "Jbird531": 98.62,
+    "PapaMidnight": 100.91
    },
    "h2h": {
     "Jbird531": 12,
@@ -387,15 +382,15 @@
      }
     },
     {
-     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-     "date": "2026-12-09",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
      "both": false,
-     "score": 15.0,
+     "score": 15.5,
      "touches": {
-      "PapaMidnight": [
+      "Jbird531": [
        {
-        "n": "Nico Collins",
+        "n": "Denzel Boston",
         "p": "WR",
         "how": "ripple"
        }
@@ -403,16 +398,16 @@
      }
     },
     {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
+     "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+     "date": "2026-12-11",
      "both": false,
      "score": 15.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Chase Brown",
-        "p": "RB",
+        "n": "Jameson Williams",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -423,7 +418,7 @@
   {
    "a": "Wallner",
    "b": "TuanonStan",
-   "a_win": 39.5,
+   "a_win": 39.1,
    "rec": {
     "Wallner": [
      5,
@@ -451,8 +446,8 @@
     ]
    },
    "proj": {
-    "Wallner": 104.06,
-    "TuanonStan": 112.18
+    "Wallner": 103.9,
+    "TuanonStan": 112.32
    },
    "h2h": {
     "Wallner": 8,
@@ -477,29 +472,6 @@
    ],
    "nfl": [
     {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Tee Higgins",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Mike Gesicki",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
      "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
      "date": "2026-12-10",
@@ -523,22 +495,17 @@
      }
     },
     {
-     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-     "date": "2026-12-09",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
      "both": false,
-     "score": 15.0,
+     "score": 15.5,
      "touches": {
-      "Wallner": [
+      "TuanonStan": [
        {
-        "n": "Woody Marks",
+        "n": "Dylan Sampson",
         "p": "RB",
         "how": "named"
-       },
-       {
-        "n": "Xavier Hutchinson",
-        "p": "WR",
-        "how": "ripple"
        }
       ]
      }
@@ -563,13 +530,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+     "date": "2026-12-11",
+     "both": false,
+     "score": 14.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Monangai",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "Colt45Johnson",
    "b": "thecreamer",
-   "a_win": 59.6,
+   "a_win": 58.5,
    "rec": {
     "Colt45Johnson": [
      7,
@@ -597,8 +580,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 105.17,
-    "thecreamer": 97.78
+    "Colt45Johnson": 104.56,
+    "thecreamer": 98.04
    },
    "h2h": {
     "Colt45Johnson": 8,
@@ -669,17 +652,17 @@
      }
     },
     {
-     "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-     "date": "2026-12-07",
+     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+     "date": "2026-12-11",
      "both": true,
-     "score": 13.0,
+     "score": 14.0,
      "touches": {
       "Colt45Johnson": [
        {
         "n": "D'Andre Swift",
         "p": "RB",
-        "how": "ripple"
+        "how": "named"
        }
       ],
       "thecreamer": [
@@ -729,7 +712,7 @@
   {
    "a": "brettmn13",
    "b": "snelson91",
-   "a_win": 44.7,
+   "a_win": 44.8,
    "rec": {
     "brettmn13": [
      7,
@@ -757,8 +740,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 104.63,
-    "snelson91": 108.7
+    "brettmn13": 104.52,
+    "snelson91": 108.46
    },
    "h2h": {
     "brettmn13": 7,
@@ -783,11 +766,11 @@
    ],
    "nfl": [
     {
-     "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
-     "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
-     "date": "2026-12-07",
+     "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+     "date": "2026-12-11",
      "both": true,
-     "score": 13.0,
+     "score": 15.0,
      "touches": {
       "snelson91": [
        {
@@ -816,21 +799,21 @@
      }
     },
     {
-     "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-     "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-     "date": "2026-12-05",
+     "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+     "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+     "date": "2026-12-11",
      "both": true,
-     "score": 12.0,
+     "score": 13.0,
      "touches": {
       "snelson91": [
        {
-        "n": "Jahmyr Gibbs",
-        "p": "RB",
+        "n": "Sam LaPorta",
+        "p": "TE",
         "how": "named"
        },
        {
-        "n": "Sam LaPorta",
-        "p": "TE",
+        "n": "Jahmyr Gibbs",
+        "p": "RB",
         "how": "ripple"
        }
       ],
@@ -843,6 +826,29 @@
        {
         "n": "Isiah Pacheco",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+     "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+     "date": "2026-12-11",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Rashee Rice",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "snelson91": [
+       {
+        "n": "Patrick Mahomes",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -870,22 +876,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
-     "both": false,
-     "score": 16.0,
-     "touches": {
-      "snelson91": [
-       {
-        "n": "Tyrone Tracy Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -893,6 +883,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-11T13:20+00:00",
+ "nfl_read_at": "2026-12-12T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

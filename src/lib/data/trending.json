@@ -6,105 +6,105 @@
    "n": "Sione Vaki",
    "p": "RB",
    "t": "DET",
-   "c": 4342506,
+   "c": 4449263,
    "h": "brettmn13"
   },
   {
    "n": "Pat Bryant",
    "p": "WR",
    "t": "DEN",
-   "c": 3427088,
+   "c": 3406776,
    "h": "Wallner"
-  },
-  {
-   "n": "Devin Singletary",
-   "p": "RB",
-   "t": "NYG",
-   "c": 2816091,
-   "h": "butterygoop"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 2688469,
+   "c": 2739926,
    "h": "TuanonStan"
   },
   {
    "n": "Emanuel Wilson",
    "p": "RB",
    "t": "SEA",
-   "c": 2433645,
+   "c": 2458026,
    "h": "thecreamer"
   },
   {
    "n": "Shedeur Sanders",
    "p": "QB",
    "t": "CLE",
-   "c": 1658840,
+   "c": 1653432,
    "h": null
+  },
+  {
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 1592217,
+   "h": "butterygoop"
   },
   {
    "n": "Matt Gay",
    "p": "K",
    "t": "LV",
-   "c": 1292130,
+   "c": 1334415,
    "h": "Colt45Johnson"
-  },
-  {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 1164789,
-   "h": "RockMNwild"
   },
   {
    "n": "Isiah Pacheco",
    "p": "RB",
    "t": "DET",
-   "c": 1137656,
+   "c": 1190928,
    "h": "brettmn13"
+  },
+  {
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 1177443,
+   "h": null
   },
   {
    "n": "Audric Estime",
    "p": "RB",
    "t": "NO",
-   "c": 1081320,
+   "c": 1117719,
    "h": "brettmn13"
   },
   {
    "n": "Fernando Mendoza",
    "p": "QB",
    "t": "LV",
-   "c": 1015304,
+   "c": 1056000,
    "h": null
   },
   {
    "n": "Las Vegas Raiders",
    "p": "DEF",
    "t": "LV",
-   "c": 901884,
+   "c": 941520,
    "h": null
   },
   {
    "n": "AJ Barner",
    "p": "TE",
    "t": "SEA",
-   "c": 830616,
+   "c": 731262,
    "h": "Jbird531"
   },
   {
-   "n": "Jordan Addison",
-   "p": "WR",
-   "t": "MIN",
-   "c": 641961,
-   "h": "Colt45Johnson"
+   "n": "Dylan Sampson",
+   "p": "RB",
+   "t": "CLE",
+   "c": 615915,
+   "h": "TuanonStan"
   },
   {
    "n": "Eli Raridon",
    "p": "TE",
    "t": "NE",
-   "c": 616623,
+   "c": 611877,
    "h": "YoungBuck04"
   }
  ],
@@ -113,106 +113,106 @@
    "n": "Jadarian Price",
    "p": "RB",
    "t": "SEA",
-   "c": 2143935,
-   "h": null
-  },
-  {
-   "n": "Chimere Dike",
-   "p": "WR",
-   "t": "TEN",
-   "c": 2084076,
+   "c": 2140506,
    "h": null
   },
   {
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 1596186,
+   "c": 1670589,
    "h": "snelson91"
-  },
-  {
-   "n": "Sam Roush",
-   "p": "TE",
-   "t": "CHI",
-   "c": 1545432,
-   "h": null
   },
   {
    "n": "Devin Singletary",
    "p": "RB",
    "t": "NYG",
-   "c": 1544634,
+   "c": 1645308,
    "h": "butterygoop"
+  },
+  {
+   "n": "Sam Roush",
+   "p": "TE",
+   "t": "CHI",
+   "c": 1564626,
+   "h": null
+  },
+  {
+   "n": "Chimere Dike",
+   "p": "WR",
+   "t": "TEN",
+   "c": 1493541,
+   "h": null
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 1180025,
+   "c": 1182083,
    "h": "Jbird531"
-  },
-  {
-   "n": "Sean Tucker",
-   "p": "RB",
-   "t": "TB",
-   "c": 977760,
-   "h": "RockMNwild"
   },
   {
    "n": "David Montgomery",
    "p": "RB",
    "t": "HOU",
-   "c": 927204,
+   "c": 971424,
    "h": "snelson91"
+  },
+  {
+   "n": "Sean Tucker",
+   "p": "RB",
+   "t": "TB",
+   "c": 970407,
+   "h": "RockMNwild"
   },
   {
    "n": "Ryan Flournoy",
    "p": "WR",
    "t": "DAL",
-   "c": 677384,
+   "c": 651552,
    "h": "snelson91"
   },
   {
-   "n": "Brenton Strange",
-   "p": "TE",
-   "t": "JAX",
-   "c": 665001,
-   "h": "triccster"
-  },
-  {
-   "n": "Alvin Kamara",
-   "p": "RB",
-   "t": "NO",
-   "c": 626280,
+   "n": "Brandon Aubrey",
+   "p": "K",
+   "t": "DAL",
+   "c": 623777,
    "h": null
   },
   {
    "n": "Malachi Fields",
    "p": "WR",
    "t": "NYG",
-   "c": 606660,
-   "h": null
-  },
-  {
-   "n": "Brandon Aubrey",
-   "p": "K",
-   "t": "DAL",
-   "c": 600355,
+   "c": 622070,
    "h": null
   },
   {
    "n": "Brandon McManus",
    "p": "K",
    "t": "LAR",
-   "c": 600336,
+   "c": 608528,
+   "h": null
+  },
+  {
+   "n": "Alvin Kamara",
+   "p": "RB",
+   "t": "NO",
+   "c": 600432,
    "h": null
   },
   {
    "n": "Jordyn Tyson",
    "p": "WR",
    "t": "NO",
-   "c": 563936,
+   "c": 572736,
    "h": "RockMNwild"
+  },
+  {
+   "n": "Romeo Doubs",
+   "p": "WR",
+   "t": "NE",
+   "c": 537536,
+   "h": "Wallner"
   }
  ]
 }
