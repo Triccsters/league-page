@@ -195,8 +195,9 @@
                         Season - {nflStateData.week > 0 ? `Week ${nflStateData.week}` : "Preseason"}
                     {/if}
                 </div>
-            {:catch error}
-                <div class="center">Something went wrong: {error.message}</div>
+            {:catch}
+                <!-- LS-08: Sleeper didn't answer; never print the raw JavaScript error -->
+                <div class="center">NFL week unavailable</div>
             {/await}
         </div>
 
@@ -215,8 +216,15 @@
                 {:else}
                     <p class="center">No former champs.</p>
                 {/if}
-            {:catch error}
-                <p class="center">Something went wrong: {error.message}</p>
+            {:catch}
+                <!-- LS-08: Sleeper didn't answer. The champion still comes from the
+                     league's own history file, which needs no network call. -->
+                {#if lastFinal}
+                    <h4>{lastFinal.season} Fantasy Champ</h4>
+                    <span class="label"><Who h={champOf(lastFinal.season)} season={lastFinal.season} link={false} /></span>
+                {:else}
+                    <p class="center">The last champion didn't load from Sleeper. Refresh in a minute.</p>
+                {/if}
             {/await}
         </div>
 

@@ -11,23 +11,47 @@
 	let transactions;
     let leagueTeamManagers;
 
-	onMount(async () => {
-		const [transactionsData, playersData, leagueTeamManagersData] = await waitForAll(getLeagueTransactions(true),loadPlayers(null), getLeagueTeamManagers());
-		players = playersData.players;
-		transactions = transactionsData.transactions;
-        leagueTeamManagers = leagueTeamManagersData;
+	// LS-08: if Sleeper (or the players list) doesn't answer, show a line and a
+	// Try again link instead of "Loading" forever. One quiet retry first, since
+	// most failures are a single dropped request.
+	let failed = false;
+	const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+	const load = async () => {
+		failed = false;
+		loading = true;
+		for (let attempt = 0; attempt < 2; attempt++) {
+			try {
+				const [transactionsData, playersData, leagueTeamManagersData] = await waitForAll(getLeagueTransactions(true),loadPlayers(null), getLeagueTeamManagers());
+				players = playersData.players;
+				transactions = transactionsData.transactions;
+				leagueTeamManagers = leagueTeamManagersData;
+				loading = false;
+
+				// background refreshes: a failure here keeps the cached moves on screen
+				try {
+					if(transactionsData.stale) {
+						const newTransactions = await getLeagueTransactions(true, true);
+						transactions = newTransactions.transactions;
+					}
+					if(playersData.stale) {
+						const newPlayersData = await loadPlayers(true);
+						players = newPlayersData.players;
+					}
+				} catch (err) {
+					console.error(err);
+				}
+				return;
+			} catch (err) {
+				console.error(err);
+				if (attempt === 0) await sleep(2000);
+			}
+		}
 		loading = false;
+		failed = true;
+	};
 
-		if(transactionsData.stale) {
-			const newTransactions = await getLeagueTransactions(true, true);
-			transactions = newTransactions.transactions;
-		}
-
-		if(playersData.stale) {
-			const newPlayersData = await loadPlayers(true);
-			players = newPlayersData.players;
-		}
-	})
+	onMount(load);
 </script>
 
 <style>
@@ -66,6 +90,8 @@
 	{#if loading}
 		<p>Loading league transactions...</p>
 		<LinearProgress indeterminate />
+	{:else if failed}
+		<p class="nothingYet">League moves didn't load from Sleeper.<br /><span class="link" onclick={load}>( try again )</span></p>
 	{:else}
 		<!-- waiver -->
 		{#if transactions.waivers.length}
