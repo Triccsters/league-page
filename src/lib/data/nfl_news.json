@@ -1,66 +1,74 @@
 {
- "read_at": "2026-12-12T13:20+00:00",
+ "read_at": "2026-12-13T13:20+00:00",
  "days": 7,
- "count": 77,
+ "count": 80,
  "items": [
   {
-   "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-   "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-   "date": "2026-12-11",
+   "headline": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+   "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+   "date": "2026-12-13",
    "kind": "news",
    "teams": [
-    "NYG"
+    "CHI"
    ],
    "named": [
     {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
     },
     {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "butterygoop"
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
     }
    ],
    "lead": [
-    "Malik Nabers",
-    "J.J. McCarthy"
+    "D'Andre Swift"
    ],
    "ripple": [
     {
-     "n": "Devin Singletary",
-     "p": "RB",
-     "t": "NYG",
-     "h": "butterygoop"
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Isaiah Likely",
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Colston Loveland",
      "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
+     "t": "CHI",
+     "h": "brettmn13"
     },
     {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     },
     {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "snelson91"
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     }
    ],
    "managers": [
-    "PapaMidnight",
-    "butterygoop",
-    "snelson91"
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
    ],
-   "score": 16.0
+   "score": 15.5
   },
   {
    "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
@@ -121,6 +129,131 @@
     "thecreamer"
    ],
    "score": 15.5
+  },
+  {
+   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+   "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+   "date": "2026-12-12",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Isiah Pacheco",
+     "p": "RB",
+     "t": "DET",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Isiah Pacheco"
+   ],
+   "ripple": [
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sione Vaki",
+     "p": "RB",
+     "t": "DET",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "snelson91"
+    },
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+   "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+   "date": "2026-12-12",
+   "kind": "news",
+   "teams": [
+    "JAX"
+   ],
+   "named": [
+    {
+     "n": "Parker Washington",
+     "p": "WR",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Bhayshul Tuten",
+     "p": "RB",
+     "t": "JAX",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Parker Washington"
+   ],
+   "ripple": [
+    {
+     "n": "Jakobi Meyers",
+     "p": "WR",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Brenton Strange",
+     "p": "TE",
+     "t": "JAX",
+     "h": "triccster"
+    },
+    {
+     "n": "Trevor Lawrence",
+     "p": "QB",
+     "t": "JAX",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Rodriguez Jr.",
+     "p": "RB",
+     "t": "JAX",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "brettmn13",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 15.0
   },
   {
    "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
@@ -189,85 +322,89 @@
    "score": 15.0
   },
   {
-   "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-   "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-   "date": "2026-12-10",
+   "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+   "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+   "date": "2026-12-13",
    "kind": "news",
    "teams": [
-    "CIN"
+    "LAR"
    ],
    "named": [
     {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
+     "n": "Matthew Stafford",
+     "p": "QB",
+     "t": "LAR",
+     "h": "snelson91"
     }
    ],
    "lead": [
-    "Tee Higgins"
+    "Matthew Stafford"
    ],
    "ripple": [
     {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Samaje Perine",
+     "n": "Blake Corum",
      "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
+     "t": "LAR",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Ja'Marr Chase",
+     "n": "Konata Mumpfield",
      "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
+     "t": "LAR",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Chase Brown",
+     "n": "Davante Adams",
+     "p": "WR",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Puka Nacua",
+     "p": "WR",
+     "t": "LAR",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Kyren Williams",
      "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
+     "t": "LAR",
+     "h": "snelson91"
     }
    ],
    "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
+    "Colt45Johnson",
+    "YoungBuck04",
+    "snelson91"
    ],
    "score": 14.5
   },
   {
-   "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-   "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-   "date": "2026-12-10",
+   "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+   "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+   "date": "2026-12-12",
    "kind": "news",
    "teams": [
     "WAS"
    ],
    "named": [
     {
+     "n": "Brandon Aiyuk",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Brandon Aiyuk"
+   ],
+   "ripple": [
+    {
      "n": "Jayden Daniels",
      "p": "QB",
      "t": "WAS",
      "h": "triccster"
-    }
-   ],
-   "lead": [
-    "Jayden Daniels"
-   ],
-   "ripple": [
+    },
     {
      "n": "Jacory Croskey-Merritt",
      "p": "RB",
@@ -287,12 +424,6 @@
      "h": "Jbird531"
     },
     {
-     "n": "Brandon Aiyuk",
-     "p": "WR",
-     "t": "WAS",
-     "h": "Colt45Johnson"
-    },
-    {
      "n": "Chig Okonkwo",
      "p": "TE",
      "t": "WAS",
@@ -306,6 +437,65 @@
     "triccster"
    ],
    "score": 14.5
+  },
+  {
+   "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+   "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+   "date": "2026-12-11",
+   "kind": "news",
+   "teams": [
+    "NYG"
+   ],
+   "named": [
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Malik Nabers",
+    "J.J. McCarthy"
+   ],
+   "ripple": [
+    {
+     "n": "Devin Singletary",
+     "p": "RB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 14.0
   },
   {
    "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
@@ -367,79 +557,7 @@
     "brettmn13",
     "thecreamer"
    ],
-   "score": 14.5
-  },
-  {
-   "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-   "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-   "date": "2026-12-11",
-   "kind": "news",
-   "teams": [
-    "ATL",
-    "CHI",
-    "DET",
-    "JAX",
-    "MIA",
-    "TB"
-   ],
-   "named": [
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "D'Andre Swift"
-   ],
-   "ripple": [
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 14.0
+   "score": 13.5
   },
   {
    "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
@@ -629,275 +747,123 @@
    "score": 12.5
   },
   {
-   "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
-   "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
-   "date": "2026-12-11",
+   "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+   "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
+   "date": "2026-12-10",
    "kind": "news",
    "teams": [
-    "MIN"
+    "CIN"
    ],
    "named": [
     {
-     "n": "Kirk Cousins",
-     "p": "QB",
-     "t": "MIN",
-     "h": "butterygoop"
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
     }
    ],
    "lead": [
-    "Kirk Cousins"
+    "Tee Higgins"
    ],
    "ripple": [
     {
-     "n": "Jordan Mason",
-     "p": "RB",
-     "t": "MIN",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Aaron Jones Sr.",
-     "p": "RB",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jordan Addison",
-     "p": "WR",
-     "t": "MIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "T.J. Hockenson",
+     "n": "Mike Gesicki",
      "p": "TE",
-     "t": "MIN",
-     "h": "brettmn13"
+     "t": "CIN",
+     "h": "Wallner"
     },
     {
-     "n": "Justin Jefferson",
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Ja'Marr Chase",
      "p": "WR",
-     "t": "MIN",
-     "h": "brettmn13"
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
     }
    ],
    "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "brettmn13",
-    "butterygoop"
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "triccster"
    ],
    "score": 12.5
   },
   {
-   "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
-   "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
-   "date": "2026-12-11",
-   "kind": "news",
-   "teams": [
-    "CHI",
-    "MIA"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Caleb Douglas",
-     "p": "WR",
-     "t": "MIA",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Ollie Gordon II",
-     "p": "RB",
-     "t": "MIA",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Malik Washington",
-     "p": "WR",
-     "t": "MIA",
-     "h": "PapaMidnight"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "PapaMidnight",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-   "date": "2026-12-07",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
-   "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
+   "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
+   "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
    "date": "2026-12-10",
-   "kind": "story",
+   "kind": "news",
    "teams": [
-    "KC"
+    "WAS"
    ],
    "named": [
     {
-     "n": "Patrick Mahomes",
+     "n": "Jayden Daniels",
      "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
+     "t": "WAS",
+     "h": "triccster"
     }
    ],
    "lead": [
-    "Patrick Mahomes"
+    "Jayden Daniels"
    ],
    "ripple": [
     {
-     "n": "Kenneth Walker III",
+     "n": "Jacory Croskey-Merritt",
      "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
+     "t": "WAS",
+     "h": "triccster"
     },
     {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
+     "n": "Stefon Diggs",
      "p": "WR",
-     "t": "KC",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Rachaad White",
+     "p": "RB",
+     "t": "WAS",
      "h": "Jbird531"
     },
     {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
+     "n": "Brandon Aiyuk",
+     "p": "WR",
+     "t": "WAS",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
+     "n": "Chig Okonkwo",
+     "p": "TE",
+     "t": "WAS",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Colt45Johnson",
     "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91"
+    "thecreamer",
+    "triccster"
    ],
-   "score": 11.5
+   "score": 12.5
   }
  ],
  "source": "ESPN NFL news, headlines and links only",

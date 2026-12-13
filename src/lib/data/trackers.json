@@ -459,21 +459,21 @@
       ],
       [
        "@@snelson91",
-       "54.9%",
+       "55.3%",
        "Bubble",
-       -8.1
+       -7.7
       ],
       [
        "@@brettmn13",
-       "53.2%",
+       "52.8%",
        "Bubble",
-       -8.2
+       -8.6
       ],
       [
        "@@Jbird531",
-       "0.6%",
+       "0.5%",
        "Long shot",
-       -61.4
+       -61.5
       ],
       [
        "@@triccster",
@@ -991,8 +991,8 @@
       [
        "@@Jbird531",
        "-",
-       "RB",
-       "QB 7 RB 11 WR 1 TE 8"
+       "RB, TE",
+       "QB 7 RB 11 WR 1 TE 9"
       ],
       [
        "@@PapaMidnight",
@@ -1004,13 +1004,13 @@
        "@@RockMNwild",
        "-",
        "TE",
-       "QB 6 RB 3 WR 5 TE 11"
+       "QB 4 RB 3 WR 4 TE 11"
       ],
       [
        "@@Wallner",
        "-",
        "TE",
-       "QB 5 RB 5 WR 6 TE 10"
+       "QB 5 RB 5 WR 7 TE 10"
       ],
       [
        "@@YoungBuck04",
@@ -1020,39 +1020,39 @@
       ],
       [
        "@@brettmn13",
-       "RB, WR",
+       "RB",
        "QB",
-       "QB 10 RB 8 WR 4 TE 6"
+       "QB 10 RB 8 WR 5 TE 5"
       ],
       [
        "@@butterygoop",
        "WR",
        "QB",
-       "QB 11 RB 1 WR 2 TE 5"
+       "QB 11 RB 1 WR 2 TE 6"
       ],
       [
        "@@snelson91",
-       "-",
+       "TE",
        "WR",
-       "QB 2 RB 2 WR 10 TE 4"
+       "QB 1 RB 2 WR 10 TE 4"
       ],
       [
        "@@thecreamer",
        "-",
-       "WR, TE",
-       "QB 8 RB 7 WR 9 TE 9"
+       "WR",
+       "QB 8 RB 7 WR 9 TE 8"
       ],
       [
        "@@triccster",
-       "QB",
+       "QB, TE",
        "RB",
-       "QB 4 RB 12 WR 8 TE 1"
+       "QB 6 RB 12 WR 8 TE 1"
       ],
       [
        "@@TuanonStan",
        "WR",
        "-",
-       "QB 1 RB 6 WR 7 TE 2"
+       "QB 2 RB 6 WR 6 TE 2"
       ]
      ]
     },
@@ -1090,19 +1090,19 @@
        "@@triccster",
        "Jayden Daniels",
        "QB WAS",
-       17.2
-      ],
-      [
-       "@@brettmn13",
-       "Josh Jacobs",
-       "RB GB",
-       11.5
+       17.4
       ],
       [
        "@@TuanonStan",
        "Drake London",
        "WR ATL",
-       11.4
+       11.8
+      ],
+      [
+       "@@brettmn13",
+       "Josh Jacobs",
+       "RB GB",
+       11.6
       ],
       [
        "@@butterygoop",
@@ -1111,16 +1111,22 @@
        10.7
       ],
       [
-       "@@brettmn13",
-       "Rashee Rice",
-       "WR KC",
-       10.6
-      ],
-      [
        "@@butterygoop",
        "Malik Nabers",
        "WR NYG",
-       10.4
+       10.1
+      ],
+      [
+       "@@triccster",
+       "Brenton Strange",
+       "TE JAX",
+       7.7
+      ],
+      [
+       "@@snelson91",
+       "Dalton Kincaid",
+       "TE BUF",
+       7.6
       ]
      ]
     }
@@ -1144,21 +1150,21 @@
      "rows": [
       [
        1,
-       "@@brettmn13",
-       36.2,
-       "Cam Ward, Rashee Rice, Travis Etienne Jr."
+       "@@butterygoop",
+       35.1,
+       "Sam Darnold, J.J. McCarthy, Malik Nabers"
       ],
       [
        2,
-       "@@butterygoop",
-       35.9,
-       "Sam Darnold, J.J. McCarthy, Malik Nabers"
+       "@@brettmn13",
+       33.6,
+       "Cam Ward, Travis Etienne Jr., Audric Estime"
       ],
       [
        3,
        "@@triccster",
-       31.3,
-       "Jayden Daniels, Brenton Strange, Hunter Henry"
+       32.1,
+       "Jayden Daniels, Brenton Strange, DK Metcalf"
       ],
       [
        4,
@@ -1175,44 +1181,44 @@
       [
        6,
        "@@TuanonStan",
-       22.4,
+       22.5,
        "Kyle Monangai, Caleb Douglas, Keenan Allen"
       ],
       [
        7,
+       "@@Jbird531",
+       21.4,
+       "Josh Downs, Braelon Allen, AJ Barner"
+      ],
+      [
+       8,
        "@@Colt45Johnson",
        21.3,
        "Jordan Addison, Deebo Samuel Sr., Jonathon Brooks"
       ],
       [
-       8,
-       "@@Jbird531",
-       21.2,
-       "Josh Downs, Braelon Allen, AJ Barner"
-      ],
-      [
        9,
        "@@PapaMidnight",
-       20.1,
+       19.7,
        "Cam Skattebo, Keon Coleman, Pat Freiermuth"
       ],
       [
        10,
-       "@@YoungBuck04",
-       20.0,
-       "Ollie Gordon II, Emmett Johnson, Makai Lemon"
-      ],
-      [
-       11,
        "@@thecreamer",
-       19.1,
+       19.2,
        "Chig Okonkwo, DeMario Douglas, Emanuel Wilson"
       ],
       [
-       12,
+       11,
        "@@RockMNwild",
-       18.4,
+       18.3,
        "Rico Dowdle, Kyle Pitts Sr., Jordyn Tyson"
+      ],
+      [
+       12,
+       "@@YoungBuck04",
+       16.2,
+       "Emmett Johnson, Makai Lemon, Kaelon Black"
       ]
      ]
     },
@@ -1486,7 +1492,7 @@
       ],
       [
        "@@PapaMidnight",
-       "25.0%",
+       "25.1%",
        "100.0%",
        "0.0%",
        "2-11"
@@ -1495,35 +1501,35 @@
        "@@Jbird531",
        "14.5%",
        "0.0%",
-       "0.6%",
+       "0.5%",
        "6-7"
       ],
       [
        "@@triccster",
-       "10.3%",
+       "10.2%",
        "0.0%",
        "0.3%",
        "6-7"
       ],
       [
        "@@Wallner",
-       "10.2%",
+       "10.1%",
        "0.0%",
        "0.0%",
        "5-8"
       ],
       [
        "@@brettmn13",
-       "4.2%",
+       "4.3%",
        "0.0%",
-       "53.2%",
+       "52.8%",
        "7-6"
       ],
       [
        "@@snelson91",
        "2.4%",
        "0.0%",
-       "54.9%",
+       "55.3%",
        "6-7"
       ],
       [
