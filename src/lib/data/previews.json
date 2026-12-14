@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:20:43+00:00",
+ "generated": "2026-12-14T17:54:15+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 102.1,
-    "RockMNwild": 106.48
+    "YoungBuck04": 102.11,
+    "RockMNwild": 106.45
    },
    "h2h": {
     "YoungBuck04": 12,
@@ -169,8 +169,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 118.4,
-    "triccster": 99.28
+    "butterygoop": 118.41,
+    "triccster": 99.29
    },
    "h2h": {
     "butterygoop": 4,
@@ -311,8 +311,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 100.04,
-    "PapaMidnight": 100.87
+    "Jbird531": 100.05,
+    "PapaMidnight": 100.88
    },
    "h2h": {
     "Jbird531": 12,
@@ -442,7 +442,7 @@
    },
    "proj": {
     "Wallner": 103.56,
-    "TuanonStan": 115.08
+    "TuanonStan": 115.09
    },
    "h2h": {
     "Wallner": 8,
@@ -697,7 +697,7 @@
   {
    "a": "brettmn13",
    "b": "snelson91",
-   "a_win": 55.1,
+   "a_win": 55.2,
    "rec": {
     "brettmn13": [
      7,
@@ -725,8 +725,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 105.12,
-    "snelson91": 101.19
+    "brettmn13": 105.13,
+    "snelson91": 101.2
    },
    "h2h": {
     "brettmn13": 7,
@@ -858,6 +858,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-14T13:20+00:00",
+ "nfl_read_at": "2026-12-14T17:54+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
