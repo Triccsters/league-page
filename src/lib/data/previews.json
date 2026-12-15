@@ -1,205 +1,109 @@
 {
- "generated": "2026-12-14T17:54:15+00:00",
+ "generated": "2026-12-15T13:20:19+00:00",
  "season": 2026,
- "week": 14,
- "playoff": false,
+ "week": 15,
+ "playoff": true,
  "games": [
   {
-   "a": "YoungBuck04",
-   "b": "RockMNwild",
-   "a_win": 44.3,
-   "rec": {
-    "YoungBuck04": [
-     8,
-     5
-    ],
-    "RockMNwild": [
-     7,
-     6
-    ]
-   },
-   "avg": {
-    "YoungBuck04": 108.23,
-    "RockMNwild": 103.76
-   },
-   "last3": {
-    "YoungBuck04": [
-     97.02,
-     113.22,
-     104.16
-    ],
-    "RockMNwild": [
-     72.1,
-     120.74,
-     99.84
-    ]
-   },
-   "proj": {
-    "YoungBuck04": 102.11,
-    "RockMNwild": 106.45
-   },
-   "h2h": {
-    "YoungBuck04": 12,
-    "RockMNwild": 12,
-    "games": 24
-   },
-   "streak": [
-    "YoungBuck04",
-    1
-   ],
-   "last": {
-    "season": 2026,
-    "week": 3,
-    "label": null,
-    "score": {
-     "YoungBuck04": 98.04,
-     "RockMNwild": 92.76
-    }
-   },
-   "flags": [
-    "Rematch of the 2018 final",
-    "Rematch of the 2021 final",
-    "Revenge game: {RockMNwild} lost in week 3"
-   ],
-   "nfl": [
-    {
-     "headline": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-     "date": "2026-12-14",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Jordan Love",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Raheim Sanders",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
-     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Blake Corum",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Konata Mumpfield",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Davante Adams",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 14.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Luther Burden III",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
    "a": "butterygoop",
-   "b": "triccster",
-   "a_win": 73.6,
+   "b": "PapaMidnight",
+   "a_win": 70.2,
    "rec": {
     "butterygoop": [
-     9,
+     10,
      4
     ],
-    "triccster": [
-     6,
-     7
+    "PapaMidnight": [
+     2,
+     12
     ]
    },
    "avg": {
-    "butterygoop": 115.97,
-    "triccster": 97.6
+    "butterygoop": 115.58,
+    "PapaMidnight": 98.56
    },
    "last3": {
     "butterygoop": [
-     84.0,
      128.94,
-     85.98
+     85.98,
+     110.44
     ],
-    "triccster": [
-     77.76,
-     92.0,
-     88.0
+    "PapaMidnight": [
+     109.04,
+     66.52,
+     110.86
     ]
    },
    "proj": {
-    "butterygoop": 118.41,
-    "triccster": 99.29
+    "butterygoop": 114.44,
+    "PapaMidnight": 98.4
    },
    "h2h": {
-    "butterygoop": 4,
-    "triccster": 8,
-    "games": 12
+    "butterygoop": 5,
+    "PapaMidnight": 3,
+    "games": 8
    },
    "streak": [
-    "triccster",
-    1
+    "butterygoop",
+    2
    ],
    "last": {
     "season": 2026,
-    "week": 3,
+    "week": 4,
     "label": null,
     "score": {
-     "butterygoop": 103.42,
-     "triccster": 106.86
+     "butterygoop": 123.02,
+     "PapaMidnight": 121.3
     }
    },
    "flags": [
-    "Revenge game: {butterygoop} lost in week 3",
-    "Upset watch: {triccster} is the underdog"
+    "Revenge game: {PapaMidnight} lost in week 4",
+    "Upset watch: {PapaMidnight} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+     "date": "2026-12-11",
+     "both": true,
+     "score": 13.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Malik Nabers",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "J.J. McCarthy",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Devin Singletary",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Isaiah Likely",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "PapaMidnight": [
+       {
+        "n": "Cam Skattebo",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
      "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
      "date": "2026-12-13",
-     "both": true,
+     "both": false,
      "score": 15.0,
      "touches": {
       "butterygoop": [
@@ -208,169 +112,20 @@
         "p": "WR",
         "how": "ripple"
        }
-      ],
-      "triccster": [
-       {
-        "n": "Jared Goff",
-        "p": "QB",
-        "how": "ripple"
-       }
       ]
      }
     },
     {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
-     "both": true,
-     "score": 15.0,
+     "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+     "date": "2026-12-15",
+     "both": false,
+     "score": 14.5,
      "touches": {
       "butterygoop": [
        {
         "n": "Bhayshul Tuten",
         "p": "RB",
-        "how": "named"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Jakobi Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-     "date": "2026-12-14",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Christian Watson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "KC Concepcion Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "Jbird531",
-   "b": "PapaMidnight",
-   "a_win": 48.9,
-   "rec": {
-    "Jbird531": [
-     6,
-     7
-    ],
-    "PapaMidnight": [
-     2,
-     11
-    ]
-   },
-   "avg": {
-    "Jbird531": 98.27,
-    "PapaMidnight": 97.61
-   },
-   "last3": {
-    "Jbird531": [
-     92.84,
-     86.5,
-     86.26
-    ],
-    "PapaMidnight": [
-     108.9,
-     109.04,
-     66.52
-    ]
-   },
-   "proj": {
-    "Jbird531": 100.05,
-    "PapaMidnight": 100.88
-   },
-   "h2h": {
-    "Jbird531": 12,
-    "PapaMidnight": 4,
-    "games": 16
-   },
-   "streak": [
-    "Jbird531",
-    1
-   ],
-   "last": {
-    "season": 2026,
-    "week": 3,
-    "label": null,
-    "score": {
-     "Jbird531": 110.18,
-     "PapaMidnight": 86.64
-    }
-   },
-   "flags": [
-    "Revenge game: {PapaMidnight} lost in week 3",
-    "{Jbird531} owns this series 12-4"
-   ],
-   "nfl": [
-    {
-     "headline": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-     "date": "2026-12-14",
-     "both": true,
-     "score": 14.5,
-     "touches": {
-      "PapaMidnight": [
-       {
-        "n": "Tucker Kraft",
-        "p": "TE",
-        "how": "named"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Jayden Reed",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 15.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Jameson Williams",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -391,12 +146,71 @@
        }
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "a": "TuanonStan",
+   "b": "Jbird531",
+   "a_win": 71.1,
+   "rec": {
+    "TuanonStan": [
+     12,
+     2
+    ],
+    "Jbird531": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "TuanonStan": 116.61,
+    "Jbird531": 100.27
+   },
+   "last3": {
+    "TuanonStan": [
+     120.04,
+     109.78,
+     133.14
+    ],
+    "Jbird531": [
+     86.5,
+     86.26,
+     126.28
+    ]
+   },
+   "proj": {
+    "TuanonStan": 116.32,
+    "Jbird531": 99.55
+   },
+   "h2h": {
+    "TuanonStan": 8,
+    "Jbird531": 12,
+    "games": 20
+   },
+   "streak": [
+    "TuanonStan",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 4,
+    "label": null,
+    "score": {
+     "TuanonStan": 142.12,
+     "Jbird531": 75.58
+    }
+   },
+   "flags": [
+    "Revenge game: {Jbird531} lost in week 4",
+    "Upset watch: {Jbird531} is the underdog"
+   ],
+   "nfl": [
     {
      "headline": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
      "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
      "date": "2026-12-13",
-     "both": false,
+     "both": true,
      "score": 14.5,
      "touches": {
       "Jbird531": [
@@ -405,6 +219,82 @@
         "p": "WR",
         "how": "named"
        }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Dylan Sampson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Monangai",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
+     "both": true,
+     "score": 13.5,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Dylan Sampson",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Denzel Boston",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders",
+     "url": "https://www.espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders",
+     "date": "2026-12-14",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Tee Higgins",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
       ]
      }
     }
@@ -412,83 +302,60 @@
   },
   {
    "a": "Wallner",
-   "b": "TuanonStan",
-   "a_win": 35.2,
+   "b": "triccster",
+   "a_win": 50.7,
    "rec": {
     "Wallner": [
      5,
-     8
+     9
     ],
-    "TuanonStan": [
-     11,
-     2
+    "triccster": [
+     6,
+     8
     ]
    },
    "avg": {
-    "Wallner": 103.04,
-    "TuanonStan": 115.34
+    "Wallner": 103.29,
+    "triccster": 97.5
    },
    "last3": {
     "Wallner": [
-     115.8,
      83.1,
-     108.92
+     108.92,
+     106.48
     ],
-    "TuanonStan": [
-     96.86,
-     120.04,
-     109.78
+    "triccster": [
+     92.0,
+     88.0,
+     96.24
     ]
    },
    "proj": {
-    "Wallner": 103.56,
-    "TuanonStan": 115.09
+    "Wallner": 102.5,
+    "triccster": 101.95
    },
    "h2h": {
-    "Wallner": 8,
-    "TuanonStan": 15,
-    "games": 23
+    "Wallner": 15,
+    "triccster": 16,
+    "games": 31
    },
    "streak": [
-    "TuanonStan",
-    2
+    "Wallner",
+    1
    ],
    "last": {
     "season": 2026,
-    "week": 3,
+    "week": 4,
     "label": null,
     "score": {
-     "Wallner": 88.88,
-     "TuanonStan": 156.08
+     "Wallner": 136.42,
+     "triccster": 105.28
     }
    },
    "flags": [
-    "Revenge game: {Wallner} lost in week 3"
+    "Revenge game: {triccster} lost in week 4"
    ],
    "nfl": [
-    {
-     "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
-     "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-     "date": "2026-12-14",
-     "both": true,
-     "score": 14.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Josh Allen",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "James Cook III",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders",
      "url": "https://www.espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders",
@@ -503,25 +370,9 @@
         "how": "ripple"
        }
       ],
-      "TuanonStan": [
+      "triccster": [
        {
-        "n": "Tee Higgins",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
-     "date": "2026-12-13",
-     "both": false,
-     "score": 14.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Dylan Sampson",
+        "n": "Samaje Perine",
         "p": "RB",
         "how": "ripple"
        }
@@ -529,96 +380,36 @@
      }
     },
     {
-     "headline": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+     "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
      "date": "2026-12-13",
      "both": false,
-     "score": 14.0,
+     "score": 15.0,
      "touches": {
-      "TuanonStan": [
+      "triccster": [
        {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "named"
+        "n": "Jared Goff",
+        "p": "QB",
+        "how": "ripple"
        }
       ]
      }
-    }
-   ]
-  },
-  {
-   "a": "Colt45Johnson",
-   "b": "thecreamer",
-   "a_win": 53.8,
-   "rec": {
-    "Colt45Johnson": [
-     7,
-     6
-    ],
-    "thecreamer": [
-     4,
-     9
-    ]
-   },
-   "avg": {
-    "Colt45Johnson": 103.97,
-    "thecreamer": 94.61
-   },
-   "last3": {
-    "Colt45Johnson": [
-     130.16,
-     117.24,
-     84.42
-    ],
-    "thecreamer": [
-     90.36,
-     118.66,
-     89.4
-    ]
-   },
-   "proj": {
-    "Colt45Johnson": 102.41,
-    "thecreamer": 99.52
-   },
-   "h2h": {
-    "Colt45Johnson": 8,
-    "thecreamer": 7,
-    "games": 15
-   },
-   "streak": [
-    "thecreamer",
-    2
-   ],
-   "last": {
-    "season": 2026,
-    "week": 3,
-    "label": null,
-    "score": {
-     "Colt45Johnson": 100.6,
-     "thecreamer": 109.84
-    }
-   },
-   "flags": [
-    "Revenge game: {Colt45Johnson} lost in week 3"
-   ],
-   "nfl": [
+    },
     {
-     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
-     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
-     "date": "2026-12-12",
-     "both": true,
+     "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+     "date": "2026-12-15",
+     "both": false,
      "score": 14.5,
      "touches": {
-      "Colt45Johnson": [
+      "triccster": [
        {
-        "n": "Brandon Aiyuk",
+        "n": "Jakobi Meyers",
         "p": "WR",
-        "how": "named"
-       }
-      ],
-      "thecreamer": [
+        "how": "ripple"
+       },
        {
-        "n": "Chig Okonkwo",
+        "n": "Brenton Strange",
         "p": "TE",
         "how": "ripple"
        }
@@ -626,17 +417,119 @@
      }
     },
     {
+     "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
+     "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+     "date": "2026-12-14",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "James Cook III",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "YoungBuck04",
+   "b": "thecreamer",
+   "a_win": 64.3,
+   "rec": {
+    "YoungBuck04": [
+     9,
+     5
+    ],
+    "thecreamer": [
+     5,
+     9
+    ]
+   },
+   "avg": {
+    "YoungBuck04": 108.14,
+    "thecreamer": 98.39
+   },
+   "last3": {
+    "YoungBuck04": [
+     113.22,
+     104.16,
+     106.98
+    ],
+    "thecreamer": [
+     118.66,
+     89.4,
+     147.48
+    ]
+   },
+   "proj": {
+    "YoungBuck04": 107.67,
+    "thecreamer": 96.6
+   },
+   "h2h": {
+    "YoungBuck04": 11,
+    "thecreamer": 5,
+    "games": 16
+   },
+   "streak": [
+    "thecreamer",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 4,
+    "label": null,
+    "score": {
+     "YoungBuck04": 87.58,
+     "thecreamer": 110.56
+    }
+   },
+   "flags": [
+    "Revenge game: {YoungBuck04} lost in week 4"
+   ],
+   "nfl": [
+    {
+     "headline": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 14.5,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Raheim Sanders",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Harold Fannin Jr.",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Quinshon Judkins",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
      "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
      "date": "2026-12-13",
      "both": true,
      "score": 14.0,
      "touches": {
-      "Colt45Johnson": [
+      "YoungBuck04": [
        {
-        "n": "D'Andre Swift",
-        "p": "RB",
-        "how": "named"
+        "n": "Luther Burden III",
+        "p": "WR",
+        "how": "ripple"
        }
       ],
       "thecreamer": [
@@ -654,24 +547,29 @@
      }
     },
     {
-     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
-     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
-     "date": "2026-12-09",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+     "date": "2026-12-11",
      "both": true,
      "score": 13.5,
      "touches": {
-      "Colt45Johnson": [
+      "thecreamer": [
        {
-        "n": "Jaylen Waddle",
-        "p": "WR",
+        "n": "Quinshon Judkins",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Harold Fannin Jr.",
+        "p": "TE",
         "how": "ripple"
        }
       ],
-      "thecreamer": [
+      "YoungBuck04": [
        {
-        "n": "Courtland Sutton",
-        "p": "WR",
-        "how": "ripple"
+        "n": "Raheim Sanders",
+        "p": "RB",
+        "how": "named"
        }
       ]
      }
@@ -695,66 +593,66 @@
    ]
   },
   {
-   "a": "brettmn13",
+   "a": "RockMNwild",
    "b": "snelson91",
-   "a_win": 55.2,
+   "a_win": 46.0,
    "rec": {
-    "brettmn13": [
+    "RockMNwild": [
      7,
-     6
+     7
     ],
     "snelson91": [
-     6,
+     7,
      7
     ]
    },
    "avg": {
-    "brettmn13": 102.04,
-    "snelson91": 113.64
+    "RockMNwild": 101.57,
+    "snelson91": 112.54
    },
    "last3": {
-    "brettmn13": [
-     120.64,
-     77.82,
-     126.7
+    "RockMNwild": [
+     120.74,
+     99.84,
+     73.08
     ],
     "snelson91": [
-     130.06,
      127.96,
-     78.1
+     78.1,
+     98.22
     ]
    },
    "proj": {
-    "brettmn13": 105.13,
-    "snelson91": 101.2
+    "RockMNwild": 106.34,
+    "snelson91": 109.35
    },
    "h2h": {
-    "brettmn13": 7,
+    "RockMNwild": 11,
     "snelson91": 9,
-    "games": 16
+    "games": 20
    },
    "streak": [
     "snelson91",
-    1
+    2
    ],
    "last": {
     "season": 2026,
-    "week": 3,
+    "week": 4,
     "label": null,
     "score": {
-     "brettmn13": 107.78,
-     "snelson91": 120.44
+     "RockMNwild": 85.62,
+     "snelson91": 130.8
     }
    },
    "flags": [
-    "Revenge game: {brettmn13} lost in week 3"
+    "Revenge game: {RockMNwild} lost in week 4"
    ],
    "nfl": [
     {
      "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
      "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
      "date": "2026-12-13",
-     "both": true,
+     "both": false,
      "score": 15.0,
      "touches": {
       "snelson91": [
@@ -768,35 +666,16 @@
         "p": "TE",
         "how": "ripple"
        }
-      ],
-      "brettmn13": [
-       {
-        "n": "Sione Vaki",
-        "p": "RB",
-        "how": "named"
-       }
       ]
      }
     },
     {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
-     "both": true,
-     "score": 15.0,
+     "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+     "date": "2026-12-15",
+     "both": false,
+     "score": 14.5,
      "touches": {
-      "brettmn13": [
-       {
-        "n": "Parker Washington",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Trevor Lawrence",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
       "snelson91": [
        {
         "n": "Chris Rodriguez Jr.",
@@ -807,19 +686,33 @@
      }
     },
     {
-     "headline": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
+     "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
+     "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
      "date": "2026-12-14",
-     "both": true,
+     "both": false,
      "score": 14.5,
      "touches": {
-      "brettmn13": [
+      "snelson91": [
        {
-        "n": "Josh Jacobs",
-        "p": "RB",
+        "n": "Dalton Kincaid",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Khalil Shakir",
+        "p": "WR",
         "how": "ripple"
        }
-      ],
+      ]
+     }
+    },
+    {
+     "headline": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
+     "url": "https://www.espn.com/nfl/story/_/id/50781948/packers-te-tucker-kraft-significant-mcl-tear",
+     "date": "2026-12-14",
+     "both": false,
+     "score": 14.5,
+     "touches": {
       "snelson91": [
        {
         "n": "Matthew Golden",
@@ -828,7 +721,65 @@
        }
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "a": "Colt45Johnson",
+   "b": "brettmn13",
+   "a_win": 43.0,
+   "rec": {
+    "Colt45Johnson": [
+     7,
+     7
+    ],
+    "brettmn13": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "Colt45Johnson": 103.52,
+    "brettmn13": 100.99
+   },
+   "last3": {
+    "Colt45Johnson": [
+     117.24,
+     84.42,
+     97.76
+    ],
+    "brettmn13": [
+     77.82,
+     126.7,
+     87.34
+    ]
+   },
+   "proj": {
+    "Colt45Johnson": 99.24,
+    "brettmn13": 104.58
+   },
+   "h2h": {
+    "Colt45Johnson": 11,
+    "brettmn13": 13,
+    "games": 24
+   },
+   "streak": [
+    "Colt45Johnson",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 4,
+    "label": null,
+    "score": {
+     "Colt45Johnson": 108.44,
+     "brettmn13": 88.68
+    }
+   },
+   "flags": [
+    "Revenge game: {brettmn13} lost in week 4"
+   ],
+   "nfl": [
     {
      "headline": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
      "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
@@ -836,18 +787,80 @@
      "both": true,
      "score": 14.0,
      "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
       "brettmn13": [
        {
         "n": "Colston Loveland",
         "p": "TE",
         "how": "ripple"
        }
-      ],
-      "snelson91": [
+      ]
+     }
+    },
+    {
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 13.5,
+     "touches": {
+      "brettmn13": [
        {
-        "n": "Salvon Ahmed",
+        "n": "Jonah Coleman",
         "p": "RB",
+        "how": "named"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Jaylen Waddle",
+        "p": "WR",
         "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+     "url": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes",
+     "date": "2026-12-14",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Travis Kelce",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Rashee Rice",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
+     "date": "2026-12-13",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Sione Vaki",
+        "p": "RB",
+        "how": "named"
        }
       ]
      }
@@ -858,6 +871,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-14T17:54+00:00",
+ "nfl_read_at": "2026-12-15T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "through_week": 13,
- "weeks_left": 1,
+ "through_week": 14,
+ "weeks_left": 0,
  "season_games": 14,
  "records": [
   {
@@ -13,16 +13,8 @@
    "holder_season": 2019,
    "value": 12,
    "note": "Set in a 13-game season; this one has 14.",
-   "status": "live",
-   "chasers": [
-    {
-     "h": "TuanonStan",
-     "text": "At 11 with 1 to play. Win out to tie it.",
-     "now": 11,
-     "heat": 0.05,
-     "broke": false
-    }
-   ]
+   "status": "safe",
+   "chasers": []
   },
   {
    "id": "losses",
@@ -33,14 +25,14 @@
    "holder_season": 2008,
    "value": 11,
    "note": null,
-   "status": "live",
+   "status": "broken",
    "chasers": [
     {
      "h": "PapaMidnight",
-     "text": "At 11 with 1 to play. 1 more breaks it, 0 ties it.",
-     "now": 11,
-     "heat": 0.5,
-     "broke": false
+     "text": "Already at 12, a new record with 0 weeks left.",
+     "now": 12,
+     "heat": 0,
+     "broke": true
     }
    ]
   },
@@ -53,16 +45,8 @@
    "holder_season": 2010,
    "value": 2,
    "note": "Set in a 13-game season; this one has 14.",
-   "status": "live",
-   "chasers": [
-    {
-     "h": "PapaMidnight",
-     "text": "At 2 with 1 to play. Stays there the rest of the way to tie it.",
-     "now": 2,
-     "heat": 0.1,
-     "broke": false
-    }
-   ]
+   "status": "safe",
+   "chasers": []
   },
   {
    "id": "fewest_losses",
@@ -145,16 +129,8 @@
    "holder_season": 2015,
    "value": 5,
    "note": "Set in a 13-game season; this one has 14.",
-   "status": "live",
-   "chasers": [
-    {
-     "h": "butterygoop",
-     "text": "At 4 with 1 to play. Top the week out to tie it.",
-     "now": 4,
-     "heat": 0.05,
-     "broke": false
-    }
-   ]
+   "status": "safe",
+   "chasers": []
   },
   {
    "id": "streak_W",
@@ -309,7 +285,7 @@
    "h": "snelson91",
    "stat": "wins",
    "label": "career wins",
-   "value": 78,
+   "value": 79,
    "rank": 9,
    "of": 17,
    "mark": 75,
@@ -374,17 +350,17 @@
      ],
      [
       2026,
-      6
+      7
      ]
     ],
     "beaten_most": [
      [
-      "thecreamer",
+      "brettmn13",
       10
      ],
      [
-      "brettmn13",
-      9
+      "thecreamer",
+      10
      ],
      [
       "PapaMidnight",
@@ -414,7 +390,7 @@
    "h": "RockMNwild",
    "stat": "losses",
    "label": "career losses",
-   "value": 105,
+   "value": 106,
    "rank": 4,
    "of": 17,
    "mark": 100,
@@ -429,29 +405,11 @@
    "text": "{RockMNwild} reached 100 career losses in week 1 against {brettmn13}. 4th on the all-time list."
   },
   {
-   "h": "thecreamer",
+   "h": "Colt45Johnson",
    "stat": "losses",
    "label": "career losses",
    "value": 101,
    "rank": 5,
-   "of": 17,
-   "mark": 100,
-   "reached": true,
-   "game": {
-    "season": 2026,
-    "week": 12,
-    "opp": "snelson91",
-    "pts": 118.66,
-    "opts": 127.96
-   },
-   "text": "{thecreamer} reached 100 career losses in week 12 against {snelson91}. 5th on the all-time list."
-  },
-  {
-   "h": "Colt45Johnson",
-   "stat": "losses",
-   "label": "career losses",
-   "value": 100,
-   "rank": 6,
    "of": 17,
    "mark": 100,
    "reached": true,
@@ -462,13 +420,31 @@
     "pts": 84.42,
     "opts": 99.84
    },
-   "text": "{Colt45Johnson} reached 100 career losses in week 13 against {RockMNwild}. 6th on the all-time list."
+   "text": "{Colt45Johnson} reached 100 career losses in week 13 against {RockMNwild}. 5th on the all-time list."
+  },
+  {
+   "h": "thecreamer",
+   "stat": "losses",
+   "label": "career losses",
+   "value": 101,
+   "rank": 6,
+   "of": 17,
+   "mark": 100,
+   "reached": true,
+   "game": {
+    "season": 2026,
+    "week": 12,
+    "opp": "snelson91",
+    "pts": 118.66,
+    "opts": 127.96
+   },
+   "text": "{thecreamer} reached 100 career losses in week 12 against {snelson91}. 6th on the all-time list."
   },
   {
    "h": "TuanonStan",
    "stat": "points",
    "label": "career points",
-   "value": 21251.36,
+   "value": 21384.5,
    "rank": 5,
    "of": 17,
    "mark": 20000,
@@ -486,7 +462,7 @@
    "h": "YoungBuck04",
    "stat": "points",
    "label": "career points",
-   "value": 20756.78,
+   "value": 20863.76,
    "rank": 6,
    "of": 17,
    "mark": 20000,
@@ -504,7 +480,7 @@
    "h": "Colt45Johnson",
    "stat": "points",
    "label": "career points",
-   "value": 20363.22,
+   "value": 20460.98,
    "rank": 7,
    "of": 17,
    "mark": 20000,
@@ -522,7 +498,7 @@
    "h": "YoungBuck04",
    "stat": "games",
    "label": "games played",
-   "value": 200,
+   "value": 201,
    "rank": 5,
    "of": 17,
    "mark": 200,
@@ -540,7 +516,7 @@
    "h": "Colt45Johnson",
    "stat": "games",
    "label": "games played",
-   "value": 200,
+   "value": 201,
    "rank": 6,
    "of": 17,
    "mark": 200,
@@ -558,7 +534,7 @@
    "h": "TuanonStan",
    "stat": "games",
    "label": "games played",
-   "value": 200,
+   "value": 201,
    "rank": 7,
    "of": 17,
    "mark": 200,
@@ -575,108 +551,21 @@
  ],
  "passing": [
   {
-   "h": "triccster",
-   "over": "brettmn13",
-   "stat": "wins",
-   "rank": 2,
-   "done": false,
-   "gap": 1,
-   "text": "{triccster} (117) is 1 behind {brettmn13} for 2nd in career wins. Both are still playing."
-  },
-  {
-   "h": "YoungBuck04",
-   "over": "Wallner",
-   "stat": "wins",
-   "rank": 5,
-   "done": false,
-   "gap": 1,
-   "text": "{YoungBuck04} (108) is 1 behind {Wallner} for 5th in career wins. Both are still playing."
-  },
-  {
-   "h": "thecreamer",
-   "over": "Colt45Johnson",
-   "stat": "losses",
-   "rank": 5,
-   "done": true,
-   "text": "{thecreamer} passed {Colt45Johnson} this season and is 5th in career losses (101)."
-  },
-  {
    "h": "PapaMidnight",
    "over": "TuanonStan",
    "stat": "losses",
    "rank": 9,
    "done": true,
-   "text": "{PapaMidnight} passed {TuanonStan} this season and is 9th in career losses (90)."
+   "text": "{PapaMidnight} passed {TuanonStan} this season and is 9th in career losses (91)."
   }
  ],
  "lines": [
   {
-   "k": "milestone",
-   "h": "Colt45Johnson",
-   "title": "100 career losses",
-   "text": "{Colt45Johnson} reached 100 career losses in week 13 against {RockMNwild}. 6th on the all-time list.",
-   "week": 13
-  },
-  {
-   "k": "milestone",
-   "h": "YoungBuck04",
-   "title": "200 games played",
-   "text": "{YoungBuck04} reached 200 games played in week 13 against {snelson91}. 5th on the all-time list.",
-   "week": 13
-  },
-  {
-   "k": "milestone",
-   "h": "Colt45Johnson",
-   "title": "200 games played",
-   "text": "{Colt45Johnson} reached 200 games played in week 13 against {RockMNwild}. 6th on the all-time list.",
-   "week": 13
-  },
-  {
-   "k": "milestone",
-   "h": "TuanonStan",
-   "title": "200 games played",
-   "text": "{TuanonStan} reached 200 games played in week 13 against {butterygoop}. 7th on the all-time list.",
-   "week": 13
-  },
-  {
-   "k": "pass",
-   "h": "triccster",
-   "title": "Career wins",
-   "text": "{triccster} (117) is 1 behind {brettmn13} for 2nd in career wins. Both are still playing."
-  },
-  {
-   "k": "pass",
-   "h": "YoungBuck04",
-   "title": "Career wins",
-   "text": "{YoungBuck04} (108) is 1 behind {Wallner} for 5th in career wins. Both are still playing."
-  },
-  {
-   "k": "chase",
+   "k": "broken",
    "h": "PapaMidnight",
    "holder": "?kicked out next year",
    "title": "Most losses in a season",
-   "text": "{PapaMidnight}: At 11 with 1 to play. 1 more breaks it, 0 ties it. The record is 11 losses, {?kicked out next year} in 2008 (and 9 more)."
-  },
-  {
-   "k": "chase",
-   "h": "PapaMidnight",
-   "holder": "?Minnesota 69ers",
-   "title": "Fewest wins in a season",
-   "text": "{PapaMidnight}: At 2 with 1 to play. Stays there the rest of the way to tie it. The record is 2 wins, {?Minnesota 69ers} in 2010 (and 3 more)."
-  },
-  {
-   "k": "chase",
-   "h": "TuanonStan",
-   "holder": "Jbird531",
-   "title": "Most wins in a season",
-   "text": "{TuanonStan}: At 11 with 1 to play. Win out to tie it. The record is 12 wins, {Jbird531} in 2019 (and 1 more)."
-  },
-  {
-   "k": "chase",
-   "h": "butterygoop",
-   "holder": "Tyler",
-   "title": "Most weekly high scores in a season",
-   "text": "{butterygoop}: At 4 with 1 to play. Top the week out to tie it. The record is 5 weeks on top, {Tyler} in 2015 (and 2 more)."
+   "text": "{PapaMidnight}: Already at 12, a new record with 0 weeks left. The old mark was 11 losses, {?kicked out next year} in 2008 (and 9 more)."
   },
   {
    "k": "milestone",
@@ -698,9 +587,15 @@
   },
   {
    "k": "milestone",
+   "h": "Colt45Johnson",
+   "title": "100 career losses",
+   "text": "{Colt45Johnson} reached 100 career losses in week 13 against {RockMNwild}. 5th on the all-time list."
+  },
+  {
+   "k": "milestone",
    "h": "thecreamer",
    "title": "100 career losses",
-   "text": "{thecreamer} reached 100 career losses in week 12 against {snelson91}. 5th on the all-time list."
+   "text": "{thecreamer} reached 100 career losses in week 12 against {snelson91}. 6th on the all-time list."
   },
   {
    "k": "milestone",
@@ -721,6 +616,24 @@
    "text": "{Colt45Johnson} reached 20,000 career points in week 10 against {triccster}. 7th on the all-time list."
   },
   {
+   "k": "milestone",
+   "h": "YoungBuck04",
+   "title": "200 games played",
+   "text": "{YoungBuck04} reached 200 games played in week 13 against {snelson91}. 5th on the all-time list."
+  },
+  {
+   "k": "milestone",
+   "h": "Colt45Johnson",
+   "title": "200 games played",
+   "text": "{Colt45Johnson} reached 200 games played in week 13 against {RockMNwild}. 6th on the all-time list."
+  },
+  {
+   "k": "milestone",
+   "h": "TuanonStan",
+   "title": "200 games played",
+   "text": "{TuanonStan} reached 200 games played in week 13 against {butterygoop}. 7th on the all-time list."
+  },
+  {
    "k": "fresh",
    "h": "snelson91",
    "title": "Most points in a loss",
@@ -729,15 +642,9 @@
   },
   {
    "k": "pass",
-   "h": "thecreamer",
-   "title": "Career losses",
-   "text": "{thecreamer} passed {Colt45Johnson} this season and is 5th in career losses (101)."
-  },
-  {
-   "k": "pass",
    "h": "PapaMidnight",
    "title": "Career losses",
-   "text": "{PapaMidnight} passed {TuanonStan} this season and is 9th in career losses (90)."
+   "text": "{PapaMidnight} passed {TuanonStan} this season and is 9th in career losses (91)."
   }
  ],
  "snap": {
@@ -940,6 +847,45 @@
     "h": "YoungBuck04",
     "title": "Career wins",
     "text": "{YoungBuck04} (108) is 1 behind {Wallner} for 5th in career wins. Both are still playing."
+   }
+  ],
+  "2026-w14": [
+   {
+    "k": "broken",
+    "h": "PapaMidnight",
+    "holder": "?kicked out next year",
+    "title": "Most losses in a season",
+    "text": "{PapaMidnight}: Already at 12, a new record with 0 weeks left. The old mark was 11 losses, {?kicked out next year} in 2008 (and 9 more)."
+   },
+   {
+    "k": "milestone",
+    "h": "Colt45Johnson",
+    "title": "100 career wins",
+    "text": "{Colt45Johnson} reached 100 career wins in week 12 against {YoungBuck04}. 8th on the all-time list."
+   },
+   {
+    "k": "milestone",
+    "h": "snelson91",
+    "title": "75 career wins",
+    "text": "{snelson91} reached 75 career wins in week 4 against {RockMNwild}. 9th on the all-time list."
+   },
+   {
+    "k": "milestone",
+    "h": "RockMNwild",
+    "title": "100 career losses",
+    "text": "{RockMNwild} reached 100 career losses in week 1 against {brettmn13}. 4th on the all-time list."
+   },
+   {
+    "k": "milestone",
+    "h": "Colt45Johnson",
+    "title": "100 career losses",
+    "text": "{Colt45Johnson} reached 100 career losses in week 13 against {RockMNwild}. 5th on the all-time list."
+   },
+   {
+    "k": "milestone",
+    "h": "thecreamer",
+    "title": "100 career losses",
+    "text": "{thecreamer} reached 100 career losses in week 12 against {snelson91}. 6th on the all-time list."
    }
   ]
  }

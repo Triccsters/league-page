@@ -1,11 +1,10 @@
 {
  "season": 2026,
- "through_week": 13,
- "weeks_left": 1,
- "first_left": 14,
- "last_left": 14,
+ "through_week": 14,
+ "weeks_left": 0,
+ "first_left": null,
+ "last_left": null,
  "weights": {
-  "ros": 0.5,
   "ppg": 0.3,
   "allplay": 0.2
  },
@@ -13,166 +12,166 @@
  "dyn_asof": null,
  "prev_rank": {
   "butterygoop": 1,
-  "snelson91": 2,
-  "TuanonStan": 3,
-  "YoungBuck04": 4,
-  "RockMNwild": 5,
-  "brettmn13": 6,
-  "Colt45Johnson": 7,
-  "Wallner": 8,
+  "TuanonStan": 2,
+  "RockMNwild": 3,
+  "brettmn13": 4,
+  "Wallner": 5,
+  "snelson91": 6,
+  "YoungBuck04": 7,
+  "Colt45Johnson": 8,
   "Jbird531": 9,
-  "triccster": 10,
-  "thecreamer": 11,
-  "PapaMidnight": 12
+  "PapaMidnight": 10,
+  "triccster": 11,
+  "thecreamer": 12
  },
  "teams": [
   {
-   "h": "butterygoop",
+   "h": "TuanonStan",
    "rank": 1,
-   "score": 1.879,
-   "ros": 123.71,
-   "ppg": 115.97,
-   "allplay": 0.643,
-   "ros_rank": 1,
+   "score": 1.812,
+   "ros": 0,
+   "ppg": 116.61,
+   "allplay": 0.682,
+   "ros_rank": 3,
    "ppg_rank": 1,
+   "allplay_rank": 1,
+   "prev": 2
+  },
+  {
+   "h": "butterygoop",
+   "rank": 2,
+   "score": 1.563,
+   "ros": 0,
+   "ppg": 115.58,
+   "allplay": 0.643,
+   "ros_rank": 2,
+   "ppg_rank": 2,
    "allplay_rank": 2,
    "prev": 1
   },
   {
-   "h": "TuanonStan",
-   "rank": 2,
-   "score": 1.53,
-   "ros": 117.55,
-   "ppg": 115.34,
-   "allplay": 0.664,
-   "ros_rank": 2,
-   "ppg_rank": 2,
-   "allplay_rank": 1,
-   "prev": 3
-  },
-  {
-   "h": "RockMNwild",
+   "h": "snelson91",
    "rank": 3,
-   "score": 0.184,
-   "ros": 109.13,
-   "ppg": 103.76,
-   "allplay": 0.476,
-   "ros_rank": 3,
-   "ppg_rank": 6,
-   "allplay_rank": 8,
-   "prev": 5
+   "score": 1.18,
+   "ros": 0,
+   "ppg": 112.54,
+   "allplay": 0.617,
+   "ros_rank": 11,
+   "ppg_rank": 3,
+   "allplay_rank": 3,
+   "prev": 6
   },
   {
-   "h": "brettmn13",
+   "h": "YoungBuck04",
    "rank": 4,
-   "score": 0.059,
-   "ros": 107.8,
-   "ppg": 102.04,
-   "allplay": 0.49,
-   "ros_rank": 4,
-   "ppg_rank": 8,
-   "allplay_rank": 7,
-   "prev": 6
+   "score": 0.593,
+   "ros": 0,
+   "ppg": 108.14,
+   "allplay": 0.571,
+   "ros_rank": 5,
+   "ppg_rank": 4,
+   "allplay_rank": 4,
+   "prev": 7
   },
   {
    "h": "Wallner",
    "rank": 5,
-   "score": -0.114,
-   "ros": 103.9,
-   "ppg": 103.04,
-   "allplay": 0.497,
-   "ros_rank": 5,
-   "ppg_rank": 7,
+   "score": -0.158,
+   "ros": 0,
+   "ppg": 103.29,
+   "allplay": 0.494,
+   "ros_rank": 1,
+   "ppg_rank": 6,
+   "allplay_rank": 5,
+   "prev": 5
+  },
+  {
+   "h": "Colt45Johnson",
+   "rank": 6,
+   "score": -0.165,
+   "ros": 0,
+   "ppg": 103.52,
+   "allplay": 0.487,
+   "ros_rank": 9,
+   "ppg_rank": 5,
    "allplay_rank": 6,
    "prev": 8
   },
   {
-   "h": "snelson91",
-   "rank": 6,
-   "score": -0.151,
-   "ros": 91.07,
-   "ppg": 113.64,
-   "allplay": 0.636,
-   "ros_rank": 12,
-   "ppg_rank": 3,
-   "allplay_rank": 3,
-   "prev": 2
-  },
-  {
-   "h": "YoungBuck04",
+   "h": "brettmn13",
    "rank": 7,
-   "score": -0.152,
-   "ros": 97.03,
-   "ppg": 108.23,
-   "allplay": 0.573,
-   "ros_rank": 11,
-   "ppg_rank": 4,
-   "allplay_rank": 4,
+   "score": -0.501,
+   "ros": 0,
+   "ppg": 100.99,
+   "allplay": 0.461,
+   "ros_rank": 10,
+   "ppg_rank": 8,
+   "allplay_rank": 8,
    "prev": 4
   },
   {
-   "h": "Colt45Johnson",
+   "h": "RockMNwild",
    "rank": 8,
-   "score": -0.239,
-   "ros": 100.9,
-   "ppg": 103.97,
-   "allplay": 0.503,
-   "ros_rank": 8,
-   "ppg_rank": 5,
-   "allplay_rank": 5,
-   "prev": 7
+   "score": -0.522,
+   "ros": 0,
+   "ppg": 101.57,
+   "allplay": 0.442,
+   "ros_rank": 6,
+   "ppg_rank": 7,
+   "allplay_rank": 9,
+   "prev": 3
   },
   {
    "h": "Jbird531",
    "rank": 9,
-   "score": -0.636,
-   "ros": 100.52,
-   "ppg": 98.27,
-   "allplay": 0.434,
-   "ros_rank": 9,
+   "score": -0.567,
+   "ros": 0,
+   "ppg": 100.27,
+   "allplay": 0.461,
+   "ros_rank": 7,
    "ppg_rank": 9,
-   "allplay_rank": 9,
+   "allplay_rank": 7,
    "prev": 9
   },
   {
-   "h": "PapaMidnight",
+   "h": "thecreamer",
    "rank": 10,
-   "score": -0.722,
-   "ros": 102.68,
-   "ppg": 97.61,
-   "allplay": 0.336,
-   "ros_rank": 6,
-   "ppg_rank": 10,
-   "allplay_rank": 12,
+   "score": -0.946,
+   "ros": 0,
+   "ppg": 98.39,
+   "allplay": 0.409,
+   "ros_rank": 12,
+   "ppg_rank": 11,
+   "allplay_rank": 10,
    "prev": 12
   },
   {
-   "h": "triccster",
+   "h": "PapaMidnight",
    "rank": 11,
-   "score": -0.815,
-   "ros": 99.53,
-   "ppg": 97.6,
-   "allplay": 0.385,
-   "ros_rank": 10,
-   "ppg_rank": 11,
-   "allplay_rank": 10,
+   "score": -1.108,
+   "ros": 0,
+   "ppg": 98.56,
+   "allplay": 0.364,
+   "ros_rank": 8,
+   "ppg_rank": 10,
+   "allplay_rank": 12,
    "prev": 10
   },
   {
-   "h": "thecreamer",
+   "h": "triccster",
    "rank": 12,
-   "score": -0.822,
-   "ros": 102.27,
-   "ppg": 94.61,
-   "allplay": 0.364,
-   "ros_rank": 7,
+   "score": -1.182,
+   "ros": 0,
+   "ppg": 97.5,
+   "allplay": 0.37,
+   "ros_rank": 4,
    "ppg_rank": 12,
    "allplay_rank": 11,
    "prev": 11
   }
  ],
  "source": "Sleeper weekly projections scored with this league's scoring",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "history": {
   "9": {
    "butterygoop": {
@@ -422,6 +421,56 @@
    "thecreamer": {
     "rank": 12,
     "score": -0.822
+   }
+  },
+  "14": {
+   "TuanonStan": {
+    "rank": 1,
+    "score": 1.812
+   },
+   "butterygoop": {
+    "rank": 2,
+    "score": 1.563
+   },
+   "snelson91": {
+    "rank": 3,
+    "score": 1.18
+   },
+   "YoungBuck04": {
+    "rank": 4,
+    "score": 0.593
+   },
+   "Wallner": {
+    "rank": 5,
+    "score": -0.158
+   },
+   "Colt45Johnson": {
+    "rank": 6,
+    "score": -0.165
+   },
+   "brettmn13": {
+    "rank": 7,
+    "score": -0.501
+   },
+   "RockMNwild": {
+    "rank": 8,
+    "score": -0.522
+   },
+   "Jbird531": {
+    "rank": 9,
+    "score": -0.567
+   },
+   "thecreamer": {
+    "rank": 10,
+    "score": -0.946
+   },
+   "PapaMidnight": {
+    "rank": 11,
+    "score": -1.108
+   },
+   "triccster": {
+    "rank": 12,
+    "score": -1.182
    }
   }
  }
