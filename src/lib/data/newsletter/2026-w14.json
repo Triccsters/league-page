@@ -1,0 +1,845 @@
+{
+ "slug": "2026-w14",
+ "masthead": "FL Players Weekly",
+ "tagline": "The FL Players league newsletter · est. 2008 · 2026 season in review",
+ "headline": "2026 season in review: James takes the 1 seed at 12-2, Brett misses by 8.1 points",
+ "dek": "The regular season is over: six teams are in, James and Anthony have byes, and the bracket starts with Scott v Colt and Buckley v Austin.",
+ "lead": "James finished 12-2 and took the 1 seed. Anthony, the defending champion, has the other bye. Buckley is the 3 seed, Scott the 4, Colt the 5 and Austin the 6. Brett, Joey and T.J. missed on points for or record, and Brett missed by 8.1 points. The league has kept score since 2008, with 1,340 regular-season games on file. This year added 84 of them to the history.",
+ "used_notes": [],
+ "managers": [],
+ "moves": {
+  "intro": "",
+  "items": []
+ },
+ "trends": [],
+ "history": [
+  {
+   "title": "Colt was exactly .500 for his career for a week",
+   "text": "100-100 after week 13, both marks reached in back-to-back weeks. A week 14 loss made it 100-101 (see Colt)."
+  },
+  {
+   "title": "Joey is the second team on file to start 6-1 and miss the playoffs",
+   "text": "The first, in 2008, also missed. Joey lost six straight, then won the finale (see Joey)."
+  },
+  {
+   "title": "T.J. has the most runner-ups and no title",
+   "text": "(see T.J.)."
+  },
+  {
+   "title": "Buckley and Austin, the title-game rivalry",
+   "text": "meet in round one, and Austin's 2018 and 2021 title-game wins are the history (see Buckley). [The rivalry page](/rivalries/RockMNwild--YoungBuck04)."
+  },
+  {
+   "title": "Being the 1 seed is no promise",
+   "text": "4 of 16 one seeds on file won the title, and 2 of 7 teams that were 11-2 or better through 13 games. James has been one of those teams twice before, and is 12-2 this year."
+  },
+  {
+   "title": "Mikey scored 14.84 more points than T.J.,",
+   "text": "at 2-12 against 6-8."
+  },
+  {
+   "title": "Anthony finished second in the league in points without a FAAB dollar spent",
+   "text": "(see Anthony)."
+  },
+  {
+   "title": "Mikey's 12 losses are a league record",
+   "text": "and James's 12 wins tie one."
+  },
+  {
+   "title": "More",
+   "text": "Full lists: [the record book](/record-book)."
+  }
+ ],
+ "ahead": "Set: James has the 1 seed; James and Anthony have byes. Brett and Joey also finished 7-7 and missed on points for. T.J. finished 6-8, and John, Nase and Mikey were also out. See [the playoff picture](/playoff-picture).",
+ "gotw": {
+  "week": 14,
+  "teams": [
+   "TuanonStan",
+   "Wallner"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-18T00:00+00:00",
+  "note": "Injury status from FantasyPros on December 17 and 18. It can change before kickoff.",
+  "intro": "",
+  "items": []
+ },
+ "features": [
+  {
+   "id": "team-james",
+   "place": "after-lead",
+   "style": "article",
+   "label": "1st · 12-2 · Playoffs, round-one bye",
+   "title": "James",
+   "dek": "lost week 2, won weeks 3 to 9, lost to Scott by 53.48 in week 10, then won out.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "12-2, 1,632.52 points for, 1,411.32 against. The 1 seed and a bye."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 156.08 over John in week 3, a 67.2 win, the biggest margin of 2026. The score is the 23rd-best regular-season score on file. Worst week: 86.18 in week 2."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: [the week 6 trade with Austin](/trade-grades). James got Josh Allen and Kyle Monangai; Austin got Joe Burrow, Bucky Irving and Juwan Johnson. Allen has 152.58 in 8 starts for James, 35.14 of it in week 14."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Bijan Robinson 230.6 and Javonte Williams 215.3."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Tee Higgins's hamstring. James started him in weeks 12 and 13 and got 0.0 both times, after 156.2 in 10 starts. Higgins returned in week 14 for 6.1 (FantasyPros news, Dec. 14: three catches for 46 yards). James won all three weeks anyway."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "a bye. Week 14 was a 133.14 to 106.48 win over John, which made it 12 wins, tying Joey's 2019 record. His series with John is 13-8."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. His third 11-2 start through 13 games on file. 2 titles, 9 earlier playoff trips, 116-85 all-time. All-play 105-49, the luckiest schedule in the league."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-anthony",
+   "place": "after-lead",
+   "style": "article",
+   "label": "2nd · 10-4 · Playoffs, round-one bye",
+   "title": "Anthony",
+   "dek": "the second-most points in the league, with 0 of 100 FAAB spent.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "10-4, 1,618.08 points for, 1,438.0 against. The 2 seed and a bye."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 167.82 against John in week 1, the season high and the 9th-best regular-season score in league history, 10th counting playoffs. Worst week: 81.18 against Buckley in week 7, a 54.28 loss."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 7. Anthony dropped Jalen Hurts (80.02 in 5 starts) and added Kirk Cousins in week 8 (77.38 in 6). The bigger change was Chuba Hubbard, a pick 88: 78.4 in 5 starts through week 7, 182.4 in 7 since. Five straight wins followed, weeks 8 to 12."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Hubbard 260.8 and Amon-Ra St. Brown 210.5."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: no NFL storyline in this issue touched this roster."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "a bye. Week 14 was a 110.44 to 96.24 win over T.J., who still leads the series 7-4. Anthony has 4 weekly high scores, one short of the season record of 5."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. The 2025 champion. 4 earlier playoff trips, 63-60 all-time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-buckley",
+   "place": "after-lead",
+   "style": "article",
+   "label": "3rd · 9-5 · Playoffs, hosts round one",
+   "title": "Buckley",
+   "dek": "lost a receiver early, and won on waiver claims.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "9-5, 1,513.94 points for, 1,368.04 against, the fewest in the league. The 3 seed."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: the waiver wire. Ollie Gordon II at $37 in week 3 gave him 88.2 in 8 starts. Jordan Love at $12 in week 5 gave him 145.84 in 7 starts, replacing Lamar Jackson (pick 45, dropped in week 10). Buckley was 3-3 through week 6 and 6-2 since."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 138.8 against Joey in week 10. Worst week: 87.58 against Nase in week 4."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Christian McCaffrey 257.2 and Trey McBride 170.4."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: A.J. Brown, his pick 21, went to injured reserve in week 1 (The Athletic, Sept. 11) and has 18.3 in 4 starts. Jeremiyah Love, whom Buckley traded for in week 7, has started once for him, for 2.3. FantasyPros lists Love Questionable with an ankle on Dec. 17 and says he is on track to return in week 15 (news, Dec. 18)."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Austin, the 6 seed, in round one. Buckley leads the series 12-8 in the regular season, 13-12 counting playoff and consolation games, with Austin's 2018 and 2021 title-game wins among them. Week 14 was a 106.98 to 73.08 win. [The rivalry](/rivalries/RockMNwild--YoungBuck04)."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. The 2023 title, 3 runner-ups, 9 earlier playoff trips."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-scott",
+   "place": "after-lead",
+   "style": "article",
+   "label": "4th · 7-7 · Playoffs, round one",
+   "title": "Scott",
+   "dek": "the third-most points, the league's top player, and no better than .500.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "7-7, 1,575.58 points for, 1,473.54 against. The 4 seed."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 10. Jahmyr Gibbs had 87.2 in 4 starts in weeks 5 to 9 and 133.2 in 4 from week 10, and Scott's average went from 101.19 in weeks 5 to 9 to 117.81 in weeks 10 to 14. Week 10 was also his best week, 154.72 over James, the 29th-best regular-season score on file."
+    },
+    {
+     "type": "p",
+     "text": "Worst week: 76.5 against T.J. in week 7."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Gibbs, 325.4 in 12 starts, the most started points of any player in the league and 21% of Scott's starting points, with 45.7 in week 12, the best starter week of 2026. Patrick Mahomes 214.98."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Gibbs left week 13 with an ankle injury (FantasyPros news, Dec. 7) and was inactive in week 14 (Dec. 13). Scott won it anyway, 98.22 to 87.34 over Brett. FantasyPros lists Gibbs Questionable (ankle) on Dec. 17 and expects him back in week 15 (news, Dec. 15)."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Colt, the 5 seed, in round one. Scott took the 4 seed on points for, 126.26 more than Colt."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The middle of the season. He went 3-1, lost five straight, then went 4-1. The losing run began with 138.24 in a week 5 loss to Colt, the 3rd-most points in a regular-season loss on file. All-play 95-59. History: the 2015 champion and 2023 runner-up, 79-96 all-time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-colt",
+   "place": "after-lead",
+   "style": "article",
+   "label": "5th · 7-7 · Playoffs, round one",
+   "title": "Colt",
+   "dek": "the busiest manager in the league, 51 adds, and never more than two straight wins or losses.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "7-7, 1,449.32 points for, 1,552.26 against. The 5 seed."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 146.68 in week 5, a win over Scott by 8.44. Worst week: 68.9 in week 2, a 62.02 loss to Austin. He also won the closest game of the year, by 0.66 over John in week 7."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: Puka Nacua's last start, 28.0 in week 9. Colt then made [two trades in week 10](/trade-grades): Malik Nabers to Anthony for D'Andre Swift, and Rhamondre Stevenson to Austin for Jaylen Waddle."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Derrick Henry 187.58. Tyler Shough, claimed for $19 in week 2, added 96.38 in 5 starts."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Nacua, 138.6 in 7 starts for Colt (see the storylines). FantasyPros lists him on injured reserve on Dec. 18."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Scott, the 4 seed, in round one. Week 14 was a 147.48 to 97.76 loss to Nase, and Colt still finished 27.36 ahead of Austin on points for."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. 100-101 all-time: the 100th win came in week 12, the 100th loss in week 13, and for a week he was exactly 100-100. The 2014 champion."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-austin",
+   "place": "after-lead",
+   "style": "article",
+   "label": "6th · 7-7 · Playoffs, round one",
+   "title": "Austin",
+   "dek": "traded his way from 2-5 to 5-2.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "7-7, 1,421.96 points for, 1,394.88 against. The 6 seed."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: [the week 6 trade with James](/trade-grades) (see James). Joe Burrow has 195.02 in 8 starts for Austin and Bucky Irving 150.2 in 8. His average went from 99.09 a week through week 7 to 104.05 since. He was in 4 of the season's 7 trades and spent all 100 of his FAAB, the most in the league."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 135.78 against Joey in week 8. Worst week: 72.1 against Anthony in week 11. Week 14, 73.08 against Buckley, was the lowest score of that week."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Ja'Marr Chase 204.1, then Burrow."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Jeremiyah Love, his pick 27, had 45.6 in 5 starts before the week 7 trade (see the storylines). Burrow was listed with an ankle issue before week 13 (FantasyPros news, Dec. 4) and played week 14 for 14.68. FantasyPros lists him Questionable with ribs on Dec. 17 (news, Dec. 17)."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Buckley, the 3 seed, in round one (see Buckley). Austin beat Colt both times this season, and Colt still took the 5 seed on points for."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. 4 titles (2012, 2016, 2018, 2021), the most in the league; the 2025 runner-up; 11 earlier playoff trips. The 2016 final: Austin beat James 129.76 to 111.58 for the title."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-brett",
+   "place": "after-lead",
+   "style": "article",
+   "label": "7th · 7-7 · Out on points for",
+   "title": "Brett",
+   "dek": "the season low, a 1-3 start, then 6-4.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "7-7, 1,413.86 points for, 1,401.06 against. Missed the playoffs by 8.1 points for."
+    },
+    {
+     "type": "p",
+     "text": "Worst week: 65.06 against Nase in week 2, the season low and the 27th-lowest regular-season score since 2018. Best week: 132.94 over Buckley in week 5, a 39.84 win."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: Justin Jefferson finding his level, 38.4 in 3 starts through week 4 and 121.0 in 9 since, plus Jonah Coleman at $35 in week 7, 105.5 in 6 starts."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Trevor Lawrence 175.78 and Jefferson 159.4."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Sione Vaki, a Detroit running back, is on Brett's roster, and Brett started him in week 14 for 5.4 (Sleeper, week 14). FantasyPros lists Vaki Questionable with a concussion on Dec. 17, and he did not practice that day."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. Week 14 was a 98.22 to 87.34 loss to Scott, who leads the series 10-7 in the regular season."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The week 1 trade, and history. Brett sent CeeDee Lamb, his pick 15, and J.K. Dobbins to T.J. for Garrett Wilson and Travis Etienne Jr. Wilson and Etienne gave him 107.7 in starts; Lamb carried T.J. (see T.J.). Brett has 2 titles (2013, 2024), 11 earlier playoff trips and a 118-110 all-time record."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-joey",
+   "place": "after-lead",
+   "style": "article",
+   "label": "8th · 7-7 · Out on points for",
+   "title": "Joey",
+   "dek": "6-1, then six straight losses, then a win in week 14.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "7-7, 1,403.8 points for, 1,504.1 against. Missed the playoffs by 18.16 points for."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 8, a loss with 123.78. His average fell from 104.78 a week through week 7 to 90.68 in weeks 8 to 13. Jaxon Smith-Njigba went from 167.16 in 7 starts to 84.0 in 5, ending with 4.2 in week 13, then 38.6 in week 14."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 126.62 against Nase in week 7. Worst week: 67.16 against Brett in week 9."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Smith-Njigba 289.76, the second-most started points in the league, and Caleb Williams 188.02."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: no NFL storyline in this issue touched this roster; Breece Hall, a pick 31, had 64.4 in 6 starts."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. Week 14 was a 126.28 to 110.86 win over Mikey, and Joey still missed. He leads that series 11-3."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. The best all-time win percentage of the current managers, 61% (107-68), with 2 titles and 8 earlier playoff trips. The cheap win: the 6-1 start held a win with 79.3 over Scott in week 6, the 4th-lowest winning score since 2018."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-tj",
+   "place": "after-lead",
+   "style": "article",
+   "label": "9th · 6-8 · Out",
+   "title": "T.J.",
+   "dek": "the fewest points in the league, and the second-easiest schedule.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "6-8, 1,365.0 points for, the fewest in the league, 1,392.1 against. Out."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 3. De'Von Achane, his first pick at 11, tore his ACL (see the storylines) after 21.1 in 3 starts. T.J. averaged 105.71 a week through week 6 and 90.64 in weeks 7 to 13."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 119.54 in the week 5 loss to James. Worst week: 77.76 against Buckley in week 11."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: CeeDee Lamb, 243.5 in 13 starts, from the week 1 trade with Brett. Christian Watson 204.2. Jared Goff, off free agency, 138.36 in 7 starts."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Brock Bowers had 124.8 in 8 starts, scored 0.0 in weeks 11 to 13 with an ankle (FantasyPros news, Nov. 30), and returned in week 14 for 7.0. FantasyPros lists him Questionable with the ankle on Dec. 17 and says he is on track for week 15 (news, Dec. 18). In week 13 Jayden Daniels started for 0.4 with Goff on the bench at 15.32."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. Week 14 was a 110.44 to 96.24 loss to Anthony. T.J. still leads that series 7-4."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. 4 runner-ups (2014, 2019, 2020, 2022), the most in the league, and no title. 9 earlier playoff trips, 117-110-1 all-time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-john",
+   "place": "after-lead",
+   "style": "article",
+   "label": "10th · 5-9 · Out",
+   "title": "John",
+   "dek": "the toughest schedule in the league, with an all-play of 76-78.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "5-9, 1,446.02 points for, 1,588.1 against, the most in the league. Out."
+    },
+    {
+     "type": "p",
+     "text": "He lost his first three, including the blowout by James (see James) and Anthony's season high. Best week: 136.42 against T.J. in week 4. Worst week: 82.16 against Austin in week 10."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 7, the closest game of the year (see Colt). He was 2-4 going in; a win would have put him a game under .500."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: James Cook III 237.8 and Brock Purdy, a pick 161, 236.66."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. Week 14 was a 133.14 to 106.48 loss to James, which tied the wins record."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. The 2010 champion, best season 11-3 in 2021, 7 playoff trips, 109-117-2 all-time. His series with T.J. is the longest regular-season series between current managers, 26 games; T.J. leads it 14-12 (16-15 in all games)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-nase",
+   "place": "after-lead",
+   "style": "article",
+   "label": "11th · 5-9 · Out",
+   "title": "Nase",
+   "dek": "4-2, then seven straight losses, then a week 14 win.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "5-9, 1,377.42 points for, 1,510.62 against. Out."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 7. Jonathan Taylor had 111.0 in 6 starts through week 6 and 98.5 in 7 since. Chris Olave went from 91.5 to 83.0."
+    },
+    {
+     "type": "p",
+     "text": "Best week: 147.48 in week 14, a 49.72 win over Colt, the high score of that week. Worst week: 76.0 against Mikey in week 10."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Taylor 209.5, and Bryce Young, claimed for $20 in week 2: 183.66 in 11 starts, the best pickup in the league."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Young, a waiver story more than a news story. Omarion Hampton, a pick 20, had 102.4 in 11 starts."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. It was his first win since week 6."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. His 100th career loss came in week 12. Best season 9-4 in 2019, with 2 playoff trips."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-mikey",
+   "place": "after-lead",
+   "style": "article",
+   "label": "12th · 2-12 · Out",
+   "title": "Mikey",
+   "dek": "an 0-6 start, the 7th on file, and a quarterback who carried the whole way.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "2-12, 1,379.84 points for, 1,563.32 against. Out."
+    },
+    {
+     "type": "p",
+     "text": "Turning point: week 10, his best week: 137.78 over Nase, a 61.78 win."
+    },
+    {
+     "type": "p",
+     "text": "Worst week: 66.52 against T.J. in week 13. All-play 56-98, the unluckiest schedule in the league."
+    },
+    {
+     "type": "p",
+     "text": "Carried by: Dak Prescott, a pick 109, 271.12 in 13 starts (week 14 was his bye), the third-most started points in the league. Tony Pollard 178.6."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story: Saquon Barkley, his pick 12, had 98.3 in 11 starts, and his best week for Mikey was 23.3 in week 13 (see the storylines)."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "the off season. Week 14 was a 126.28 to 110.86 loss to Joey, his 12th loss, one more than the old record of 11. The 2 wins tie the record for fewest in a season."
+    },
+    {
+     "type": "fold",
+     "summary": "History and more",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "History. Best season before this one, 7-7 in 2025."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nfl-storylines",
+   "place": "after-lead",
+   "style": "article",
+   "label": "The NFL, as it hit this league",
+   "title": "The NFL storylines that moved this league",
+   "dek": "Injuries and waiver stories that touched these rosters. Injury status is from FantasyPros, December 17 and 18.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Achane's torn ACL (ESPN, via the week 4 sweep note, Sept. 29). It cost T.J. his first pick and sent Buckley to the waiver wire for Gordon (see T.J., Buckley).",
+      "Puka Nacua: injured reserve, a suspension, then surgery. The NFL suspended him while he was on IR (The Athletic, Nov. 19); a day later The Athletic reported knee surgery (Nov. 20). FantasyPros lists him on injured reserve on Dec. 18. Colt lost his receiver after week 9 and traded twice in week 10 (see Colt).",
+      "Allen for Burrow (Sleeper transactions, week 6). On their starts it went Austin's way, 195.02 for Burrow against 152.58 for Allen; on wins James never felt it (see James, Austin).",
+      "Gibbs carried Scott, got hurt in week 13 and sat out week 14. Scott won without him (see Scott).",
+      "Bryce Young (Sleeper transactions, week 2). No NFL headline; the best pickup in the league (see Nase).",
+      "A.J. Brown to injured reserve in week 1 (see Buckley).",
+      "Jeremiyah Love, the rookie Austin drafted, was traded to Buckley in week 7 with Marvin Harrison Jr. He has started once for Buckley, for 2.3. FantasyPros lists him Questionable on Dec. 17 with a return expected in week 15 (news, Dec. 18).",
+      "Tee Higgins's hamstring. A late scratch in week 13, his second straight game out (ESPN, Dec. 6), then back in week 14 (FantasyPros news, Dec. 14). Two zeros in James's lineup (see James).",
+      "Saquon Barkley's week 13 was his first 100-yard rushing game and first multi-touchdown game of 2026 (FantasyPros news, Dec. 7), with Mikey's season already gone (see Mikey)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Awards",
+   "title": "Awards and superlatives",
+   "dek": "Final regular season.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Award",
+      "Winner"
+     ],
+     "rows": [
+      [
+       "Top started player",
+       "Jahmyr Gibbs, Scott"
+      ],
+      [
+       "Best pickup",
+       "Bryce Young, Nase"
+      ],
+      [
+       "Best record",
+       "James"
+      ],
+      [
+       "Most points",
+       "James"
+      ],
+      [
+       "Fewest points",
+       "T.J."
+      ],
+      [
+       "Toughest schedule",
+       "John"
+      ],
+      [
+       "Easiest schedule",
+       "Buckley"
+      ],
+      [
+       "Luckiest schedule",
+       "James, all-play 105-49"
+      ],
+      [
+       "Unluckiest schedule",
+       "Mikey"
+      ],
+      [
+       "Highest week",
+       "Anthony, week 1"
+      ],
+      [
+       "Lowest week",
+       "Brett, week 2"
+      ],
+      [
+       "Biggest blowout",
+       "James over John, week 3"
+      ],
+      [
+       "Closest game",
+       "Colt over John, week 7"
+      ],
+      [
+       "Most points in a loss",
+       "Scott, week 5"
+      ],
+      [
+       "Fewest points in a win",
+       "Joey, week 6"
+      ],
+      [
+       "Longest winning streak",
+       "James, weeks 3 to 9"
+      ],
+      [
+       "Most weekly high scores",
+       "Anthony"
+      ],
+      [
+       "Busiest manager",
+       "Colt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bracket",
+   "place": "ahead",
+   "style": "article",
+   "label": "The bracket",
+   "title": "Week 15: the playoffs start",
+   "dek": "Six teams, two byes.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Seed",
+      "Team",
+      "Week 15 opponent"
+     ],
+     "rows": [
+      [
+       "1",
+       "James",
+       "bye"
+      ],
+      [
+       "2",
+       "Anthony",
+       "bye"
+      ],
+      [
+       "3",
+       "Buckley",
+       "Austin (6)"
+      ],
+      [
+       "4",
+       "Scott",
+       "Colt (5)"
+      ],
+      [
+       "5",
+       "Colt",
+       "Scott (4)"
+      ],
+      [
+       "6",
+       "Austin",
+       "Buckley (3)"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Seeds 4, 5 and 6 are three 7-7 teams, ordered by points for. Scott (1,575.58) is the 4, Colt (1,449.32) the 5 and Austin (1,421.96) the 6. Austin beat Colt both times this season, and it did not matter: the order is points for.",
+      "Brett missed by 8.1 points for. Austin took the last spot at 1,421.96 against his 1,413.86. Joey was 10.06 behind Brett.",
+      "Round one: Scott against Colt, and Buckley against Austin. James and Anthony wait."
+     ]
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 14,
+  "dynasty": false,
+  "teams": []
+ },
+ "board": {
+  "review": [],
+  "ahead": []
+ },
+ "links": [
+  {
+   "href": "/playoff-picture",
+   "label": "The playoff picture",
+   "why": "The final bracket and seeds."
+  },
+  {
+   "href": "/record-book",
+   "label": "The record book",
+   "why": "James tied the wins record and Mikey broke the losses record."
+  },
+  {
+   "href": "/trade-grades",
+   "label": "Trade grades",
+   "why": "Every trade of the season, graded."
+  },
+  {
+   "href": "/managers",
+   "label": "Managers",
+   "why": "Careers, rivals and trophy counts."
+  }
+ ]
+}
