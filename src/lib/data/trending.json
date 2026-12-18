@@ -6,105 +6,105 @@
    "n": "Sean Tucker",
    "p": "RB",
    "t": "TB",
-   "c": 7176744,
+   "c": 7478532,
    "h": "RockMNwild"
   },
   {
    "n": "Raheim Sanders",
    "p": "RB",
    "t": "CLE",
-   "c": 4171848,
+   "c": 4291920,
    "h": "YoungBuck04"
   },
   {
    "n": "Josh Williams",
    "p": "RB",
    "t": "TB",
-   "c": 3560067,
-   "h": null
-  },
-  {
-   "n": "Isiah Pacheco",
-   "p": "RB",
-   "t": "DET",
-   "c": 1820768,
-   "h": null
+   "c": 4187808,
+   "h": "TuanonStan"
   },
   {
    "n": "Cade Otton",
    "p": "TE",
    "t": "TB",
-   "c": 1667208,
+   "c": 1820016,
    "h": "RockMNwild"
+  },
+  {
+   "n": "Isiah Pacheco",
+   "p": "RB",
+   "t": "DET",
+   "c": 1544856,
+   "h": null
   },
   {
    "n": "Ted Hurst III",
    "p": "WR",
    "t": "TB",
-   "c": 1353456,
+   "c": 1465764,
    "h": "RockMNwild"
   },
   {
-   "n": "Sione Vaki",
-   "p": "RB",
-   "t": "DET",
-   "c": 1292256,
-   "h": "brettmn13"
-  },
-  {
-   "n": "Jason Sanders",
-   "p": "K",
-   "t": "NYJ",
-   "c": 876330,
-   "h": "Colt45Johnson"
+   "n": "Tommy Tremble",
+   "p": "TE",
+   "t": "CAR",
+   "c": 1158188,
+   "h": "RockMNwild"
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 855337,
+   "c": 1050924,
    "h": "Jbird531"
+  },
+  {
+   "n": "Jason Sanders",
+   "p": "K",
+   "t": "NYJ",
+   "c": 994960,
+   "h": "Colt45Johnson"
+  },
+  {
+   "n": "Sione Vaki",
+   "p": "RB",
+   "t": "DET",
+   "c": 941437,
+   "h": "brettmn13"
   },
   {
    "n": "Quentin Johnston",
    "p": "WR",
    "t": "LAC",
-   "c": 847049,
+   "c": 913465,
    "h": "YoungBuck04"
   },
   {
    "n": "Dylan Sampson",
    "p": "RB",
    "t": "CLE",
-   "c": 808290,
+   "c": 734170,
    "h": "TuanonStan"
   },
   {
-   "n": "Tommy Tremble",
+   "n": "Tyler Higbee",
    "p": "TE",
-   "t": "CAR",
-   "c": 802116,
+   "t": "LAR",
+   "c": 627219,
    "h": null
   },
   {
    "n": "Pat Bryant",
    "p": "WR",
    "t": "DEN",
-   "c": 659016,
+   "c": 567272,
    "h": "Wallner"
-  },
-  {
-   "n": "Tyler Higbee",
-   "p": "TE",
-   "t": "LAR",
-   "c": 656505,
-   "h": null
   },
   {
    "n": "Brenton Strange",
    "p": "TE",
    "t": "JAX",
-   "c": 655605,
+   "c": 541845,
    "h": "triccster"
   }
  ],
@@ -113,106 +113,106 @@
    "n": "Sione Vaki",
    "p": "RB",
    "t": "DET",
-   "c": 2541567,
+   "c": 2720480,
    "h": "brettmn13"
   },
   {
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 1831410,
+   "c": 1805526,
+   "h": null
+  },
+  {
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 1178388,
    "h": null
   },
   {
    "n": "Devin Singletary",
    "p": "RB",
    "t": "NYG",
-   "c": 1292337,
+   "c": 1174410,
    "h": "butterygoop"
-  },
-  {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 1078713,
-   "h": null
   },
   {
    "n": "Tucker Kraft",
    "p": "TE",
    "t": "GB",
-   "c": 791652,
+   "c": 883116,
    "h": "PapaMidnight"
-  },
-  {
-   "n": "Sam Roush",
-   "p": "TE",
-   "t": "CHI",
-   "c": 758506,
-   "h": null
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 742420,
+   "c": 829038,
    "h": "TuanonStan"
   },
   {
    "n": "Isiah Pacheco",
    "p": "RB",
    "t": "DET",
-   "c": 697928,
+   "c": 788600,
    "h": null
   },
   {
    "n": "Las Vegas Raiders",
    "p": "DEF",
    "t": "LV",
-   "c": 631266,
+   "c": 693786,
+   "h": null
+  },
+  {
+   "n": "Sam Roush",
+   "p": "TE",
+   "t": "CHI",
+   "c": 649698,
    "h": null
   },
   {
    "n": "Brenton Strange",
    "p": "TE",
    "t": "JAX",
-   "c": 599202,
+   "c": 629433,
    "h": "triccster"
-  },
-  {
-   "n": "David Montgomery",
-   "p": "RB",
-   "t": "HOU",
-   "c": 596766,
-   "h": "snelson91"
-  },
-  {
-   "n": "Emmett Johnson",
-   "p": "RB",
-   "t": "KC",
-   "c": 589950,
-   "h": "YoungBuck04"
   },
   {
    "n": "Fernando Mendoza",
    "p": "QB",
    "t": "LV",
-   "c": 561400,
+   "c": 599744,
+   "h": null
+  },
+  {
+   "n": "Emmett Johnson",
+   "p": "RB",
+   "t": "KC",
+   "c": 587268,
+   "h": "YoungBuck04"
+  },
+  {
+   "n": "Jacksonville Jaguars",
+   "p": "DEF",
+   "t": "JAX",
+   "c": 584172,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Joe Milton",
+   "p": "QB",
+   "t": "PHI",
+   "c": 549840,
    "h": null
   },
   {
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 541062,
+   "c": 533934,
    "h": null
-  },
-  {
-   "n": "Jacksonville Jaguars",
-   "p": "DEF",
-   "t": "JAX",
-   "c": 535560,
-   "h": "butterygoop"
   }
  ]
 }
