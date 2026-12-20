@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:20:18+00:00",
+ "generated": "2026-12-20T13:20:18+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "triccster",
    "b": "Jbird531",
-   "a_win": 49.6,
+   "a_win": 49.8,
    "rec": {
     "triccster": [
      6,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "triccster": 100.89,
-    "Jbird531": 101.21
+    "triccster": 101.04,
+    "Jbird531": 101.18
    },
    "h2h": {
     "triccster": 5,
@@ -143,17 +143,24 @@
      }
     },
     {
-     "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
-     "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-     "date": "2026-12-18",
-     "both": false,
-     "score": 16.0,
+     "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+     "url": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 12.0,
      "touches": {
+      "triccster": [
+       {
+        "n": "Jared Goff",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
       "Jbird531": [
        {
-        "n": "Denzel Boston",
+        "n": "Jameson Williams",
         "p": "WR",
-        "how": "named"
+        "how": "ripple"
        }
       ]
      }
@@ -163,7 +170,7 @@
   {
    "a": "YoungBuck04",
    "b": "RockMNwild",
-   "a_win": 54.1,
+   "a_win": 54.3,
    "rec": {
     "YoungBuck04": [
      9,
@@ -191,8 +198,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 108.05,
-    "RockMNwild": 104.96
+    "YoungBuck04": 108.18,
+    "RockMNwild": 104.9
    },
    "h2h": {
     "YoungBuck04": 13,
@@ -256,16 +263,16 @@
      }
     },
     {
-     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-     "date": "2026-12-17",
+     "headline": "Browns WR Denzel Boston clears concussion protocol but still questionable",
+     "url": "https://www.espn.com/nfl/story/_/id/50830022/browns-wr-boston-clears-concussion-protocol-questionable",
+     "date": "2026-12-19",
      "both": false,
-     "score": 15.0,
+     "score": 14.5,
      "touches": {
       "YoungBuck04": [
        {
-        "n": "Luther Burden III",
-        "p": "WR",
+        "n": "Raheim Sanders",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -297,7 +304,7 @@
   {
    "a": "Wallner",
    "b": "brettmn13",
-   "a_win": 48.8,
+   "a_win": 48.7,
    "rec": {
     "Wallner": [
      5,
@@ -325,8 +332,8 @@
     ]
    },
    "proj": {
-    "Wallner": 102.95,
-    "brettmn13": 103.87
+    "Wallner": 102.88,
+    "brettmn13": 103.88
    },
    "h2h": {
     "Wallner": 12,
@@ -372,22 +379,6 @@
      }
     },
     {
-     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-     "date": "2026-12-17",
-     "both": false,
-     "score": 15.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Bengals RB Samaje Perine questionable with hip injury",
      "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
      "date": "2026-12-18",
@@ -418,13 +409,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+     "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Emeka Egbuka",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "Colt45Johnson",
    "b": "snelson91",
-   "a_win": 36.3,
+   "a_win": 36.2,
    "rec": {
     "Colt45Johnson": [
      7,
@@ -452,8 +459,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 98.45,
-    "snelson91": 109.05
+    "Colt45Johnson": 98.5,
+    "snelson91": 109.13
    },
    "h2h": {
     "Colt45Johnson": 13,
@@ -478,23 +485,33 @@
    ],
    "nfl": [
     {
-     "headline": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
-     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots",
-     "date": "2026-12-17",
+     "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+     "url": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
+     "date": "2026-12-20",
      "both": true,
-     "score": 12.5,
+     "score": 12.0,
      "touches": {
       "snelson91": [
        {
-        "n": "Patrick Mahomes",
-        "p": "QB",
-        "how": "named"
+        "n": "Sam LaPorta",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jahmyr Gibbs",
+        "p": "RB",
+        "how": "ripple"
        }
       ],
       "Colt45Johnson": [
        {
-        "n": "Travis Kelce",
-        "p": "TE",
+        "n": "Aaron Jones Sr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jordan Addison",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -511,22 +528,6 @@
        {
         "n": "Deebo Samuel Sr.",
         "p": "WR",
-        "how": "named"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-     "date": "2026-12-17",
-     "both": false,
-     "score": 15.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "D'Andre Swift",
-        "p": "RB",
         "how": "named"
        }
       ]
@@ -552,6 +553,22 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
+     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
+     "date": "2026-12-17",
+     "both": false,
+     "score": 13.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
     }
    ]
   }
@@ -559,6 +576,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-19T13:20+00:00",
+ "nfl_read_at": "2026-12-20T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
