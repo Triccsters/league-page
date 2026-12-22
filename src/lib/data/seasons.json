@@ -12104,10 +12104,12 @@
    "format": {
     "teams": 12,
     "reg_weeks": 14,
-    "playoff_weeks": [],
+    "playoff_weeks": [
+     15
+    ],
     "scoring": "half PPR",
     "era": "sleeper",
-    "games": 84
+    "games": 88
    },
    "champion": null,
    "runner_up": null,
@@ -12182,7 +12184,9 @@
      "name": "Double Shot At Love",
      "seed": 3,
      "pf_rank": 4,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "snelson91",
@@ -12205,7 +12209,9 @@
      "name": "LaPorta Potty",
      "seed": 4,
      "pf_rank": 3,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "Colt45Johnson",
@@ -12228,7 +12234,9 @@
      "name": "Bite Marks",
      "seed": 5,
      "pf_rank": 5,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "RockMNwild",
@@ -12251,7 +12259,9 @@
      "name": "Trader Joes",
      "seed": 6,
      "pf_rank": 7,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "brettmn13",
@@ -12274,7 +12284,9 @@
      "name": "Dude, I almost had you",
      "seed": 7,
      "pf_rank": 8,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Jbird531",
@@ -12297,7 +12309,9 @@
      "name": "The retarded somalian",
      "seed": 8,
      "pf_rank": 9,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "triccster",
@@ -12320,7 +12334,9 @@
      "name": "triccster",
      "seed": 9,
      "pf_rank": 12,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Wallner",
@@ -12343,7 +12359,9 @@
      "name": "Woody Marks Purdy Cooks",
      "seed": 10,
      "pf_rank": 6,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "thecreamer",
@@ -12392,7 +12410,52 @@
      "playoff": []
     }
    ],
-   "bracket": {},
+   "bracket": {
+    "Consolation": [
+     {
+      "week": 15,
+      "a": "Wallner",
+      "pa": 97.58,
+      "b": "brettmn13",
+      "pb": 101.56,
+      "winner": "brettmn13",
+      "aname": "Woody Marks Purdy Cooks",
+      "bname": "Dude, I almost had you"
+     },
+     {
+      "week": 15,
+      "a": "triccster",
+      "pa": 72.88,
+      "b": "Jbird531",
+      "pb": 88.94,
+      "winner": "Jbird531",
+      "aname": "triccster",
+      "bname": "The retarded somalian"
+     }
+    ],
+    "Quarterfinal": [
+     {
+      "week": 15,
+      "a": "YoungBuck04",
+      "pa": 147.8,
+      "b": "RockMNwild",
+      "pb": 113.58,
+      "winner": "YoungBuck04",
+      "aname": "Double Shot At Love",
+      "bname": "Trader Joes"
+     },
+     {
+      "week": 15,
+      "a": "Colt45Johnson",
+      "pa": 78.6,
+      "b": "snelson91",
+      "pb": 106.76,
+      "winner": "snelson91",
+      "aname": "Bite Marks",
+      "bname": "LaPorta Potty"
+     }
+    ]
+   },
    "awards": [
     {
      "key": "mvp",
@@ -12401,8 +12464,8 @@
      "name": "LaPorta Potty",
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) scored 325.4 in 12 starts for LaPorta Potty",
-     "value": 325.4
+     "detail": "Jahmyr Gibbs (RB) scored 354.1 in 13 starts for LaPorta Potty",
+     "value": 354.1
     },
     {
      "key": "most_valuable",
@@ -12411,8 +12474,8 @@
      "name": "LaPorta Potty",
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) was 20.7% of LaPorta Potty's starting points, 325.4 in 12 starts",
-     "value": 0.2065
+     "detail": "Jahmyr Gibbs (RB) was 22.5% of LaPorta Potty's starting points, 354.1 in 13 starts",
+     "value": 0.2247
     },
     {
      "key": "record",

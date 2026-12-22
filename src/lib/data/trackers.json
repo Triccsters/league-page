@@ -1265,35 +1265,35 @@
       ],
       [
        "@@PapaMidnight",
-       "26.3%",
+       "26.9%",
        "100.0%",
        "0.0%",
        "2-12"
       ],
       [
        "@@triccster",
-       "11.4%",
+       "11.2%",
        "0.0%",
        "0.0%",
        "6-8"
       ],
       [
        "@@Jbird531",
-       "11.2%",
+       "11.0%",
        "0.0%",
        "0.0%",
        "7-7"
       ],
       [
        "@@brettmn13",
-       "10.4%",
+       "10.3%",
        "0.0%",
        "0.0%",
        "7-7"
       ],
       [
        "@@Wallner",
-       "8.9%",
+       "8.7%",
        "0.0%",
        "0.0%",
        "5-9"
@@ -1317,42 +1317,42 @@
        "@@Wallner",
        "Brock Purdy",
        "QB",
-       7
+       6
       ],
       [
        "11.01",
        "@@snelson91",
        "Patrick Mahomes",
        "QB",
-       10
+       12
       ],
       [
        "10.01",
        "@@PapaMidnight",
        "Dak Prescott",
        "QB",
-       3
+       5
       ],
       [
        "15.06",
        "@@Colt45Johnson",
        "Kyler Murray",
        "QB",
-       77
-      ],
-      [
-       "10.03",
-       "@@brettmn13",
-       "Trevor Lawrence",
-       "QB",
-       19
+       78
       ],
       [
        "13.07",
        "@@Jbird531",
        "Braelon Allen",
        "RB",
-       60
+       61
+      ],
+      [
+       "15.12",
+       "@@PapaMidnight",
+       "Malik Washington",
+       "WR",
+       91
       ]
      ]
     },
@@ -1394,7 +1394,14 @@
        "@@PapaMidnight",
        "Saquon Barkley",
        "RB",
-       47
+       49
+      ],
+      [
+       "1.06",
+       "@@Colt45Johnson",
+       "Puka Nacua",
+       "WR",
+       41
       ],
       [
        "3.07",
@@ -1402,13 +1409,6 @@
        "Breece Hall",
        "RB",
        66
-      ],
-      [
-       "3.12",
-       "@@PapaMidnight",
-       "Cam Skattebo",
-       "RB",
-       71
       ]
      ]
     },
