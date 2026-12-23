@@ -47,6 +47,6 @@
 <style>
     .jumpto { max-width: 1040px; margin: 0.8em auto 0; padding: 0.5em 1em; display: flex; flex-wrap: wrap; gap: 0.4em; align-items: center; justify-content: center; }
     span { font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.7; margin-right: 0.3em; }
-    a { font-size: 0.85em; padding: 0.2em 0.7em; border: 1px solid rgba(127,127,127,0.4); border-radius: 14px; text-decoration: none; color: inherit; white-space: nowrap; }
+    a { font-size: 0.85em; padding: 0.2em 0.7em; border: 1px solid rgba(127,127,127,0.4); border-radius: 14px; text-decoration: none; color: inherit; }
     a:hover { border-color: #3498db; color: #3498db; }
 </style>

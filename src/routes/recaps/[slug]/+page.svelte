@@ -164,7 +164,7 @@
             <ul>{#each r.notes as n}<li>{n}</li>{/each}</ul>
         {/if}
 
-        <h2 id="games">Every matchup{#if nl} <small class="h2s">and every manager's story</small>{/if}</h2>
+        <h2 id="games">Every matchup{#if nl}{' '}<small class="h2s">and every manager's story</small>{/if}</h2>
         {#each games as g}
             {@const fl = flow(g)}
             <section class="game" class:mine={ready && [g.winner.manager, g.loser.manager].includes($myTeam)}>
