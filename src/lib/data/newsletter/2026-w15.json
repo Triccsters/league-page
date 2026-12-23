@@ -1,0 +1,890 @@
+{
+ "slug": "2026-w15",
+ "masthead": "FL Players Weekly",
+ "tagline": "The FL Players league newsletter · est. 2008 · Week 15, the playoffs",
+ "headline": "Four left, two byes, and a bracket Sleeper forgot to fill",
+ "dek": "James and Anthony sat out week 15, Scott and Buckley won their way in, and week 16 sorts out the title game.",
+ "lead": "Round one of the playoffs went to the favorites on paper. Scott, seed 4, beat Colt by 28.16. Buckley, seed 3, beat Austin by 34.22 and posted the top week 15 score of all 12 teams. James and Anthony rested on byes. Four teams are left for the title, and T.J. is not one of them.",
+ "used_notes": [],
+ "managers": [],
+ "moves": {
+  "intro": "",
+  "items": []
+ },
+ "trends": [],
+ "history": [],
+ "ahead": "Sleeper had not filled in the round one winners when read on December 22, so its week 16 slots are empty. The week 16 games follow from the week 15 scores and the bracket rule: the top seed meets the lowest surviving seed. That sets James against Scott and Anthony against Buckley. In week 17 the two winners play for the title and the two losers play for third place. Each team left has two possible week 17 opponents, the two teams from the other week 16 game, and which one it gets depends on that game.",
+ "gotw": {
+  "week": 16,
+  "teams": [
+   "TuanonStan",
+   "snelson91"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-22 17:31 CT",
+  "note": "Injury status from FantasyPros, read 2026-12-22 17:31 CT; where a player is not on that report, Sleeper's own flag is printed and labelled. It can change before kickoff.",
+  "intro": "",
+  "items": []
+ },
+ "features": [
+  {
+   "id": "the-bracket",
+   "place": "after-lead",
+   "style": "article",
+   "label": "",
+   "title": "The bracket",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Round 1, week 15: Scott (seed 4) beat Colt (seed 5), 106.76 to 78.6.",
+      "Round 1, week 15: Buckley (seed 3) beat Austin (seed 6), 147.8 to 113.58.",
+      "Round 2, week 16: James (seed 1, bye in week 15) against Scott (seed 4) (Sleeper slot empty, set by the reseed rule).",
+      "Round 2, week 16: Anthony (seed 2, bye in week 15) against Buckley (seed 3) (Sleeper slot empty, set by the reseed rule).",
+      "Week 17, title game: winner of James and Scott against winner of Anthony and Buckley.",
+      "Week 17, third place game: the two losers."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Source: Sleeper for the bracket, rosters and scores, FantasyPros for matchup grades and injuries, all read on December 22."
+    }
+   ]
+  },
+  {
+   "id": "james",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 1 · 12-2 · bye in week 15",
+   "title": "James",
+   "dek": "The best record and the most points, with three starters carrying a flag.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "James took the top seed and a bye. His 1632.52 points for lead the four teams still alive. He did not play in week 15."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 opponent is Scott. If James wins, week 17 is the title game against Anthony or Buckley. If he loses, it is the third place game against the other loser from that side of the bracket."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, Josh Allen, Tee Higgins, Javonte Williams and George Kittle open week 16 in neutral or bad spots, and Kittle stays bad in week 17. Bijan Robinson and Drake London share a bad week 16 draw against Tampa Bay, and week 17 is kinder for Robinson. Carnell Tate has the best week 16 grade among the starters and is listed out, so the flex slot is the one to watch. The manager can still change any of it, and the bench options are below."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry: James leads Scott 10-2 in the regular season in the league history file (2008 on, with 2009 and 2011 missing) and 10-3 with the playoffs. Their one playoff game went to Scott in 2021, 128.52 to 87.3, labelled a 7th place game in the store. The last meeting was week 10 of 2026, Scott 154.72 to James 101.24. The biggest margin in the series is 79.8, James's. James is 10-2 and still lost the one that carried a label. If James wins, the title game could be Buckley, who knocked him out of the semifinals in 2023 and 2024. James is 1-2 against Buckley in playoff games."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Caleb Douglas (MIA WR): good both weeks. Cover for London, who is listed out, and a better week 16 spot than Higgins.",
+      "Kyle Monangai (CHI RB): good in week 16, bad in week 17. Cover for Tate at flex, and a better week 16 spot than Robinson (questionable) or Williams.",
+      "Dylan Sampson (CLE RB): bad in week 16, good in week 17. A week 17 swap for Williams or Tate.",
+      "Brian Robinson Jr. (ATL RB): cover for Bijan Robinson (questionable) only. Same bad week 16 and good week 17 draws as Robinson. He does beat Williams in week 17 (good over neutral).",
+      "Keenan Allen (SF WR): bad in week 16, good in week 17. Week 17 swap for London or Higgins.",
+      "Cincinnati Bengals (DEF): good both weeks. The same grade as the Cleveland starter in week 16, a better rank (1 against 11). Same grade in week 17, a worse rank (11 against 2). Not a swap.",
+      "No bench answer at tight end. Kittle is the only one."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Drake London: listed out. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: concussion protocol, in danger of missing week 16.",
+      "Carnell Tate: listed out. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: week-to-week, low-grade ankle sprain.",
+      "Bijan Robinson: questionable. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: day-to-day, knee tests showed nothing torn."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22. The manager can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Josh Allen",
+         "BUF QB",
+         "at DEN, neutral (rank 16)",
+         "at MIA, neutral (rank 21)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Bijan Robinson",
+         "ATL RB",
+         "vs TB, bad (rank 26)",
+         "vs NO, good (rank 3)",
+         "Sleeper: Questionable, not on FantasyPros report; FP news Dec 21: day-to-day, knee, nothing torn"
+        ],
+        [
+         "RB",
+         "Javonte Williams",
+         "DAL RB",
+         "vs JAX, bad (rank 32)",
+         "vs NYG, neutral (rank 17)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Drake London",
+         "ATL WR",
+         "vs TB, bad (rank 24)",
+         "vs NO, bad (rank 26)",
+         "Sleeper: Out, not on FantasyPros report; FP news Dec 21: concussion protocol, may miss"
+        ],
+        [
+         "WR",
+         "Tee Higgins",
+         "CIN WR",
+         "at IND, bad (rank 29)",
+         "vs BAL, neutral (rank 16)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "George Kittle",
+         "SF TE",
+         "at KC, bad (rank 23)",
+         "vs PHI, bad (rank 20)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Carnell Tate",
+         "TEN WR",
+         "at LV, good (rank 2)",
+         "vs PIT, bad (rank 23)",
+         "Sleeper: Out, not on FantasyPros report; FP news Dec 21: week-to-week, ankle sprain"
+        ],
+        [
+         "K",
+         "Tyler Bass",
+         "BUF K",
+         "at DEN, neutral (rank 15)",
+         "at MIA, good (rank 4)",
+         "not on report"
+        ],
+        [
+         "DEF",
+         "Cleveland Browns",
+         "CLE DEF",
+         "at BAL, good (rank 11)",
+         "vs IND, good (rank 2)",
+         "team"
+        ],
+        [
+         "Bench",
+         "Dylan Sampson",
+         "CLE RB",
+         "at BAL, bad (rank 24)",
+         "vs IND, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kyle Monangai",
+         "CHI RB",
+         "vs GB, good (rank 8)",
+         "vs DET, bad (rank 22)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Caleb Douglas",
+         "MIA WR",
+         "vs LAC, good (rank 5)",
+         "vs BUF, good (rank 13)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Keenan Allen",
+         "SF WR",
+         "at KC, bad (rank 32)",
+         "vs PHI, good (rank 8)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Brian Robinson Jr.",
+         "ATL RB",
+         "vs TB, bad (rank 26)",
+         "vs NO, good (rank 3)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Cincinnati Bengals",
+         "CIN DEF",
+         "at IND, good (rank 1)",
+         "vs BAL, good (rank 11)",
+         "team"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anthony",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 2 · 10-4 · bye in week 15",
+   "title": "Anthony",
+   "dek": "Second seed, second in points, with a bench that has answers.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Anthony took the second seed and a bye. His 1618.08 points for sit second among the four, behind James."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 opponent is Buckley. If Anthony wins, week 17 is the title game against James or Scott. If he loses, it is the third place game against the loser of James and Scott."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, Kirk Cousins has good spots in both weeks. So does Amon-Ra St. Brown, who is listed out, which makes Malik Nabers the named cover. Isaiah Likely is good in week 16 and bad in week 17. Chuba Hubbard goes from neutral to bad, and the Jacksonville defense and Chase McLaughlin face bad week 16 spots with no bench replacement. DeVonta Smith is questionable. The week 17 draws improve for Smith, Kenneth Walker III and McLaughlin. The manager can still change any of it."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry: Anthony leads Buckley 6-3 in the regular season in the history file and 6-5 with the playoffs, which accounts for those two playoff games. The last meeting was week 7 of 2026, Buckley 135.46 to Anthony 81.18, also the biggest margin in the series at 54.28. Buckley won both playoff games, both labelled Consolation in the store."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Malik Nabers (NYG WR): good both weeks. Cover for St. Brown, a better week 16 spot than Smith, and a better week 17 spot than Bhayshul Tuten.",
+      "Devin Singletary (NYG RB): bad in week 16, good in week 17. A week 17 swap for Hubbard or Tuten.",
+      "KC Concepcion Jr. (CLE WR): neutral in week 16, the same grade as Smith. Bad in week 17. Cover only.",
+      "J.J. McCarthy (NYG QB): good both weeks, the same as Cousins. Not a swap.",
+      "Sam Darnold (SEA QB): bad in week 16, good in week 17. No better than Cousins by grade.",
+      "Jalen Coker (CAR WR): bad both weeks. Nothing to offer.",
+      "No bench kicker, defense or tight end."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "DeVonta Smith: questionable, glute. FantasyPros report.",
+      "Amon-Ra St. Brown: listed out. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: has a chance to play week 16, tests brought good news."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22. The manager can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Kirk Cousins",
+         "MIN QB",
+         "vs WAS, good (rank 11)",
+         "at NYJ, good (rank 13)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Chuba Hubbard",
+         "CAR RB",
+         "at PIT, neutral (rank 20)",
+         "vs SEA, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Kenneth Walker III",
+         "KC RB",
+         "vs SF, bad (rank 28)",
+         "at LAC, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "DeVonta Smith",
+         "PHI WR",
+         "vs HOU, neutral (rank 18)",
+         "at SF, good (rank 7)",
+         "Questionable (Glute)"
+        ],
+        [
+         "WR",
+         "Amon-Ra St. Brown",
+         "DET WR",
+         "vs NYG, good (rank 11)",
+         "at CHI, good (rank 10)",
+         "Sleeper: Out, not on FantasyPros report; FP news Dec 21: has a chance to play"
+        ],
+        [
+         "TE",
+         "Isaiah Likely",
+         "NYG TE",
+         "at DET, good (rank 4)",
+         "at DAL, bad (rank 22)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Bhayshul Tuten",
+         "JAX RB",
+         "at DAL, good (rank 2)",
+         "vs WAS, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "K",
+         "Chase McLaughlin",
+         "TB K",
+         "at ATL, bad (rank 25)",
+         "vs LAR, good (rank 7)",
+         "not on report"
+        ],
+        [
+         "DEF",
+         "Jacksonville Jaguars",
+         "JAX DEF",
+         "at DAL, bad (rank 27)",
+         "vs WAS, neutral (rank 19)",
+         "team"
+        ],
+        [
+         "Bench",
+         "J.J. McCarthy",
+         "NYG QB",
+         "at DET, good (rank 3)",
+         "at DAL, good (rank 4)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Malik Nabers",
+         "NYG WR",
+         "at DET, good (rank 4)",
+         "at DAL, good (rank 1)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jalen Coker",
+         "CAR WR",
+         "at PIT, bad (rank 23)",
+         "vs SEA, bad (rank 31)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "KC Concepcion Jr.",
+         "CLE WR",
+         "at BAL, neutral (rank 16)",
+         "vs IND, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Sam Darnold",
+         "SEA QB",
+         "vs LAR, bad (rank 28)",
+         "at CAR, good (rank 12)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Devin Singletary",
+         "NYG RB",
+         "at DET, bad (rank 23)",
+         "at DAL, good (rank 2)",
+         "not on report"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buckley",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 3 · 9-5 · won round one",
+   "title": "Buckley",
+   "dek": "The lowest points total of the four, and a round one win by a wide margin.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Buckley is the lowest scorer of the four teams alive, with 1513.94 points for. Then he beat Austin. The regular season ran on a modest total. The playoff week did not."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 opponent is Anthony. If Buckley wins, week 17 is the title game against James or Scott. If he loses, it is the third place game against the loser of James and Scott."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, Christian McCaffrey, Blake Corum and Raheim Sanders face bad week 16 spots, and Adonai Mitchell is the bench option that beats Sanders and Harrison Wallace III in week 16. Wallace is bad in week 16 and good in week 17. Trey McBride is good in both weeks. Jordan Love is good in week 16 and bad in week 17. The Jets defense gets better in week 17. Jake Bates is bad in both weeks with no bench kicker. The manager can still change any of it."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry: the series with Anthony is covered in Anthony's section above. Buckley won the week 7 meeting and both labelled playoff games, and Anthony has the regular season edge."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Adonai Mitchell (NYJ WR): neutral in week 16, a better spot than Wallace or Sanders. Bad in week 17, so keep Wallace then.",
+      "Emmett Johnson (KC RB): bad in week 16, good in week 17. A week 17 swap for McCaffrey or Corum.",
+      "Kaelon Black (SF RB): neutral in week 17, which beats Corum only.",
+      "Jeremiyah Love (ARI RB) and Ollie Gordon II (MIA RB): good on paper in week 16, but Love is on IR and Gordon is listed out as read. Not lineup options unless that changes.",
+      "Konata Mumpfield (LAR WR) and Davante Adams (LAR WR, IR): bad both weeks. Nothing to offer.",
+      "No bench answer at kicker."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ollie Gordon II: listed out. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 20: inactive for week 15, ankle.",
+      "Jeremiyah Love: IR. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: must be activated by Wednesday or misses the season.",
+      "Davante Adams: IR. Sleeper flag, not on the FantasyPros report. FantasyPros news, December 21: practice window opened, hoping to play week 16.",
+      "No Buckley starter is flagged."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22. The manager can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Jordan Love",
+         "GB QB",
+         "at CHI, good (rank 9)",
+         "vs HOU, bad (rank 27)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Christian McCaffrey",
+         "SF RB",
+         "at KC, bad (rank 27)",
+         "vs PHI, neutral (rank 13)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Blake Corum",
+         "LAR RB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Harrison Wallace III",
+         "ARI WR",
+         "at NO, bad (rank 26)",
+         "vs LV, good (rank 3)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Luther Burden III",
+         "CHI WR",
+         "vs GB, neutral (rank 15)",
+         "vs DET, good (rank 4)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "Trey McBride",
+         "ARI TE",
+         "at NO, good (rank 2)",
+         "vs LV, good (rank 2)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Raheim Sanders",
+         "CLE RB",
+         "at BAL, bad (rank 24)",
+         "vs IND, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "K",
+         "Jake Bates",
+         "DET K",
+         "vs NYG, bad (rank 26)",
+         "at CHI, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "DEF",
+         "New York Jets",
+         "NYJ DEF",
+         "vs NE, neutral (rank 13)",
+         "vs MIN, good (rank 7)",
+         "team"
+        ],
+        [
+         "Bench",
+         "Adonai Mitchell",
+         "NYJ WR",
+         "vs NE, neutral (rank 17)",
+         "vs MIN, bad (rank 32)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Ollie Gordon II",
+         "MIA RB",
+         "vs LAC, good (rank 6)",
+         "vs BUF, neutral (rank 10)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Konata Mumpfield",
+         "LAR WR",
+         "at SEA, bad (rank 30)",
+         "at TB, bad (rank 24)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jeremiyah Love",
+         "ARI RB",
+         "at NO, good (rank 3)",
+         "vs LV, good (rank 7)",
+         "Sleeper: IR, not on FantasyPros report; FP news Dec 21: activate by Wednesday or done"
+        ],
+        [
+         "Bench",
+         "Emmett Johnson",
+         "KC RB",
+         "vs SF, bad (rank 28)",
+         "at LAC, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kaelon Black",
+         "SF RB",
+         "at KC, bad (rank 27)",
+         "vs PHI, neutral (rank 13)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "Davante Adams",
+         "LAR WR",
+         "at SEA, bad (rank 30)",
+         "at TB, bad (rank 24)",
+         "Sleeper: IR, not on FantasyPros report; FP news Dec 21: practice window opened"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scott",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 4 · 7-7 · won round one",
+   "title": "Scott",
+   "dek": "A .500 team with a playoff win and a bench full of week 17 options.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Scott got in at 7-7 with 1575.58 points for, third of the four and ahead of Buckley. Colt and Austin also finished 7-7 and both went out in round one. Scott is the only .500 team left."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 opponent is James. If Scott wins, week 17 is the title game against Anthony or Buckley. If he loses, it is the third place game against the other loser from that side of the bracket."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, Patrick Mahomes and Matthew Golden have good week 16 spots, and George Pickens is good in both weeks. Kyren Williams and Khalil Shakir face bad spots in both weeks, and Jahmyr Gibbs turns bad in week 17. The Seattle defense drops to bad in week 17. Jawhar Jordan, Omar Cooper Jr., Tyrone Tracy Jr. and the 49ers defense are the bench answers listed below. The manager can still change any of it."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry: the week 16 series with James is covered in James's section above. If Scott wins, the title game could be Buckley. Scott trails that series 7-16 in the regular season in the history file and 8-19 with the playoffs. Buckley won the only championship game between them, in 2023, 145.4 to 124.24, and the last meeting, week 13 of 2026, 104.16 to 78.1. Scott is 1-3 against Buckley in playoff games."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Jawhar Jordan (HOU RB): neutral in week 16, a better spot than Williams. Good in week 17, better than Gibbs and Williams.",
+      "Dalton Kincaid (BUF TE): good both weeks, ahead of Sam LaPorta in both.",
+      "Tyrone Tracy Jr. (NYG RB): bad in week 16, good in week 17. A week 17 swap for Gibbs or Williams.",
+      "Omar Cooper Jr. (NYJ WR): neutral in week 16, a better spot than Shakir. Bad in week 17, so no swap then.",
+      "San Francisco 49ers (DEF): bad in week 16, good in week 17. Week 17 swap for the Seattle defense.",
+      "David Montgomery (HOU RB): on IR, so not a lineup option as read.",
+      "Matthew Stafford (LAR QB): bad both weeks. Nothing to offer.",
+      "No bench answer for Shakir in week 17."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "David Montgomery: IR. FantasyPros report.",
+      "No Scott starter is flagged."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22. The manager can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Patrick Mahomes",
+         "KC QB",
+         "vs SF, good (rank 15)",
+         "at LAC, neutral (rank 18)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Jahmyr Gibbs",
+         "DET RB",
+         "vs NYG, neutral (rank 18)",
+         "at CHI, bad (rank 23)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Kyren Williams",
+         "LAR RB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Matthew Golden",
+         "GB WR",
+         "at CHI, good (rank 10)",
+         "vs HOU, neutral (rank 18)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Khalil Shakir",
+         "BUF WR",
+         "at DEN, bad (rank 21)",
+         "at MIA, bad (rank 27)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "Sam LaPorta",
+         "DET TE",
+         "vs NYG, neutral (rank 18)",
+         "at CHI, neutral (rank 19)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "George Pickens",
+         "DAL WR",
+         "vs JAX, good (rank 12)",
+         "vs NYG, good (rank 11)",
+         "not on report"
+        ],
+        [
+         "K",
+         "Evan McPherson",
+         "CIN K",
+         "at IND, good (rank 13)",
+         "vs BAL, good (rank 8)",
+         "not on report"
+        ],
+        [
+         "DEF",
+         "Seattle Seahawks",
+         "SEA DEF",
+         "vs LAR, neutral (rank 17)",
+         "at CAR, bad (rank 23)",
+         "team"
+        ],
+        [
+         "Bench",
+         "Dalton Kincaid",
+         "BUF TE",
+         "at DEN, good (rank 11)",
+         "at MIA, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jawhar Jordan",
+         "HOU RB",
+         "at PHI, neutral (rank 13)",
+         "at GB, good (rank 8)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Tyrone Tracy Jr.",
+         "NYG RB",
+         "at DET, bad (rank 23)",
+         "at DAL, good (rank 2)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Omar Cooper Jr.",
+         "NYJ WR",
+         "vs NE, neutral (rank 17)",
+         "vs MIN, bad (rank 32)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Matthew Stafford",
+         "LAR QB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "David Montgomery",
+         "HOU RB",
+         "at PHI, neutral (rank 13)",
+         "at GB, good (rank 8)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "San Francisco 49ers",
+         "SF DEF",
+         "at KC, bad (rank 30)",
+         "vs PHI, good (rank 8)",
+         "team"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "week-15-elsewhere",
+   "place": "after-lead",
+   "style": "article",
+   "label": "",
+   "title": "Week 15 elsewhere",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Brett beat John, 101.56 to 97.58, in the consolation bracket. Nase and Mikey had no game in week 15. T.J. is out at 6-8, seed 9, and lost his consolation opener to Joey, 88.94 to 72.88. The week 16 consolation pairings were not set in Sleeper as read."
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 15,
+  "dynasty": false,
+  "teams": []
+ },
+ "board": {
+  "review": [],
+  "ahead": []
+ },
+ "links": [
+  {
+   "href": "/playoff-picture",
+   "label": "The playoff picture",
+   "why": "The live bracket."
+  }
+ ]
+}
