@@ -1,10 +1,843 @@
 {
- "generated": "2026-12-22T13:20:18+00:00",
+ "generated": "2026-12-23T13:21:03+00:00",
  "season": 2026,
- "week": null,
- "playoff": false,
- "games": [],
+ "week": 16,
+ "playoff": true,
+ "games": [
+  {
+   "a": "triccster",
+   "b": "PapaMidnight",
+   "a_win": 52.9,
+   "rec": {
+    "triccster": [
+     6,
+     8
+    ],
+    "PapaMidnight": [
+     2,
+     12
+    ]
+   },
+   "avg": {
+    "triccster": 97.5,
+    "PapaMidnight": 98.56
+   },
+   "last3": {
+    "triccster": [
+     92.0,
+     88.0,
+     96.24
+    ],
+    "PapaMidnight": [
+     109.04,
+     66.52,
+     110.86
+    ]
+   },
+   "proj": {
+    "triccster": 101.28,
+    "PapaMidnight": 99.08
+   },
+   "h2h": {
+    "triccster": 10,
+    "PapaMidnight": 4,
+    "games": 14
+   },
+   "streak": [
+    "triccster",
+    4
+   ],
+   "last": {
+    "season": 2026,
+    "week": 13,
+    "label": null,
+    "score": {
+     "triccster": 88.0,
+     "PapaMidnight": 66.52
+    }
+   },
+   "flags": [
+    "{triccster} has won 4 straight in this series",
+    "Revenge game: {PapaMidnight} lost in week 13",
+    "{triccster} owns this series 10-4"
+   ],
+   "nfl": [
+    {
+     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "DK Metcalf",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "PapaMidnight": [
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+     "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Samaje Perine",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 14.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Jared Goff",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
+     "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
+     "date": "2026-12-21",
+     "both": false,
+     "score": 13.5,
+     "touches": {
+      "PapaMidnight": [
+       {
+        "n": "Tony Pollard",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "TuanonStan",
+   "b": "snelson91",
+   "a_win": 58.4,
+   "rec": {
+    "TuanonStan": [
+     12,
+     2
+    ],
+    "snelson91": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "TuanonStan": 116.61,
+    "snelson91": 112.54
+   },
+   "last3": {
+    "TuanonStan": [
+     120.04,
+     109.78,
+     133.14
+    ],
+    "snelson91": [
+     127.96,
+     78.1,
+     98.22
+    ]
+   },
+   "proj": {
+    "TuanonStan": 115.64,
+    "snelson91": 109.26
+   },
+   "h2h": {
+    "TuanonStan": 10,
+    "snelson91": 3,
+    "games": 13
+   },
+   "streak": [
+    "snelson91",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 10,
+    "label": null,
+    "score": {
+     "TuanonStan": 101.24,
+     "snelson91": 154.72
+    }
+   },
+   "flags": [
+    "Revenge game: {TuanonStan} lost in week 10",
+    "{TuanonStan} owns this series 10-3"
+   ],
+   "nfl": [
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 15.5,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Keenan Allen",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "George Kittle",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "date": "2026-12-23",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Monangai",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+     "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Tee Higgins",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+     "date": "2026-12-21",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "snelson91": [
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Kyren Williams",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "RockMNwild",
+   "b": "Colt45Johnson",
+   "a_win": 59.8,
+   "rec": {
+    "RockMNwild": [
+     7,
+     7
+    ],
+    "Colt45Johnson": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "RockMNwild": 101.57,
+    "Colt45Johnson": 103.52
+   },
+   "last3": {
+    "RockMNwild": [
+     120.74,
+     99.84,
+     73.08
+    ],
+    "Colt45Johnson": [
+     117.24,
+     84.42,
+     97.76
+    ]
+   },
+   "proj": {
+    "RockMNwild": 105.22,
+    "Colt45Johnson": 97.7
+   },
+   "h2h": {
+    "RockMNwild": 12,
+    "Colt45Johnson": 13,
+    "games": 25
+   },
+   "streak": [
+    "RockMNwild",
+    3
+   ],
+   "last": {
+    "season": 2026,
+    "week": 13,
+    "label": null,
+    "score": {
+     "RockMNwild": 99.84,
+     "Colt45Johnson": 84.42
+    }
+   },
+   "flags": [
+    "{RockMNwild} has won 3 straight in this series",
+    "Revenge game: {Colt45Johnson} lost in week 13"
+   ],
+   "nfl": [
+    {
+     "headline": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
+     "url": "https://www.espn.com/nfl/story/_/id/50851503/panthers-tetairoa-mcmillan-says-rest-stretch",
+     "date": "2026-12-21",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Tommy Tremble",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Jonathon Brooks",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "RockMNwild": [
+       {
+        "n": "Tommy Tremble",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Jonathon Brooks",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 15.5,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Deebo Samuel Sr.",
+        "p": "WR",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "date": "2026-12-23",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Wallner",
+   "b": "thecreamer",
+   "a_win": 59.4,
+   "rec": {
+    "Wallner": [
+     5,
+     9
+    ],
+    "thecreamer": [
+     5,
+     9
+    ]
+   },
+   "avg": {
+    "Wallner": 103.29,
+    "thecreamer": 98.39
+   },
+   "last3": {
+    "Wallner": [
+     83.1,
+     108.92,
+     106.48
+    ],
+    "thecreamer": [
+     118.66,
+     89.4,
+     147.48
+    ]
+   },
+   "proj": {
+    "Wallner": 103.79,
+    "thecreamer": 96.62
+   },
+   "h2h": {
+    "Wallner": 12,
+    "thecreamer": 10,
+    "games": 22
+   },
+   "streak": [
+    "Wallner",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 9,
+    "label": null,
+    "score": {
+     "Wallner": 91.56,
+     "thecreamer": 83.84
+    }
+   },
+   "flags": [
+    "Revenge game: {thecreamer} lost in week 9"
+   ],
+   "nfl": [
+    {
+     "headline": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
+     "url": "https://www.espn.com/nfl/story/_/id/50851503/panthers-tetairoa-mcmillan-says-rest-stretch",
+     "date": "2026-12-21",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Tetairoa McMillan",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Bryce Young",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Tetairoa McMillan",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Bryce Young",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 15.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Mike Evans",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "date": "2026-12-23",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "thecreamer": [
+       {
+        "n": "Rome Odunze",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Kalif Raymond",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "butterygoop",
+   "b": "YoungBuck04",
+   "a_win": 59.1,
+   "rec": {
+    "butterygoop": [
+     10,
+     4
+    ],
+    "YoungBuck04": [
+     9,
+     5
+    ]
+   },
+   "avg": {
+    "butterygoop": 115.58,
+    "YoungBuck04": 108.14
+   },
+   "last3": {
+    "butterygoop": [
+     128.94,
+     85.98,
+     110.44
+    ],
+    "YoungBuck04": [
+     113.22,
+     104.16,
+     106.98
+    ]
+   },
+   "proj": {
+    "butterygoop": 115.22,
+    "YoungBuck04": 108.27
+   },
+   "h2h": {
+    "butterygoop": 6,
+    "YoungBuck04": 5,
+    "games": 11
+   },
+   "streak": [
+    "YoungBuck04",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 7,
+    "label": null,
+    "score": {
+     "butterygoop": 81.18,
+     "YoungBuck04": 135.46
+    }
+   },
+   "flags": [
+    "Revenge game: {butterygoop} lost in week 7"
+   ],
+   "nfl": [
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 15.5,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Kaelon Black",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Christian McCaffrey",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "date": "2026-12-23",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Luther Burden III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+     "date": "2026-12-21",
+     "both": false,
+     "score": 14.5,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Davante Adams",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Blake Corum",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Konata Mumpfield",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 14.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Amon-Ra St. Brown",
+        "p": "WR",
+        "how": "named"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Jbird531",
+   "b": "brettmn13",
+   "a_win": 45.7,
+   "rec": {
+    "Jbird531": [
+     7,
+     7
+    ],
+    "brettmn13": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "Jbird531": 100.27,
+    "brettmn13": 100.99
+   },
+   "last3": {
+    "Jbird531": [
+     86.5,
+     86.26,
+     126.28
+    ],
+    "brettmn13": [
+     77.82,
+     126.7,
+     87.34
+    ]
+   },
+   "proj": {
+    "Jbird531": 100.79,
+    "brettmn13": 104.07
+   },
+   "h2h": {
+    "Jbird531": 13,
+    "brettmn13": 8,
+    "games": 21
+   },
+   "streak": [
+    "brettmn13",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 9,
+    "label": null,
+    "score": {
+     "Jbird531": 67.16,
+     "brettmn13": 83.08
+    }
+   },
+   "flags": [
+    "Revenge game: {Jbird531} lost in week 9"
+   ],
+   "nfl": [
+    {
+     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Colston Loveland",
+        "p": "TE",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
+     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
+     "date": "2026-12-17",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Colston Loveland",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+     "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 14.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Jameson Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "league_note": "",
  "byline": "",
- "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small."
+ "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
+ "nfl_read_at": "2026-12-23T13:21+00:00",
+ "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
