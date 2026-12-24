@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-23T13:21+00:00",
+ "read_at": "2026-12-24T13:21+00:00",
  "days": 7,
- "count": 88,
+ "count": 91,
  "items": [
   {
    "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
@@ -197,61 +197,61 @@
    "score": 15.0
   },
   {
-   "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
-   "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-   "date": "2026-12-21",
+   "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+   "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+   "date": "2026-12-22",
    "kind": "news",
    "teams": [
-    "LAR",
-    "SEA"
+    "DET"
    ],
    "named": [
     {
-     "n": "Davante Adams",
+     "n": "Amon-Ra St. Brown",
      "p": "WR",
-     "t": "LAR",
-     "h": "YoungBuck04"
+     "t": "DET",
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "Davante Adams"
+    "Amon-Ra St. Brown"
    ],
    "ripple": [
     {
-     "n": "Blake Corum",
-     "p": "RB",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Konata Mumpfield",
+     "n": "Isaac TeSlaa",
      "p": "WR",
-     "t": "LAR",
-     "h": "YoungBuck04"
+     "t": "DET",
+     "h": "butterygoop"
     },
     {
-     "n": "Puka Nacua",
-     "p": "WR",
-     "t": "LAR",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Matthew Stafford",
+     "n": "Jared Goff",
      "p": "QB",
-     "t": "LAR",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
      "h": "snelson91"
     },
     {
-     "n": "Kyren Williams",
+     "n": "Jahmyr Gibbs",
      "p": "RB",
-     "t": "LAR",
+     "t": "DET",
      "h": "snelson91"
     }
    ],
    "managers": [
-    "Colt45Johnson",
-    "YoungBuck04",
-    "snelson91"
+    "Jbird531",
+    "butterygoop",
+    "snelson91",
+    "triccster"
    ],
    "score": 14.5
   },
@@ -295,230 +295,136 @@
    "score": 14.5
   },
   {
-   "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
-   "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
-   "date": "2026-12-22",
+   "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+   "date": "2026-12-24",
    "kind": "news",
    "teams": [
-    "DET"
+    "LAR",
+    "SEA"
    ],
    "named": [
     {
-     "n": "Amon-Ra St. Brown",
+     "n": "Davante Adams",
      "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Amon-Ra St. Brown"
-   ],
-   "ripple": [
-    {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    },
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "butterygoop",
-    "snelson91",
-    "triccster"
-   ],
-   "score": 14.0
-  },
-  {
-   "headline": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
-   "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
-   "date": "2026-12-22",
-   "kind": "story",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
+     "t": "LAR",
      "h": "YoungBuck04"
     }
    ],
    "lead": [
-    "Christian McCaffrey",
-    "Kaelon Black"
+    "Davante Adams"
    ],
    "ripple": [
     {
-     "n": "Mike Evans",
+     "n": "Blake Corum",
+     "p": "RB",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Puka Nacua",
      "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
+     "t": "LAR",
      "h": "Colt45Johnson"
+    },
+    {
+     "n": "Kyren Williams",
+     "p": "RB",
+     "t": "LAR",
+     "h": "snelson91"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "TuanonStan",
-    "Wallner",
+    "YoungBuck04",
+    "snelson91"
+   ],
+   "score": 13.5
+  },
+  {
+   "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+   "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+   "date": "2026-12-23",
+   "kind": "news",
+   "teams": [
+    "ARI"
+   ],
+   "named": [
+    {
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "Jeremiyah Love"
+   ],
+   "ripple": [
+    {
+     "n": "Harrison Wallace III",
+     "p": "WR",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Tyler Allgeier",
+     "p": "RB",
+     "t": "ARI",
+     "h": "RockMNwild"
+    }
+   ],
+   "managers": [
+    "RockMNwild",
     "YoungBuck04"
    ],
    "score": 13.5
   },
   {
-   "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
-   "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
-   "date": "2026-12-21",
+   "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+   "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+   "date": "2026-12-23",
    "kind": "news",
    "teams": [
-    "TEN"
+    "PHI"
    ],
    "named": [
     {
-     "n": "Carnell Tate",
-     "p": "WR",
-     "t": "TEN",
-     "h": "TuanonStan"
+     "n": "Saquon Barkley",
+     "p": "RB",
+     "t": "PHI",
+     "h": "PapaMidnight"
     }
    ],
    "lead": [
-    "Carnell Tate"
+    "Saquon Barkley"
    ],
    "ripple": [
     {
-     "n": "Elic Ayomanor",
+     "n": "DeVonta Smith",
      "p": "WR",
-     "t": "TEN",
-     "h": "YoungBuck04"
+     "t": "PHI",
+     "h": "butterygoop"
     },
     {
-     "n": "Tony Pollard",
+     "n": "Tank Bigsby",
      "p": "RB",
-     "t": "TEN",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Cam Ward",
-     "p": "QB",
-     "t": "TEN",
-     "h": "brettmn13"
+     "t": "PHI",
+     "h": "YoungBuck04"
     }
    ],
    "managers": [
     "PapaMidnight",
-    "TuanonStan",
     "YoungBuck04",
-    "brettmn13"
+    "butterygoop"
    ],
-   "score": 13.5
-  },
-  {
-   "headline": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
-   "url": "https://www.espn.com/nfl/story/_/id/50851503/panthers-tetairoa-mcmillan-says-rest-stretch",
-   "date": "2026-12-21",
-   "kind": "news",
-   "teams": [
-    "CAR"
-   ],
-   "named": [
-    {
-     "n": "Tetairoa McMillan",
-     "p": "WR",
-     "t": "CAR",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Tetairoa McMillan"
-   ],
-   "ripple": [
-    {
-     "n": "Jalen Coker",
-     "p": "WR",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Chuba Hubbard",
-     "p": "RB",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Tommy Tremble",
-     "p": "TE",
-     "t": "CAR",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Jonathon Brooks",
-     "p": "RB",
-     "t": "CAR",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Bryce Young",
-     "p": "QB",
-     "t": "CAR",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "RockMNwild",
-    "Wallner",
-    "butterygoop",
-    "thecreamer"
-   ],
-   "score": 12.5
+   "score": 13.0
   },
   {
    "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
@@ -647,90 +553,6 @@
    "score": 12.0
   },
   {
-   "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-   "date": "2026-12-22",
-   "kind": "news",
-   "teams": [
-    "CAR",
-    "PIT"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Tetairoa McMillan",
-     "p": "WR",
-     "t": "CAR",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jalen Coker",
-     "p": "WR",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Chuba Hubbard",
-     "p": "RB",
-     "t": "CAR",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Tommy Tremble",
-     "p": "TE",
-     "t": "CAR",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Jonathon Brooks",
-     "p": "RB",
-     "t": "CAR",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Bryce Young",
-     "p": "QB",
-     "t": "CAR",
-     "h": "thecreamer"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "triccster"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "PapaMidnight"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "PapaMidnight",
-    "RockMNwild",
-    "Wallner",
-    "butterygoop",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 12.0
-  },
-  {
    "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
    "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
    "date": "2026-12-17",
@@ -798,40 +620,162 @@
    "score": 12.0
   },
   {
-   "headline": "Falcons RB Bijan Robinson has no structural damage in knee",
-   "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
-   "date": "2026-12-21",
-   "kind": "news",
+   "headline": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
+   "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
+   "date": "2026-12-22",
+   "kind": "story",
    "teams": [
-    "ATL"
+    "SF"
    ],
    "named": [
     {
-     "n": "Bijan Robinson",
+     "n": "Christian McCaffrey",
      "p": "RB",
-     "t": "ATL",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "Christian McCaffrey",
+    "Kaelon Black"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
      "h": "TuanonStan"
     },
     {
-     "n": "Drake London",
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
      "p": "WR",
-     "t": "ATL",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04"
+   ],
+   "score": 11.5
+  },
+  {
+   "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
+   "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+   "date": "2026-12-21",
+   "kind": "news",
+   "teams": [
+    "DAL"
+   ],
+   "named": [
+    {
+     "n": "George Pickens",
+     "p": "WR",
+     "t": "DAL",
+     "h": "snelson91"
+    }
+   ],
+   "lead": [
+    "George Pickens"
+   ],
+   "ripple": [
+    {
+     "n": "Javonte Williams",
+     "p": "RB",
+     "t": "DAL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "CeeDee Lamb",
+     "p": "WR",
+     "t": "DAL",
+     "h": "triccster"
+    },
+    {
+     "n": "Dak Prescott",
+     "p": "QB",
+     "t": "DAL",
+     "h": "PapaMidnight"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "TuanonStan",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 11.5
+  },
+  {
+   "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
+   "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
+   "date": "2026-12-21",
+   "kind": "news",
+   "teams": [
+    "TEN"
+   ],
+   "named": [
+    {
+     "n": "Carnell Tate",
+     "p": "WR",
+     "t": "TEN",
      "h": "TuanonStan"
     }
    ],
    "lead": [
-    "Bijan Robinson"
+    "Carnell Tate"
    ],
    "ripple": [
     {
-     "n": "Brian Robinson Jr.",
+     "n": "Elic Ayomanor",
+     "p": "WR",
+     "t": "TEN",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Tony Pollard",
      "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
+     "t": "TEN",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Cam Ward",
+     "p": "QB",
+     "t": "TEN",
+     "h": "brettmn13"
     }
    ],
    "managers": [
-    "TuanonStan"
+    "PapaMidnight",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13"
    ],
    "score": 11.5
   }
