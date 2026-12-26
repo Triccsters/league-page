@@ -1,33 +1,33 @@
 {
- "read_at": "2026-12-25T13:20+00:00",
+ "read_at": "2026-12-26T13:20+00:00",
  "days": 7,
- "count": 94,
+ "count": 97,
  "items": [
   {
-   "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-   "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-   "date": "2026-12-18",
+   "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+   "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
     "SF"
    ],
    "named": [
     {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    },
-    {
      "n": "Mike Evans",
      "p": "WR",
      "t": "SF",
      "h": "Wallner"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Colt45Johnson"
     }
    ],
    "lead": [
-    "Deebo Samuel Sr.",
-    "Mike Evans"
+    "Mike Evans",
+    "Deebo Samuel Sr."
    ],
    "ripple": [
     {
@@ -67,7 +67,196 @@
     "Wallner",
     "YoungBuck04"
    ],
-   "score": 15.5
+   "score": 18.5
+  },
+  {
+   "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
+   "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+   "date": "2026-12-26",
+   "kind": "news",
+   "teams": [
+    "DEN"
+   ],
+   "named": [
+    {
+     "n": "Pat Bryant",
+     "p": "WR",
+     "t": "DEN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Bo Nix",
+     "p": "QB",
+     "t": "DEN",
+     "h": "PapaMidnight"
+    }
+   ],
+   "lead": [
+    "Pat Bryant",
+    "Bo Nix"
+   ],
+   "ripple": [
+    {
+     "n": "RJ Harvey",
+     "p": "RB",
+     "t": "DEN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jaylen Waddle",
+     "p": "WR",
+     "t": "DEN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jonah Coleman",
+     "p": "RB",
+     "t": "DEN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Courtland Sutton",
+     "p": "WR",
+     "t": "DEN",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "PapaMidnight",
+    "Wallner",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+   "date": "2026-12-26",
+   "kind": "news",
+   "teams": [
+    "BUF"
+   ],
+   "named": [
+    {
+     "n": "DJ Moore",
+     "p": "WR",
+     "t": "BUF",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Josh Allen",
+     "p": "QB",
+     "t": "BUF",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "DJ Moore"
+   ],
+   "ripple": [
+    {
+     "n": "James Cook III",
+     "p": "RB",
+     "t": "BUF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keon Coleman",
+     "p": "WR",
+     "t": "BUF",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Dalton Kincaid",
+     "p": "TE",
+     "t": "BUF",
+     "h": "snelson91"
+    },
+    {
+     "n": "Khalil Shakir",
+     "p": "WR",
+     "t": "BUF",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "TuanonStan",
+    "Wallner",
+    "snelson91",
+    "thecreamer"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+   "date": "2026-12-26",
+   "kind": "news",
+   "teams": [
+    "CHI",
+    "GB"
+   ],
+   "named": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Kyle Monangai"
+   ],
+   "ripple": [
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 15.0
   },
   {
    "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
@@ -135,6 +324,105 @@
     "thecreamer"
    ],
    "score": 15.0
+  },
+  {
+   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
+   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+   "date": "2026-12-25",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ],
+   "named": [
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Bijan Robinson",
+    "Drake London"
+   ],
+   "ripple": [
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "managers": [
+    "TuanonStan"
+   ],
+   "score": 14.5
+  },
+  {
+   "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+   "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
+   "date": "2026-12-25",
+   "kind": "news",
+   "teams": [
+    "CLE"
+   ],
+   "named": [
+    {
+     "n": "Quinshon Judkins",
+     "p": "RB",
+     "t": "CLE",
+     "h": "thecreamer"
+    }
+   ],
+   "lead": [
+    "Quinshon Judkins"
+   ],
+   "ripple": [
+    {
+     "n": "KC Concepcion Jr.",
+     "p": "WR",
+     "t": "CLE",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Dylan Sampson",
+     "p": "RB",
+     "t": "CLE",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Raheim Sanders",
+     "p": "RB",
+     "t": "CLE",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Denzel Boston",
+     "p": "WR",
+     "t": "CLE",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Harold Fannin Jr.",
+     "p": "TE",
+     "t": "CLE",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 14.5
   },
   {
    "headline": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
@@ -235,6 +523,12 @@
      "h": "Jbird531"
     },
     {
+     "n": "Joe Mixon",
+     "p": "RB",
+     "t": "SEA",
+     "h": "Colt45Johnson"
+    },
+    {
      "n": "Emanuel Wilson",
      "p": "RB",
      "t": "SEA",
@@ -242,17 +536,18 @@
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
     "brettmn13",
     "butterygoop",
     "thecreamer"
    ],
-   "score": 14.0
+   "score": 14.5
   },
   {
-   "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
-   "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
-   "date": "2026-12-24",
+   "headline": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
+   "date": "2026-12-25",
    "kind": "news",
    "teams": [
     "ARI"
@@ -295,130 +590,51 @@
    "score": 13.5
   },
   {
-   "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-   "date": "2026-12-24",
+   "headline": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+   "date": "2026-12-25",
    "kind": "news",
    "teams": [
-    "LAR",
-    "SEA"
+    "TEN"
    ],
    "named": [
     {
-     "n": "Davante Adams",
+     "n": "Carnell Tate",
      "p": "WR",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    }
-   ],
-   "lead": [
-    "Davante Adams"
-   ],
-   "ripple": [
-    {
-     "n": "Blake Corum",
-     "p": "RB",
-     "t": "LAR",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Puka Nacua",
-     "p": "WR",
-     "t": "LAR",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Kyren Williams",
-     "p": "RB",
-     "t": "LAR",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "YoungBuck04",
-    "snelson91"
-   ],
-   "score": 13.5
-  },
-  {
-   "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
-   "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-   "date": "2026-12-20",
-   "kind": "news",
-   "teams": [
-    "ATL"
-   ],
-   "named": [
-    {
-     "n": "Drake London",
-     "p": "WR",
-     "t": "ATL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Bijan Robinson",
-     "p": "RB",
-     "t": "ATL",
+     "t": "TEN",
      "h": "TuanonStan"
     }
    ],
    "lead": [
-    "Drake London",
-    "Bijan Robinson"
+    "Carnell Tate"
    ],
    "ripple": [
     {
-     "n": "Brian Robinson Jr.",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
-    }
-   ],
-   "managers": [
-    "TuanonStan"
-   ],
-   "score": 13.5
-  },
-  {
-   "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-   "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-   "date": "2026-12-23",
-   "kind": "news",
-   "teams": [
-    "PHI"
-   ],
-   "named": [
+     "n": "Elic Ayomanor",
+     "p": "WR",
+     "t": "TEN",
+     "h": "YoungBuck04"
+    },
     {
-     "n": "Saquon Barkley",
+     "n": "Tony Pollard",
      "p": "RB",
-     "t": "PHI",
+     "t": "TEN",
      "h": "PapaMidnight"
-    }
-   ],
-   "lead": [
-    "Saquon Barkley"
-   ],
-   "ripple": [
-    {
-     "n": "DeVonta Smith",
-     "p": "WR",
-     "t": "PHI",
-     "h": "butterygoop"
     },
     {
-     "n": "Tank Bigsby",
-     "p": "RB",
-     "t": "PHI",
-     "h": "YoungBuck04"
+     "n": "Cam Ward",
+     "p": "QB",
+     "t": "TEN",
+     "h": "brettmn13"
     }
    ],
    "managers": [
     "PapaMidnight",
+    "TuanonStan",
     "YoungBuck04",
-    "butterygoop"
+    "brettmn13"
    ],
-   "score": 13.0
+   "score": 13.5
   },
   {
    "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
@@ -481,283 +697,124 @@
    "score": 13.0
   },
   {
-   "headline": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
-   "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-   "date": "2026-12-25",
+   "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+   "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
-    "DET"
+    "SEA"
    ],
    "named": [
     {
-     "n": "Amon-Ra St. Brown",
+     "n": "Jaxon Smith-Njigba",
      "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
+     "t": "SEA",
+     "h": "Jbird531"
     }
    ],
    "lead": [
-    "Amon-Ra St. Brown"
+    "Jaxon Smith-Njigba"
    ],
    "ripple": [
     {
-     "n": "Isaac TeSlaa",
-     "p": "WR",
-     "t": "DET",
+     "n": "Sam Darnold",
+     "p": "QB",
+     "t": "SEA",
      "h": "butterygoop"
     },
     {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    },
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
+     "n": "AJ Barner",
+     "p": "TE",
+     "t": "SEA",
      "h": "Jbird531"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Jahmyr Gibbs",
+     "n": "Joe Mixon",
      "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "butterygoop",
-    "snelson91",
-    "triccster"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
-   "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
-   "date": "2026-12-24",
-   "kind": "news",
-   "teams": [
-    "DAL"
-   ],
-   "named": [
-    {
-     "n": "CeeDee Lamb",
-     "p": "WR",
-     "t": "DAL",
-     "h": "triccster"
-    }
-   ],
-   "lead": [
-    "CeeDee Lamb"
-   ],
-   "ripple": [
-    {
-     "n": "Javonte Williams",
-     "p": "RB",
-     "t": "DAL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Dak Prescott",
-     "p": "QB",
-     "t": "DAL",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "George Pickens",
-     "p": "WR",
-     "t": "DAL",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "TuanonStan",
-    "snelson91",
-    "triccster"
-   ],
-   "score": 11.5
-  },
-  {
-   "headline": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
-   "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
-   "date": "2026-12-22",
-   "kind": "story",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    }
-   ],
-   "lead": [
-    "Christian McCaffrey",
-    "Kaelon Black"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
+     "t": "SEA",
      "h": "Colt45Johnson"
+    },
+    {
+     "n": "Zach Charbonnet",
+     "p": "RB",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Emanuel Wilson",
+     "p": "RB",
+     "t": "SEA",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04"
+    "Jbird531",
+    "brettmn13",
+    "butterygoop",
+    "thecreamer"
    ],
-   "score": 11.5
+   "score": 12.5
   },
   {
-   "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
-   "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
-   "date": "2026-12-21",
+   "headline": "Seahawks elevate RB Joe Mixon off practice squad, plays vs. Rams",
+   "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
-    "TEN"
+    "SEA"
    ],
    "named": [
     {
-     "n": "Carnell Tate",
-     "p": "WR",
-     "t": "TEN",
-     "h": "TuanonStan"
+     "n": "Joe Mixon",
+     "p": "RB",
+     "t": "SEA",
+     "h": "Colt45Johnson"
     }
    ],
    "lead": [
-    "Carnell Tate"
+    "Joe Mixon"
    ],
    "ripple": [
     {
-     "n": "Elic Ayomanor",
-     "p": "WR",
-     "t": "TEN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Tony Pollard",
-     "p": "RB",
-     "t": "TEN",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Cam Ward",
+     "n": "Sam Darnold",
      "p": "QB",
-     "t": "TEN",
-     "h": "brettmn13"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13"
-   ],
-   "score": 11.5
-  },
-  {
-   "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
-   "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
-   "date": "2026-12-18",
-   "kind": "news",
-   "teams": [
-    "DET",
-    "MIN"
-   ],
-   "named": [
-    {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
-    }
-   ],
-   "lead": [
-    "Jahmyr Gibbs"
-   ],
-   "ripple": [
-    {
-     "n": "Isaac TeSlaa",
-     "p": "WR",
-     "t": "DET",
+     "t": "SEA",
      "h": "butterygoop"
     },
     {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    },
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
+     "n": "AJ Barner",
+     "p": "TE",
+     "t": "SEA",
      "h": "Jbird531"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
+     "n": "Jaxon Smith-Njigba",
+     "p": "WR",
+     "t": "SEA",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Zach Charbonnet",
+     "p": "RB",
+     "t": "SEA",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Emanuel Wilson",
+     "p": "RB",
+     "t": "SEA",
+     "h": "thecreamer"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
+    "brettmn13",
     "butterygoop",
-    "snelson91",
-    "triccster"
+    "thecreamer"
    ],
-   "score": 11.5
+   "score": 12.5
   }
  ],
  "source": "ESPN NFL news, headlines and links only",
