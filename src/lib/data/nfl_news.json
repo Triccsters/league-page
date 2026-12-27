@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-26T13:20+00:00",
+ "read_at": "2026-12-27T13:20+00:00",
  "days": 7,
- "count": 97,
+ "count": 101,
  "items": [
   {
    "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
@@ -68,6 +68,171 @@
     "YoungBuck04"
    ],
    "score": 18.5
+  },
+  {
+   "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+   "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+   "date": "2026-12-26",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    }
+   ],
+   "lead": [
+    "Chase Brown",
+    "Samaje Perine"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "RockMNwild"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "RockMNwild",
+    "TuanonStan",
+    "Wallner",
+    "triccster"
+   ],
+   "score": 18.0
+  },
+  {
+   "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+   "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+   "date": "2026-12-27",
+   "kind": "news",
+   "teams": [
+    "ARI",
+    "ATL",
+    "BAL",
+    "CAR",
+    "CHI",
+    "CIN",
+    "CLE",
+    "DAL",
+    "DEN",
+    "HOU",
+    "IND",
+    "LAC",
+    "LAR",
+    "MIA",
+    "MIN",
+    "NE",
+    "NO",
+    "NYG",
+    "PHI",
+    "PIT",
+    "SEA",
+    "WAS"
+   ],
+   "named": [
+    {
+     "n": "Kirk Cousins",
+     "p": "QB",
+     "t": "MIN",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Dak Prescott",
+     "p": "QB",
+     "t": "DAL",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Sam Darnold",
+     "p": "QB",
+     "t": "SEA",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Bryce Young",
+     "p": "QB",
+     "t": "CAR",
+     "h": "thecreamer"
+    },
+    {
+     "n": "C.J. Stroud",
+     "p": "QB",
+     "t": "HOU",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Jayden Daniels",
+     "p": "QB",
+     "t": "WAS",
+     "h": "triccster"
+    },
+    {
+     "n": "Bo Nix",
+     "p": "QB",
+     "t": "DEN",
+     "h": "PapaMidnight"
+    }
+   ],
+   "lead": [],
+   "ripple": [],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "PapaMidnight",
+    "RockMNwild",
+    "butterygoop",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 16.0
   },
   {
    "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
@@ -259,73 +424,6 @@
    "score": 15.0
   },
   {
-   "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-   "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-   "date": "2026-12-24",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [
-    "Colston Loveland"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 15.0
-  },
-  {
    "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
    "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
    "date": "2026-12-25",
@@ -425,124 +523,50 @@
    "score": 14.5
   },
   {
-   "headline": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
-   "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-   "date": "2026-12-24",
+   "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
+   "url": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
-    "DAL",
-    "JAX"
+    "PIT"
    ],
    "named": [
     {
-     "n": "Trevor Lawrence",
-     "p": "QB",
-     "t": "JAX",
-     "h": "brettmn13"
+     "n": "Pat Freiermuth",
+     "p": "TE",
+     "t": "PIT",
+     "h": "PapaMidnight"
     }
    ],
    "lead": [
-    "Trevor Lawrence"
+    "Pat Freiermuth"
    ],
    "ripple": [
     {
-     "n": "Bhayshul Tuten",
-     "p": "RB",
-     "t": "JAX",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Jakobi Meyers",
+     "n": "DK Metcalf",
      "p": "WR",
-     "t": "JAX",
+     "t": "PIT",
      "h": "triccster"
     },
     {
-     "n": "Brenton Strange",
-     "p": "TE",
-     "t": "JAX",
-     "h": "triccster"
-    },
-    {
-     "n": "Parker Washington",
-     "p": "WR",
-     "t": "JAX",
-     "h": "brettmn13"
-    },
-    {
-     "n": "J.K. Dobbins",
+     "n": "Rico Dowdle",
      "p": "RB",
-     "t": "JAX",
-     "h": "snelson91"
+     "t": "PIT",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Jaylen Warren",
+     "p": "RB",
+     "t": "PIT",
+     "h": "RockMNwild"
     }
    ],
    "managers": [
-    "brettmn13",
-    "butterygoop",
-    "snelson91",
+    "PapaMidnight",
+    "RockMNwild",
     "triccster"
    ],
-   "score": 14.5
-  },
-  {
-   "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
-   "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-   "date": "2026-12-24",
-   "kind": "news",
-   "teams": [
-    "SEA"
-   ],
-   "named": [
-    {
-     "n": "Zach Charbonnet",
-     "p": "RB",
-     "t": "SEA",
-     "h": "brettmn13"
-    }
-   ],
-   "lead": [
-    "Zach Charbonnet"
-   ],
-   "ripple": [
-    {
-     "n": "Sam Darnold",
-     "p": "QB",
-     "t": "SEA",
-     "h": "butterygoop"
-    },
-    {
-     "n": "AJ Barner",
-     "p": "TE",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jaxon Smith-Njigba",
-     "p": "WR",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Joe Mixon",
-     "p": "RB",
-     "t": "SEA",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Emanuel Wilson",
-     "p": "RB",
-     "t": "SEA",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "brettmn13",
-    "butterygoop",
-    "thecreamer"
-   ],
-   "score": 14.5
+   "score": 13.5
   },
   {
    "headline": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
@@ -637,20 +661,81 @@
    "score": 13.5
   },
   {
-   "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
-   "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
-   "date": "2026-12-22",
+   "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+   "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+   "date": "2026-12-24",
+   "kind": "news",
+   "teams": [
+    "CHI"
+   ],
+   "named": [
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Colston Loveland"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 13.0
+  },
+  {
+   "headline": "Samaje Perine sparks Bengals' win with career performance",
+   "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
+   "date": "2026-12-27",
    "kind": "news",
    "teams": [
     "CIN"
    ],
    "named": [
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
-    },
     {
      "n": "Samaje Perine",
      "p": "RB",
@@ -659,7 +744,7 @@
     }
    ],
    "lead": [
-    "Chase Brown"
+    "Samaje Perine"
    ],
    "ripple": [
     {
@@ -685,6 +770,12 @@
      "p": "WR",
      "t": "CIN",
      "h": "RockMNwild"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Jbird531"
     }
    ],
    "managers": [
@@ -694,125 +785,64 @@
     "Wallner",
     "triccster"
    ],
-   "score": 13.0
-  },
-  {
-   "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
-   "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-   "date": "2026-12-26",
-   "kind": "news",
-   "teams": [
-    "SEA"
-   ],
-   "named": [
-    {
-     "n": "Jaxon Smith-Njigba",
-     "p": "WR",
-     "t": "SEA",
-     "h": "Jbird531"
-    }
-   ],
-   "lead": [
-    "Jaxon Smith-Njigba"
-   ],
-   "ripple": [
-    {
-     "n": "Sam Darnold",
-     "p": "QB",
-     "t": "SEA",
-     "h": "butterygoop"
-    },
-    {
-     "n": "AJ Barner",
-     "p": "TE",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Joe Mixon",
-     "p": "RB",
-     "t": "SEA",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Zach Charbonnet",
-     "p": "RB",
-     "t": "SEA",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Emanuel Wilson",
-     "p": "RB",
-     "t": "SEA",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "brettmn13",
-    "butterygoop",
-    "thecreamer"
-   ],
    "score": 12.5
   },
   {
-   "headline": "Seahawks elevate RB Joe Mixon off practice squad, plays vs. Rams",
-   "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-   "date": "2026-12-26",
+   "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+   "date": "2026-12-27",
    "kind": "news",
    "teams": [
-    "SEA"
+    "MIN"
    ],
    "named": [
     {
-     "n": "Joe Mixon",
-     "p": "RB",
-     "t": "SEA",
-     "h": "Colt45Johnson"
+     "n": "Kirk Cousins",
+     "p": "QB",
+     "t": "MIN",
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "Joe Mixon"
+    "Kirk Cousins"
    ],
    "ripple": [
     {
-     "n": "Sam Darnold",
-     "p": "QB",
-     "t": "SEA",
-     "h": "butterygoop"
-    },
-    {
-     "n": "AJ Barner",
-     "p": "TE",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jaxon Smith-Njigba",
-     "p": "WR",
-     "t": "SEA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Zach Charbonnet",
+     "n": "Jordan Mason",
      "p": "RB",
-     "t": "SEA",
+     "t": "MIN",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Aaron Jones Sr.",
+     "p": "RB",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jordan Addison",
+     "p": "WR",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "T.J. Hockenson",
+     "p": "TE",
+     "t": "MIN",
      "h": "brettmn13"
     },
     {
-     "n": "Emanuel Wilson",
-     "p": "RB",
-     "t": "SEA",
-     "h": "thecreamer"
+     "n": "Justin Jefferson",
+     "p": "WR",
+     "t": "MIN",
+     "h": "brettmn13"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "Jbird531",
+    "PapaMidnight",
     "brettmn13",
-    "butterygoop",
-    "thecreamer"
+    "butterygoop"
    ],
    "score": 12.5
   }
