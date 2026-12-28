@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:20:19+00:00",
+ "generated": "2026-12-28T13:20:19+00:00",
  "season": 2026,
  "week": 16,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "triccster",
    "b": "PapaMidnight",
-   "a_win": 55.5,
+   "a_win": 55.6,
    "rec": {
     "triccster": [
      6,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "triccster": 102.34,
-    "PapaMidnight": 98.18
+    "triccster": 102.41,
+    "PapaMidnight": 98.13
    },
    "h2h": {
     "triccster": 10,
@@ -134,7 +134,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
      "date": "2026-12-26",
      "both": false,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "PapaMidnight": [
        {
@@ -150,7 +150,7 @@
   {
    "a": "TuanonStan",
    "b": "snelson91",
-   "a_win": 56.4,
+   "a_win": 55.3,
    "rec": {
     "TuanonStan": [
      12,
@@ -178,8 +178,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 114.64,
-    "snelson91": 109.81
+    "TuanonStan": 114.52,
+    "snelson91": 110.47
    },
    "h2h": {
     "TuanonStan": 10,
@@ -209,7 +209,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
      "date": "2026-12-26",
      "both": true,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "TuanonStan": [
        {
@@ -233,27 +233,6 @@
      }
     },
     {
-     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-     "date": "2026-12-26",
-     "both": false,
-     "score": 18.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "George Kittle",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
      "date": "2026-12-26",
@@ -270,9 +249,30 @@
      }
     },
     {
-     "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
-     "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
      "date": "2026-12-26",
+     "both": false,
+     "score": 16.5,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Keenan Allen",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "George Kittle",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+     "date": "2026-12-27",
      "both": false,
      "score": 15.0,
      "touches": {
@@ -290,7 +290,7 @@
   {
    "a": "RockMNwild",
    "b": "Colt45Johnson",
-   "a_win": 59.1,
+   "a_win": 57.5,
    "rec": {
     "RockMNwild": [
      7,
@@ -318,8 +318,8 @@
     ]
    },
    "proj": {
-    "RockMNwild": 105.17,
-    "Colt45Johnson": 98.26
+    "RockMNwild": 104.52,
+    "Colt45Johnson": 98.81
    },
    "h2h": {
     "RockMNwild": 12,
@@ -368,22 +368,6 @@
      }
     },
     {
-     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-     "date": "2026-12-26",
-     "both": false,
-     "score": 18.5,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "named"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
      "date": "2026-12-26",
@@ -405,16 +389,32 @@
      }
     },
     {
-     "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
-     "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
      "date": "2026-12-26",
      "both": false,
-     "score": 16.0,
+     "score": 16.5,
      "touches": {
       "Colt45Johnson": [
        {
-        "n": "Jaylen Waddle",
+        "n": "Deebo Samuel Sr.",
         "p": "WR",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+     "date": "2026-12-27",
+     "both": false,
+     "score": 15.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -425,7 +425,7 @@
   {
    "a": "Wallner",
    "b": "thecreamer",
-   "a_win": 59.2,
+   "a_win": 59.4,
    "rec": {
     "Wallner": [
      5,
@@ -453,8 +453,8 @@
     ]
    },
    "proj": {
-    "Wallner": 103.75,
-    "thecreamer": 96.73
+    "Wallner": 103.81,
+    "thecreamer": 96.61
    },
    "h2h": {
     "Wallner": 12,
@@ -483,7 +483,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
      "date": "2026-12-26",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Wallner": [
        {
@@ -511,7 +511,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
      "date": "2026-12-26",
      "both": true,
-     "score": 15.0,
+     "score": 13.0,
      "touches": {
       "thecreamer": [
        {
@@ -524,27 +524,6 @@
        {
         "n": "James Cook III",
         "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-     "date": "2026-12-26",
-     "both": false,
-     "score": 18.5,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Mike Evans",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Brock Purdy",
-        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -565,13 +544,34 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+     "date": "2026-12-26",
+     "both": false,
+     "score": 16.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Mike Evans",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "butterygoop",
    "b": "YoungBuck04",
-   "a_win": 59.4,
+   "a_win": 59.5,
    "rec": {
     "butterygoop": [
      10,
@@ -599,8 +599,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 115.38,
-    "YoungBuck04": 108.17
+    "butterygoop": 115.33,
+    "YoungBuck04": 108.11
    },
    "h2h": {
     "butterygoop": 6,
@@ -629,7 +629,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
      "date": "2026-12-25",
      "both": true,
-     "score": 14.5,
+     "score": 12.5,
      "touches": {
       "butterygoop": [
        {
@@ -652,7 +652,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
      "date": "2026-12-26",
      "both": false,
-     "score": 18.5,
+     "score": 16.5,
      "touches": {
       "YoungBuck04": [
        {
@@ -695,9 +695,9 @@
      }
     },
     {
-     "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
-     "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-     "date": "2026-12-26",
+     "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+     "date": "2026-12-27",
      "both": false,
      "score": 15.0,
      "touches": {
@@ -715,7 +715,7 @@
   {
    "a": "Jbird531",
    "b": "brettmn13",
-   "a_win": 44.7,
+   "a_win": 44.8,
    "rec": {
     "Jbird531": [
      7,
@@ -743,8 +743,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 100.26,
-    "brettmn13": 104.26
+    "Jbird531": 100.15,
+    "brettmn13": 104.09
    },
    "h2h": {
     "Jbird531": 13,
@@ -769,9 +769,9 @@
    ],
    "nfl": [
     {
-     "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
-     "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-     "date": "2026-12-26",
+     "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+     "date": "2026-12-27",
      "both": true,
      "score": 15.0,
      "touches": {
@@ -815,6 +815,34 @@
      }
     },
     {
+     "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
+     "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 12.5,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Zach Charbonnet",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "AJ Barner",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaxon Smith-Njigba",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
      "date": "2026-12-26",
@@ -829,22 +857,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
-     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
-     "date": "2026-12-27",
-     "both": false,
-     "score": 16.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "named"
-       }
-      ]
-     }
     }
    ]
   }
@@ -852,6 +864,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-27T13:20+00:00",
+ "nfl_read_at": "2026-12-28T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
