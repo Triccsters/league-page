@@ -87,3 +87,8 @@ test('a very long manager key works', () => {
     const long = 'x'.repeat(130);
     assert.deepEqual(liveWinRun([game(2001, 1, long, 'bob')], recap(2001, 1, long)), { manager: long, wins: 1 });
 });
+
+test('a new season sorts after the old one, whatever the week numbers', () => {
+    // a week 1 loss after three wins the year before leaves no live streak
+    assert.equal(liveWinRun([...threeWins, game(2002, 1, 'bob', 'ann')], recap(2002, 1, 'ann')).wins, 0);
+});
