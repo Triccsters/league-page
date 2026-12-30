@@ -1,8 +1,128 @@
 {
- "read_at": "2026-12-29T13:20+00:00",
+ "read_at": "2026-12-30T13:20+00:00",
  "days": 7,
- "count": 105,
+ "count": 103,
  "items": [
+  {
+   "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+   "date": "2026-12-30",
+   "kind": "news",
+   "teams": [
+    "CHI",
+    "GB"
+   ],
+   "named": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Kyle Monangai"
+   ],
+   "ripple": [
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+   "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+   "date": "2026-12-30",
+   "kind": "news",
+   "teams": [
+    "NYG"
+   ],
+   "named": [
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "J.J. McCarthy"
+   ],
+   "ripple": [
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "PapaMidnight",
+    "butterygoop",
+    "snelson91"
+   ],
+   "score": 14.0
+  },
   {
    "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
    "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
@@ -105,187 +225,6 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 16.0
-  },
-  {
-   "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
-   "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
-   "date": "2026-12-26",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    }
-   ],
-   "lead": [
-    "Chase Brown",
-    "Samaje Perine"
-   ],
-   "ripple": [
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
-    }
-   ],
-   "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
-   "url": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury",
-   "date": "2026-12-28",
-   "kind": "news",
-   "teams": [
-    "CHI",
-    "GB"
-   ],
-   "named": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Kyle Monangai"
-   ],
-   "ripple": [
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer"
-   ],
-   "score": 15.0
-  },
-  {
-   "headline": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue.",
-   "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
-   "date": "2026-12-29",
-   "kind": "news",
-   "teams": [
-    "NYG"
-   ],
-   "named": [
-    {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "J.J. McCarthy"
-   ],
-   "ripple": [
-    {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "snelson91"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "butterygoop",
-    "snelson91"
-   ],
    "score": 14.0
   },
   {
@@ -347,67 +286,125 @@
     "brettmn13",
     "thecreamer"
    ],
-   "score": 14.0
+   "score": 13.0
   },
   {
-   "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-   "date": "2026-12-26",
+   "headline": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
+   "url": "https://www.espn.com/nfl/story/_/id/50909920/lions-isaac-teslaa-inactive-mnf-due-rules-violation",
+   "date": "2026-12-29",
    "kind": "news",
    "teams": [
-    "BUF"
+    "DET"
    ],
    "named": [
     {
-     "n": "DJ Moore",
+     "n": "Isaac TeSlaa",
      "p": "WR",
-     "t": "BUF",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Josh Allen",
-     "p": "QB",
-     "t": "BUF",
-     "h": "TuanonStan"
+     "t": "DET",
+     "h": "butterygoop"
     }
    ],
    "lead": [
-    "DJ Moore"
+    "Isaac TeSlaa"
    ],
    "ripple": [
     {
-     "n": "James Cook III",
-     "p": "RB",
-     "t": "BUF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keon Coleman",
+     "n": "Amon-Ra St. Brown",
      "p": "WR",
-     "t": "BUF",
-     "h": "PapaMidnight"
+     "t": "DET",
+     "h": "butterygoop"
     },
     {
-     "n": "Dalton Kincaid",
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sam LaPorta",
      "p": "TE",
-     "t": "BUF",
+     "t": "DET",
      "h": "snelson91"
     },
     {
-     "n": "Khalil Shakir",
-     "p": "WR",
-     "t": "BUF",
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
      "h": "snelson91"
     }
    ],
    "managers": [
-    "PapaMidnight",
-    "TuanonStan",
-    "Wallner",
+    "Jbird531",
+    "butterygoop",
     "snelson91",
-    "thecreamer"
+    "triccster"
    ],
-   "score": 13.0
+   "score": 12.5
+  },
+  {
+   "headline": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
+   "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+   "date": "2026-12-29",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "lead": [
+    "Jahmyr Gibbs"
+   ],
+   "ripple": [
+    {
+     "n": "Isaac TeSlaa",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "snelson91"
+    }
+   ],
+   "managers": [
+    "Jbird531",
+    "butterygoop",
+    "snelson91",
+    "triccster"
+   ],
+   "score": 12.5
   },
   {
    "headline": "Lions' Amon-Ra St. Brown has 104 receiving yards despite playing with broken rib",
@@ -469,222 +466,134 @@
    "score": 12.5
   },
   {
-   "headline": "Samaje Perine sparks Bengals' win with career performance",
-   "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
-   "date": "2026-12-27",
+   "headline": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
+   "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+   "date": "2026-12-29",
    "kind": "news",
    "teams": [
-    "CIN"
+    "NYG"
    ],
    "named": [
     {
-     "n": "Samaje Perine",
+     "n": "Cam Skattebo",
      "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
     }
    ],
    "lead": [
-    "Samaje Perine"
+    "Cam Skattebo"
    ],
    "ripple": [
     {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "Wallner"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Joe Burrow",
+     "n": "J.J. McCarthy",
      "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
+     "t": "NYG",
+     "h": "butterygoop"
     },
     {
-     "n": "Ja'Marr Chase",
+     "n": "Malik Nabers",
      "p": "WR",
-     "t": "CIN",
-     "h": "RockMNwild"
+     "t": "NYG",
+     "h": "butterygoop"
     },
     {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Jbird531"
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
     }
    ],
    "managers": [
-    "Jbird531",
-    "RockMNwild",
-    "TuanonStan",
-    "Wallner",
-    "triccster"
+    "PapaMidnight",
+    "butterygoop",
+    "snelson91"
    ],
    "score": 12.5
   },
   {
-   "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
-   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
-   "date": "2026-12-27",
+   "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
+   "url": "https://www.espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
+   "date": "2026-12-29",
    "kind": "news",
    "teams": [
-    "MIN"
+    "KC",
+    "NO"
    ],
-   "named": [
-    {
-     "n": "Kirk Cousins",
-     "p": "QB",
-     "t": "MIN",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Kirk Cousins"
-   ],
+   "named": [],
+   "lead": [],
    "ripple": [
     {
-     "n": "Jordan Mason",
+     "n": "Kenneth Walker III",
      "p": "RB",
-     "t": "MIN",
-     "h": "PapaMidnight"
+     "t": "KC",
+     "h": "butterygoop"
     },
     {
-     "n": "Aaron Jones Sr.",
+     "n": "Emmett Johnson",
      "p": "RB",
-     "t": "MIN",
-     "h": "Colt45Johnson"
+     "t": "KC",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Jordan Addison",
+     "n": "Josh Downs",
      "p": "WR",
-     "t": "MIN",
-     "h": "Colt45Johnson"
+     "t": "KC",
+     "h": "Jbird531"
     },
     {
-     "n": "T.J. Hockenson",
+     "n": "Travis Kelce",
      "p": "TE",
-     "t": "MIN",
+     "t": "KC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
      "h": "brettmn13"
     },
     {
-     "n": "Justin Jefferson",
-     "p": "WR",
-     "t": "MIN",
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "snelson91"
+    },
+    {
+     "n": "Audric Estime",
+     "p": "RB",
+     "t": "NO",
      "h": "brettmn13"
+    },
+    {
+     "n": "Travis Etienne Jr.",
+     "p": "RB",
+     "t": "NO",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chris Olave",
+     "p": "WR",
+     "t": "NO",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "PapaMidnight",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
-   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
-   "date": "2026-12-25",
-   "kind": "news",
-   "teams": [
-    "ATL"
-   ],
-   "named": [
-    {
-     "n": "Bijan Robinson",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Drake London",
-     "p": "WR",
-     "t": "ATL",
-     "h": "TuanonStan"
-    }
-   ],
-   "lead": [
-    "Bijan Robinson",
-    "Drake London"
-   ],
-   "ripple": [
-    {
-     "n": "Brian Robinson Jr.",
-     "p": "RB",
-     "t": "ATL",
-     "h": "TuanonStan"
-    }
-   ],
-   "managers": [
-    "TuanonStan"
-   ],
-   "score": 12.5
-  },
-  {
-   "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
-   "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
-   "date": "2026-12-25",
-   "kind": "news",
-   "teams": [
-    "CLE"
-   ],
-   "named": [
-    {
-     "n": "Quinshon Judkins",
-     "p": "RB",
-     "t": "CLE",
-     "h": "thecreamer"
-    }
-   ],
-   "lead": [
-    "Quinshon Judkins"
-   ],
-   "ripple": [
-    {
-     "n": "KC Concepcion Jr.",
-     "p": "WR",
-     "t": "CLE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Dylan Sampson",
-     "p": "RB",
-     "t": "CLE",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Raheim Sanders",
-     "p": "RB",
-     "t": "CLE",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Denzel Boston",
-     "p": "WR",
-     "t": "CLE",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Harold Fannin Jr.",
-     "p": "TE",
-     "t": "CLE",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
     "Jbird531",
-    "TuanonStan",
     "YoungBuck04",
+    "brettmn13",
     "butterygoop",
+    "snelson91",
     "thecreamer"
    ],
-   "score": 12.5
+   "score": 12.0
   },
   {
    "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
@@ -757,72 +666,108 @@
    "score": 12.0
   },
   {
-   "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
-   "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
-   "date": "2026-12-28",
+   "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
-    "NE",
-    "NYJ"
+    "BUF"
    ],
-   "named": [],
-   "lead": [],
-   "ripple": [
+   "named": [
     {
-     "n": "Romeo Doubs",
+     "n": "DJ Moore",
      "p": "WR",
-     "t": "NE",
-     "h": "Wallner"
-    },
-    {
-     "n": "Hunter Henry",
-     "p": "TE",
-     "t": "NE",
-     "h": "triccster"
-    },
-    {
-     "n": "TreVeyon Henderson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
+     "t": "BUF",
      "h": "thecreamer"
     },
     {
-     "n": "Garrett Wilson",
+     "n": "Josh Allen",
+     "p": "QB",
+     "t": "BUF",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "DJ Moore"
+   ],
+   "ripple": [
+    {
+     "n": "James Cook III",
+     "p": "RB",
+     "t": "BUF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Keon Coleman",
      "p": "WR",
-     "t": "NYJ",
-     "h": "RockMNwild"
+     "t": "BUF",
+     "h": "PapaMidnight"
     },
     {
-     "n": "Braelon Allen",
-     "p": "RB",
-     "t": "NYJ",
-     "h": "Jbird531"
+     "n": "Dalton Kincaid",
+     "p": "TE",
+     "t": "BUF",
+     "h": "snelson91"
     },
     {
-     "n": "Breece Hall",
-     "p": "RB",
-     "t": "NYJ",
-     "h": "Jbird531"
+     "n": "Khalil Shakir",
+     "p": "WR",
+     "t": "BUF",
+     "h": "snelson91"
     }
    ],
    "managers": [
-    "Jbird531",
-    "RockMNwild",
+    "PapaMidnight",
+    "TuanonStan",
     "Wallner",
-    "thecreamer",
-    "triccster"
+    "snelson91",
+    "thecreamer"
+   ],
+   "score": 12.0
+  },
+  {
+   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
+   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+   "date": "2026-12-25",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ],
+   "named": [
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "lead": [
+    "Bijan Robinson",
+    "Drake London"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Pitts Sr.",
+     "p": "TE",
+     "t": "ATL",
+     "h": "Wallner"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "TuanonStan"
+    }
+   ],
+   "managers": [
+    "TuanonStan",
+    "Wallner"
    ],
    "score": 12.0
   },
@@ -892,6 +837,70 @@
     "thecreamer"
    ],
    "score": 12.0
+  },
+  {
+   "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
+   "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+   "date": "2026-12-30",
+   "kind": "news",
+   "teams": [
+    "CHI"
+   ],
+   "named": [],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 11.5
   }
  ],
  "source": "ESPN NFL news, headlines and links only",
