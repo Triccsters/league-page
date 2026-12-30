@@ -12,6 +12,7 @@
     import { myTeam } from '$lib/utils/myTeam';
     import { onMount } from 'svelte';
     import { newsletters } from '$lib/utils/newsletters';
+    import { liveWinRun } from '$lib/utils/winStreaks';
     import RecordWatch from '$lib/Charts/RecordWatch.svelte';
     import Rich from '$lib/Newsletter/Rich.svelte';
 
@@ -55,13 +56,9 @@
             out.push({ v: r2(c.winner.points - c.loser.points), t: `closest game, ${nameOf(c.winner.manager)} over ${nameOf(c.loser.manager)}` });
             if (b !== c) out.push({ v: r2(b.winner.points - b.loser.points), t: `biggest win, ${nameOf(b.winner.manager)}` });
         }
-        // longest winning run still alive after this week (regular season)
-        const run = {};
-        for (const g of allGames.filter((g) => !g.playoff && (g.season < recap?.season || (g.season === recap?.season && g.week <= recap?.week))).sort((a, b) => a.season - b.season || a.week - b.week)) {
-            for (const [me, mp, op] of [[g.a, g.pa, g.pb], [g.b, g.pb, g.pa]]) run[me] = mp > op ? (run[me] || 0) + 1 : 0;
-        }
-        const live = (recap?.standings || []).map((s) => [s.manager, run[s.manager] || 0]).sort((a, b) => b[1] - a[1])[0];
-        if (live && live[1] >= 3) out.push({ v: live[1], t: `straight wins for ${nameOf(live[0])}` });
+        // longest winning run still alive after this week (every game played, playoffs too)
+        const live = liveWinRun(allGames, recap);
+        if (live && live.wins >= 3) out.push({ v: live.wins, t: `straight wins for ${nameOf(live.manager)}` });
         else if (recap?.median) out.push({ v: recap.median, t: 'the median score this week' });
         return out;
     })();
