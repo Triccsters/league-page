@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:20:18+00:00",
+ "generated": "2026-12-31T13:20:20+00:00",
  "season": 2026,
  "week": 17,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "PapaMidnight",
-   "a_win": 56.7,
+   "a_win": 55.6,
    "rec": {
     "Wallner": [
      5,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 103.4,
-    "PapaMidnight": 98.33
+    "Wallner": 103.03,
+    "PapaMidnight": 98.81
    },
    "h2h": {
     "Wallner": 8,
@@ -89,62 +89,55 @@
      }
     },
     {
-     "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
-     "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
-     "date": "2026-12-29",
-     "both": true,
-     "score": 12.0,
-     "touches": {
-      "PapaMidnight": [
-       {
-        "n": "Saquon Barkley",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Emeka Egbuka",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-     "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-     "date": "2026-12-26",
+     "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+     "url": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
+     "date": "2026-12-31",
      "both": true,
      "score": 12.0,
      "touches": {
       "Wallner": [
        {
-        "n": "James Cook III",
-        "p": "RB",
+        "n": "Kyle Pitts Sr.",
+        "p": "TE",
         "how": "ripple"
        }
       ],
-      "PapaMidnight": [
-       {
-        "n": "Keon Coleman",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
-     "date": "2026-12-30",
-     "both": false,
-     "score": 14.0,
-     "touches": {
       "PapaMidnight": [
        {
         "n": "Cam Skattebo",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
+     "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+     "date": "2026-12-31",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "PapaMidnight": [
+       {
+        "n": "Cam Little",
+        "p": "K",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+     "url": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+     "date": "2026-12-30",
+     "both": false,
+     "score": 13.5,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Kyle Pitts Sr.",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -155,7 +148,7 @@
   {
    "a": "butterygoop",
    "b": "snelson91",
-   "a_win": 55.4,
+   "a_win": 55.7,
    "rec": {
     "butterygoop": [
      10,
@@ -183,8 +176,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 114.64,
-    "snelson91": 110.57
+    "butterygoop": 114.49,
+    "snelson91": 110.13
    },
    "h2h": {
     "butterygoop": 4,
@@ -209,33 +202,56 @@
    ],
    "nfl": [
     {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
-     "date": "2026-12-30",
+     "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
+     "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+     "date": "2026-12-31",
      "both": true,
-     "score": 14.0,
+     "score": 17.0,
      "touches": {
       "butterygoop": [
        {
-        "n": "J.J. McCarthy",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Malik Nabers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Isaiah Likely",
-        "p": "TE",
+        "n": "Bhayshul Tuten",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "snelson91": [
        {
-        "n": "Tyrone Tracy Jr.",
+        "n": "J.K. Dobbins",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+     "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 14.5,
+     "touches": {
+      "snelson91": [
+       {
+        "n": "Jahmyr Gibbs",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Sam LaPorta",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Isaac TeSlaa",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Amon-Ra St. Brown",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -269,39 +285,6 @@
        {
         "n": "Jahmyr Gibbs",
         "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
-     "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
-     "date": "2026-12-29",
-     "both": true,
-     "score": 12.5,
-     "touches": {
-      "snelson91": [
-       {
-        "n": "Jahmyr Gibbs",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Sam LaPorta",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Isaac TeSlaa",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Amon-Ra St. Brown",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -345,7 +328,7 @@
   {
    "a": "TuanonStan",
    "b": "YoungBuck04",
-   "a_win": 59.0,
+   "a_win": 58.3,
    "rec": {
     "TuanonStan": [
      12,
@@ -373,8 +356,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 114.04,
-    "YoungBuck04": 107.2
+    "TuanonStan": 113.81,
+    "YoungBuck04": 107.48
    },
    "h2h": {
     "TuanonStan": 11,
@@ -399,8 +382,8 @@
    ],
    "nfl": [
     {
-     "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+     "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
      "date": "2026-12-30",
      "both": true,
      "score": 15.0,
@@ -422,45 +405,15 @@
      }
     },
     {
-     "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-     "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-     "date": "2026-12-24",
-     "both": true,
-     "score": 12.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Luther Burden III",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
-     "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+     "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+     "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
      "date": "2026-12-30",
-     "both": true,
-     "score": 11.5,
+     "both": false,
+     "score": 14.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Luther Burden III",
+        "n": "Tee Higgins",
         "p": "WR",
         "how": "ripple"
        }
@@ -468,15 +421,51 @@
      }
     },
     {
-     "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
-     "url": "https://www.espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
-     "date": "2026-12-29",
+     "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+     "url": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+     "date": "2026-12-30",
+     "both": false,
+     "score": 13.5,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Bijan Robinson",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Drake London",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+     "url": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
+     "date": "2026-12-31",
      "both": false,
      "score": 12.0,
      "touches": {
-      "YoungBuck04": [
+      "TuanonStan": [
        {
-        "n": "Emmett Johnson",
+        "n": "Drake London",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Bijan Robinson",
         "p": "RB",
         "how": "ripple"
        }
@@ -488,7 +477,7 @@
   {
    "a": "triccster",
    "b": "thecreamer",
-   "a_win": 58.0,
+   "a_win": 57.7,
    "rec": {
     "triccster": [
      6,
@@ -516,8 +505,8 @@
     ]
    },
    "proj": {
-    "triccster": 103.07,
-    "thecreamer": 96.96
+    "triccster": 102.95,
+    "thecreamer": 97.05
    },
    "h2h": {
     "triccster": 9,
@@ -546,7 +535,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
      "date": "2026-12-27",
      "both": true,
-     "score": 14.0,
+     "score": 13.0,
      "touches": {
       "thecreamer": [
        {
@@ -565,8 +554,52 @@
      }
     },
     {
-     "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+     "headline": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
+     "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
+     "date": "2026-12-30",
+     "both": true,
+     "score": 12.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Hunter Henry",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "DeMario Douglas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
+     "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+     "date": "2026-12-31",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Jakobi Meyers",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Brenton Strange",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+     "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
      "date": "2026-12-30",
      "both": false,
      "score": 15.0,
@@ -584,38 +617,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
-     "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
-     "date": "2026-12-26",
-     "both": false,
-     "score": 13.0,
-     "touches": {
-      "thecreamer": [
-       {
-        "n": "Courtland Sutton",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
-     "url": "https://www.espn.com/nfl/story/_/id/50909920/lions-isaac-teslaa-inactive-mnf-due-rules-violation",
-     "date": "2026-12-29",
-     "both": false,
-     "score": 12.5,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Jared Goff",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -623,6 +624,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-30T13:20+00:00",
+ "nfl_read_at": "2026-12-31T13:20+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
