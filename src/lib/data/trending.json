@@ -3,215 +3,215 @@
  "rostered_known": true,
  "add": [
   {
+   "n": "Kaelon Black",
+   "p": "RB",
+   "t": "SF",
+   "c": 1375444,
+   "h": "YoungBuck04"
+  },
+  {
+   "n": "Savion Williams",
+   "p": "WR",
+   "t": "GB",
+   "c": 1145578,
+   "h": null
+  },
+  {
    "n": "Brian Robinson Jr.",
    "p": "RB",
    "t": "ATL",
-   "c": 1259574,
+   "c": 1096656,
    "h": "TuanonStan"
   },
   {
    "n": "Spencer Rattler",
    "p": "QB",
    "t": "NO",
-   "c": 987496,
+   "c": 1007272,
    "h": "butterygoop"
-  },
-  {
-   "n": "Savion Williams",
-   "p": "WR",
-   "t": "GB",
-   "c": 982926,
-   "h": null
-  },
-  {
-   "n": "Justice Hill",
-   "p": "RB",
-   "t": "BAL",
-   "c": 912276,
-   "h": "triccster"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 865662,
+   "c": 999222,
    "h": "YoungBuck04"
+  },
+  {
+   "n": "Justice Hill",
+   "p": "RB",
+   "t": "BAL",
+   "c": 966609,
+   "h": "triccster"
   },
   {
    "n": "Audric Estime",
    "p": "RB",
    "t": "NO",
-   "c": 763665,
+   "c": 788301,
    "h": "brettmn13"
-  },
-  {
-   "n": "Isaac TeSlaa",
-   "p": "WR",
-   "t": "DET",
-   "c": 762824,
-   "h": "butterygoop"
-  },
-  {
-   "n": "Tank Bigsby",
-   "p": "RB",
-   "t": "PHI",
-   "c": 679287,
-   "h": "YoungBuck04"
-  },
-  {
-   "n": "Emanuel Wilson",
-   "p": "RB",
-   "t": "SEA",
-   "c": 642870,
-   "h": "thecreamer"
   },
   {
    "n": "Konata Mumpfield",
    "p": "WR",
    "t": "LAR",
-   "c": 628380,
-   "h": null
+   "c": 702162,
+   "h": "YoungBuck04"
   },
   {
-   "n": "Fernando Mendoza",
-   "p": "QB",
-   "t": "LV",
-   "c": 610808,
-   "h": "snelson91"
-  },
-  {
-   "n": "Cade Klubnik",
-   "p": "QB",
-   "t": "NYJ",
-   "c": 584919,
+   "n": "Isaac TeSlaa",
+   "p": "WR",
+   "t": "DET",
+   "c": 671632,
    "h": null
   },
   {
    "n": "Las Vegas Raiders",
    "p": "DEF",
    "t": "LV",
-   "c": 551622,
+   "c": 633060,
    "h": null
   },
   {
-   "n": "New Orleans Saints",
-   "p": "DEF",
-   "t": "NO",
-   "c": 460065,
-   "h": "TuanonStan"
+   "n": "Cade Klubnik",
+   "p": "QB",
+   "t": "NYJ",
+   "c": 598860,
+   "h": null
   },
   {
-   "n": "Gunnar Helm",
-   "p": "TE",
+   "n": "Fernando Mendoza",
+   "p": "QB",
+   "t": "LV",
+   "c": 506864,
+   "h": "snelson91"
+  },
+  {
+   "n": "Sione Vaki",
+   "p": "RB",
+   "t": "DET",
+   "c": 499632,
+   "h": null
+  },
+  {
+   "n": "Drew Allar",
+   "p": "QB",
+   "t": "PIT",
+   "c": 435141,
+   "h": null
+  },
+  {
+   "n": "Elic Ayomanor",
+   "p": "WR",
    "t": "TEN",
-   "c": 458094,
-   "h": null
+   "c": 367176,
+   "h": "YoungBuck04"
   }
  ],
  "drop": [
   {
-   "n": "Raheim Sanders",
-   "p": "RB",
-   "t": "CLE",
-   "c": 758056,
-   "h": "YoungBuck04"
-  },
-  {
    "n": "New Orleans Saints",
    "p": "DEF",
    "t": "NO",
-   "c": 661840,
+   "c": 762000,
    "h": "TuanonStan"
-  },
-  {
-   "n": "Josh Williams",
-   "p": "RB",
-   "t": "TB",
-   "c": 611316,
-   "h": null
   },
   {
    "n": "Brian Robinson Jr.",
    "p": "RB",
    "t": "ATL",
-   "c": 573150,
+   "c": 712554,
    "h": "TuanonStan"
+  },
+  {
+   "n": "Raheim Sanders",
+   "p": "RB",
+   "t": "CLE",
+   "c": 704576,
+   "h": null
   },
   {
    "n": "Houston Texans",
    "p": "DEF",
    "t": "HOU",
-   "c": 550270,
+   "c": 630125,
    "h": "Jbird531"
   },
   {
    "n": "Tampa Bay Buccaneers",
    "p": "DEF",
    "t": "TB",
-   "c": 548740,
+   "c": 624015,
    "h": "Wallner"
-  },
-  {
-   "n": "Isaac TeSlaa",
-   "p": "WR",
-   "t": "DET",
-   "c": 498784,
-   "h": "butterygoop"
-  },
-  {
-   "n": "Emmett Johnson",
-   "p": "RB",
-   "t": "KC",
-   "c": 495306,
-   "h": "YoungBuck04"
-  },
-  {
-   "n": "Detroit Lions",
-   "p": "DEF",
-   "t": "DET",
-   "c": 491148,
-   "h": "brettmn13"
   },
   {
    "n": "Emanuel Wilson",
    "p": "RB",
    "t": "SEA",
-   "c": 449757,
+   "c": 573534,
    "h": "thecreamer"
+  },
+  {
+   "n": "Josh Williams",
+   "p": "RB",
+   "t": "TB",
+   "c": 548721,
+   "h": null
+  },
+  {
+   "n": "Detroit Lions",
+   "p": "DEF",
+   "t": "DET",
+   "c": 538047,
+   "h": "brettmn13"
+  },
+  {
+   "n": "Isaac TeSlaa",
+   "p": "WR",
+   "t": "DET",
+   "c": 535896,
+   "h": null
+  },
+  {
+   "n": "Emmett Johnson",
+   "p": "RB",
+   "t": "KC",
+   "c": 480978,
+   "h": "YoungBuck04"
   },
   {
    "n": "Gunnar Helm",
    "p": "TE",
    "t": "TEN",
-   "c": 441651,
+   "c": 480844,
    "h": null
   },
   {
    "n": "Tommy Tremble",
    "p": "TE",
    "t": "CAR",
-   "c": 389056,
+   "c": 428584,
    "h": "RockMNwild"
   },
   {
    "n": "Kyle Monangai",
    "p": "RB",
    "t": "CHI",
-   "c": 363762,
+   "c": 414750,
    "h": "TuanonStan"
   },
   {
    "n": "Elic Ayomanor",
    "p": "WR",
    "t": "TEN",
-   "c": 336008,
+   "c": 391120,
    "h": "YoungBuck04"
   },
   {
    "n": "Tank Bigsby",
    "p": "RB",
    "t": "PHI",
-   "c": 335181,
+   "c": 370335,
    "h": "YoungBuck04"
   }
  ]

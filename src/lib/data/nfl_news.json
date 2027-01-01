@@ -1,5 +1,5 @@
 {
- "read_at": "2026-12-31T13:20+00:00",
+ "read_at": "2027-01-01T13:20+00:00",
  "days": 7,
  "count": 105,
  "items": [
@@ -72,9 +72,9 @@
    "score": 17.0
   },
   {
-   "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-   "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
-   "date": "2026-12-30",
+   "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
+   "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+   "date": "2026-12-31",
    "kind": "news",
    "teams": [
     "CHI",
@@ -160,12 +160,6 @@
    ],
    "ripple": [
     {
-     "n": "Isaac TeSlaa",
-     "p": "WR",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
      "n": "Amon-Ra St. Brown",
      "p": "WR",
      "t": "DET",
@@ -196,7 +190,7 @@
     "snelson91",
     "triccster"
    ],
-   "score": 14.5
+   "score": 14.0
   },
   {
    "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
@@ -298,99 +292,144 @@
    "score": 13.5
   },
   {
-   "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
-   "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
-   "date": "2026-12-27",
+   "headline": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+   "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+   "date": "2027-01-01",
    "kind": "news",
    "teams": [
-    "ARI",
-    "ATL",
-    "BAL",
-    "CAR",
-    "CHI",
-    "CIN",
-    "CLE",
-    "DAL",
-    "DEN",
-    "HOU",
-    "IND",
-    "LAC",
-    "LAR",
-    "MIA",
-    "MIN",
-    "NE",
-    "NO",
-    "NYG",
     "PHI",
-    "PIT",
-    "SEA",
-    "WAS"
+    "SF"
    ],
    "named": [
     {
-     "n": "Kirk Cousins",
-     "p": "QB",
-     "t": "MIN",
-     "h": "butterygoop"
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "Christian McCaffrey"
+   ],
+   "ripple": [
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
     },
     {
-     "n": "Joe Burrow",
+     "n": "Brock Purdy",
      "p": "QB",
-     "t": "CIN",
-     "h": "RockMNwild"
+     "t": "SF",
+     "h": "Wallner"
     },
     {
-     "n": "Dak Prescott",
-     "p": "QB",
-     "t": "DAL",
-     "h": "PapaMidnight"
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
     },
     {
-     "n": "Sam Darnold",
-     "p": "QB",
-     "t": "SEA",
-     "h": "butterygoop"
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "TuanonStan"
     },
     {
-     "n": "Bryce Young",
-     "p": "QB",
-     "t": "CAR",
-     "h": "thecreamer"
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "YoungBuck04"
     },
     {
-     "n": "C.J. Stroud",
-     "p": "QB",
-     "t": "HOU",
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
      "h": "Colt45Johnson"
-    },
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04"
+   ],
+   "score": 13.0
+  },
+  {
+   "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+   "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+   "date": "2026-12-31",
+   "kind": "news",
+   "teams": [
+    "NYG",
+    "PIT"
+   ],
+   "named": [
     {
-     "n": "Caleb Williams",
+     "n": "Jameis Winston",
      "p": "QB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jayden Daniels",
-     "p": "QB",
-     "t": "WAS",
-     "h": "triccster"
-    },
-    {
-     "n": "Bo Nix",
-     "p": "QB",
-     "t": "DEN",
-     "h": "PapaMidnight"
+     "t": "NYG",
+     "h": "butterygoop"
     }
    ],
    "lead": [],
-   "ripple": [],
+   "ripple": [
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "snelson91"
+    },
+    {
+     "n": "DK Metcalf",
+     "p": "WR",
+     "t": "PIT",
+     "h": "triccster"
+    },
+    {
+     "n": "Rico Dowdle",
+     "p": "RB",
+     "t": "PIT",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Jaylen Warren",
+     "p": "RB",
+     "t": "PIT",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Pat Freiermuth",
+     "p": "TE",
+     "t": "PIT",
+     "h": "PapaMidnight"
+    }
+   ],
    "managers": [
-    "Colt45Johnson",
-    "Jbird531",
     "PapaMidnight",
     "RockMNwild",
     "butterygoop",
-    "thecreamer",
+    "snelson91",
     "triccster"
    ],
    "score": 13.0
@@ -457,25 +496,39 @@
    "score": 13.0
   },
   {
-   "headline": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
-   "url": "https://www.espn.com/nfl/story/_/id/50909920/lions-isaac-teslaa-inactive-mnf-due-rules-violation",
-   "date": "2026-12-29",
-   "kind": "news",
+   "headline": "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health checks",
+   "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+   "date": "2027-01-01",
+   "kind": "story",
    "teams": [
+    "CHI",
     "DET"
    ],
    "named": [
     {
-     "n": "Isaac TeSlaa",
-     "p": "WR",
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
      "t": "DET",
-     "h": "butterygoop"
-    }
-   ],
-   "lead": [
-    "Isaac TeSlaa"
-   ],
-   "ripple": [
+     "h": "snelson91"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
+    },
     {
      "n": "Amon-Ra St. Brown",
      "p": "WR",
@@ -483,10 +536,37 @@
      "h": "butterygoop"
     },
     {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
      "n": "Jared Goff",
      "p": "QB",
      "t": "DET",
      "h": "triccster"
+    }
+   ],
+   "lead": [],
+   "ripple": [
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "thecreamer"
     },
     {
      "n": "Jameson Williams",
@@ -499,80 +579,133 @@
      "p": "TE",
      "t": "DET",
      "h": "snelson91"
-    },
-    {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
     "butterygoop",
     "snelson91",
+    "thecreamer",
     "triccster"
    ],
    "score": 12.5
   },
   {
-   "headline": "Lions' Amon-Ra St. Brown has 104 receiving yards despite playing with broken rib",
-   "url": "https://www.espn.com/nfl/story/_/id/50907528/amon-ra-st-brown-plays-broken-rib-104-receiving-yards-lions-win-vs-giants",
-   "date": "2026-12-29",
+   "headline": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+   "url": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
+   "date": "2026-12-31",
    "kind": "news",
    "teams": [
-    "DET"
+    "CAR"
    ],
    "named": [
     {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
+     "n": "Chuba Hubbard",
+     "p": "RB",
+     "t": "CAR",
      "h": "butterygoop"
     }
    ],
    "lead": [
-    "Amon-Ra St. Brown"
+    "Chuba Hubbard"
    ],
    "ripple": [
     {
-     "n": "Isaac TeSlaa",
+     "n": "Tetairoa McMillan",
      "p": "WR",
-     "t": "DET",
+     "t": "CAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jalen Coker",
+     "p": "WR",
+     "t": "CAR",
      "h": "butterygoop"
     },
     {
-     "n": "Jared Goff",
+     "n": "Tommy Tremble",
+     "p": "TE",
+     "t": "CAR",
+     "h": "RockMNwild"
+    },
+    {
+     "n": "Jonathon Brooks",
+     "p": "RB",
+     "t": "CAR",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Bryce Young",
      "p": "QB",
-     "t": "DET",
+     "t": "CAR",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "RockMNwild",
+    "Wallner",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 12.5
+  },
+  {
+   "headline": "Joe Burrow rallies Bengals to AFC North title, calls it just 'a stepping stone'",
+   "url": "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+   "date": "2027-01-01",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "RockMNwild"
+    }
+   ],
+   "lead": [
+    "Joe Burrow"
+   ],
+   "ripple": [
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
      "h": "triccster"
     },
     {
-     "n": "Jameson Williams",
+     "n": "Ja'Marr Chase",
      "p": "WR",
-     "t": "DET",
-     "h": "Jbird531"
+     "t": "CIN",
+     "h": "RockMNwild"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "snelson91"
-    },
-    {
-     "n": "Jahmyr Gibbs",
+     "n": "Chase Brown",
      "p": "RB",
-     "t": "DET",
-     "h": "snelson91"
+     "t": "CIN",
+     "h": "Jbird531"
     }
    ],
    "managers": [
     "Jbird531",
-    "butterygoop",
-    "snelson91",
+    "RockMNwild",
+    "TuanonStan",
     "triccster"
    ],
-   "score": 12.5
+   "score": 12.0
   },
   {
    "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
@@ -617,6 +750,12 @@
      "h": "butterygoop"
     },
     {
+     "n": "Jameis Winston",
+     "p": "QB",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
      "n": "Isaiah Likely",
      "p": "TE",
      "t": "NYG",
@@ -645,20 +784,34 @@
    "score": 12.0
   },
   {
-   "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
-   "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+   "headline": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
+   "url": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
    "date": "2026-12-31",
    "kind": "news",
    "teams": [
-    "NYG",
-    "PIT"
+    "NYG"
    ],
-   "named": [],
-   "lead": [],
+   "named": [
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "PapaMidnight"
+    }
+   ],
+   "lead": [
+    "Cam Skattebo"
+   ],
    "ripple": [
     {
      "n": "Malik Nabers",
      "p": "WR",
+     "t": "NYG",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Jameis Winston",
+     "p": "QB",
      "t": "NYG",
      "h": "butterygoop"
     },
@@ -669,48 +822,16 @@
      "h": "butterygoop"
     },
     {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
-    },
-    {
      "n": "Tyrone Tracy Jr.",
      "p": "RB",
      "t": "NYG",
      "h": "snelson91"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "triccster"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "RockMNwild"
-    },
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "PapaMidnight"
     }
    ],
    "managers": [
     "PapaMidnight",
-    "RockMNwild",
     "butterygoop",
-    "snelson91",
-    "triccster"
+    "snelson91"
    ],
    "score": 12.0
   },
@@ -781,136 +902,6 @@
     "Wallner",
     "thecreamer",
     "triccster"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
-   "url": "https://www.espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
-   "date": "2026-12-29",
-   "kind": "news",
-   "teams": [
-    "KC",
-    "NO"
-   ],
-   "named": [],
-   "lead": [],
-   "ripple": [
-    {
-     "n": "Kenneth Walker III",
-     "p": "RB",
-     "t": "KC",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Emmett Johnson",
-     "p": "RB",
-     "t": "KC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Josh Downs",
-     "p": "WR",
-     "t": "KC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Travis Kelce",
-     "p": "TE",
-     "t": "KC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rashee Rice",
-     "p": "WR",
-     "t": "KC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Patrick Mahomes",
-     "p": "QB",
-     "t": "KC",
-     "h": "snelson91"
-    },
-    {
-     "n": "Spencer Rattler",
-     "p": "QB",
-     "t": "NO",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Audric Estime",
-     "p": "RB",
-     "t": "NO",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Travis Etienne Jr.",
-     "p": "RB",
-     "t": "NO",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Chris Olave",
-     "p": "WR",
-     "t": "NO",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "Jbird531",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "snelson91",
-    "thecreamer"
-   ],
-   "score": 12.0
-  },
-  {
-   "headline": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
-   "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
-   "date": "2026-12-29",
-   "kind": "news",
-   "teams": [
-    "NYG"
-   ],
-   "named": [
-    {
-     "n": "Cam Skattebo",
-     "p": "RB",
-     "t": "NYG",
-     "h": "PapaMidnight"
-    },
-    {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "snelson91"
-    }
-   ],
-   "lead": [
-    "Cam Skattebo"
-   ],
-   "ripple": [
-    {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
-    }
-   ],
-   "managers": [
-    "PapaMidnight",
-    "butterygoop",
-    "snelson91"
    ],
    "score": 12.0
   }
